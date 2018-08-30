@@ -1,1 +1,0 @@
-[**References**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/References)
