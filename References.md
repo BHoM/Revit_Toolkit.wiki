@@ -1,9 +1,10 @@
-**Revit2017_Adapter**
-* BHoM: C:\Users\user\Documents\GitHub\BHoM\Build\BHoM.dll
-* RevitAPI:  C:\Program Files\Autodesk\Revit 2017\RevitAPI.dll
-* RevitUAPI: C:\Program Files\Autodesk\Revit 2017\RevitUIAPI.dll
-
-**Revit2016_Adapter**
-* BHoM: C:\Users\user\Documents\GitHub\BHoM\Build\BHoM.dll
-* RevitAPI:  C:\Program Files\Autodesk\Revit 2017\RevitAPI.dll
-* RevitUAPI: C:\Program Files\Autodesk\Revit 2017\RevitUIAPI.dll
+You will need the following to build Revit_Toolkit:
+- Microsoft Visual Studio 2015 or higher
+- [GitHub for Windows](https://windows.github.com/)
+- Microsoft .NET Framework
+    - .NET Framework 4.5.2 for Revit 2018
+    - .NET Framework 4.7.2 for Revit 2019
+- [BHoM](https://github.com/BuroHappoldEngineering/BHoM)
+- [BHoM_Engine](https://github.com/BuroHappoldEngineering/BHoM_Engine)
+- [BHoM_Adapter](https://github.com/BuroHappoldEngineering/BHoM_Adapter)
+- [Socket_Toolkit](https://github.com/BuroHappoldEngineering/Socket_Toolkit)
