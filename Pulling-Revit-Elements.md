@@ -21,8 +21,16 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 ### ActiveWorksetFilterQuery
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
+###CategoryFilterQuery
+CategoryFilterQuery allows to pull Revit Elements by providing name of Revit Category
+
+###FamilyFilterQuery
+FamilyFilterQuery allows to pull Revit Elements by given Family name and Family Type name. You have to provide at least one input to this query otherwise no elements will be pulled. You can pull Loadable Families and System Families using this node.
+
+Family Name and Family Type Name can be 
+
 ### Logical Filter Queries
 There are two logical filter queries which allows to combine multiple filter queries:
-* LogicalAndFilterQuery - Combines filter queries by logical and operator
-* LogicalOrFilterQuery - Combines filter queries by logical or operator
+* LogicalAndFilterQuery - combines filter queries by logical and operator
+* LogicalOrFilterQuery - combines filter queries by logical or operator
 
