@@ -1,3 +1,4 @@
+Revit Specific Filter Queries
 Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 * ActiveWorksetFilterQuery
 * CategoryFilterQuery
@@ -14,7 +15,7 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 ### ActiveWorksetFilterQuery
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
-### Logical filter queries
+### Logical Filter Queries
 There are two logical filter queries which allows to combine multiple filter queries:
 * LogicalAndFilterQuery - Combines filter queries by logical and operator
 * LogicalOrFilterQuery - Combines filter queries by logical or operator
