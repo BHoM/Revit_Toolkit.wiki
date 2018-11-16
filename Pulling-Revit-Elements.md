@@ -1,4 +1,4 @@
-### Revit Specific Filter Queries
+## Revit Specific Filter Queries
 Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 * ActiveWorksetFilterQuery
 * CategoryFilterQuery
