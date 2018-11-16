@@ -106,6 +106,19 @@ You can setup some additional parameters to determine behaviour of the pull meth
 * Pull Edges
 * Default Discipline
 
+### Pull Edges
+```
+[Engine -> Modify Object] Adapters -> SetPullEdges
+[Engine -> Query Object] Adapters -> PullEdges
+``` 
+Pull Edges property allows to specify if edges of the Revit elements shall be pulled to BHoM object. The edges will be pulled only from elements which have 3D geometry. Edges will be stored in CustomData of BHoM object under "Revit_Edges" parameter.
+
+### Default Discipline
+```
+[Engine -> Modify Object] Adapters -> SetDefaultDiscipline
+[Engine -> Query Object] Adapters -> DefaultDiscipline
+```
+
  
 
 
