@@ -61,5 +61,13 @@ There are two logical filter queries which allows to combine multiple filter que
 ```
 DataManipulation -> FilterQuery -> OpenWorksetsFilterQuery
 ``` 
+### SelectionFilterQuery
+```
+DataManipulation -> FilterQuery -> SelectionFilterQuery
+``` 
+SelectionFilterQuery allows you to pull specific Revit Elements by:
+* Elements selected in Revit interface
+* Provided ElementIds of Revit elements. One of the ways to get ElementId from Revit model is by selecting element and using "IDs of Selection" tool. 
+* Provided UniqueIds of Revit elements
 
 
