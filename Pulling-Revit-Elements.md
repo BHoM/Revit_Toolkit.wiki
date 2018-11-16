@@ -102,5 +102,10 @@ ViewTemplateFilterQuery allows to pull Revit View Templates. You can pull all Vi
 WorksetFilterQuery allows to pull Revit elements from given worksets. Provide worksets names to pull elements using this query.
 
 ## Additional Properties for Filter Queries
+You can setup some additional parameters to determine behaviour of the pull method:
+* Pull Edges
+* Default Discipline
+
+ 
 
 
