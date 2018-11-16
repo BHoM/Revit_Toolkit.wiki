@@ -24,7 +24,7 @@ ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 ### CategoryFilterQuery
 CategoryFilterQuery allows to pull Revit Elements by providing name of Revit Category.
 
-Category name input can be 
+Category name input can be determined using Revit Interface by selecting element and looking at its properties. 
 
 ### FamilyFilterQuery
 FamilyFilterQuery allows to pull Revit Elements by given Family name and Family Type name. You have to provide at least one input to this query otherwise no elements will be pulled. You can pull Loadable Families and System Families using this node.
