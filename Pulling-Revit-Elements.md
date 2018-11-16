@@ -1,5 +1,9 @@
 You can pull Revit elements from model by using BHoM "general" Queries such as FilterQuery or Revit specific Filter Queries.
 
+## BHoM Queries
+You can pull some of the Revit elements by providing BHoM Type for FilterQuery:
+
+
 ## Revit Specific Filter Queries
 Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 * ActiveWorksetFilterQuery
