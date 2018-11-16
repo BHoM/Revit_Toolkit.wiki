@@ -1,10 +1,14 @@
 You can pull Revit elements from model by using BHoM "general" Queries such as FilterQuery or Revit specific Filter Queries.
 
+Use Adapter -> Query node to access all filter queries.
+```
+DataManipulation -> FilterQuery
+``` 
+
 ## BHoM Queries
 You can pull some of the Revit elements by providing BHoM Type for FilterQuery:
 
-
-## Revit Specific Filter Queries
+## Revit Specific BHoM Filter Queries
 Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 * ActiveWorksetFilterQuery
 * CategoryFilterQuery
@@ -19,6 +23,9 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 * WorksetFilterQuery
 
 ### ActiveWorksetFilterQuery
+```
+DataManipulation -> FilterQuery -> ActiveWorksetFilterQuery
+``` 
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
 ### CategoryFilterQuery
@@ -33,6 +40,9 @@ You can use Revit interface to check required inputs for FamilyFilterQuery. Fami
 
 ### Logical Filter Queries
 There are two logical filter queries which allows to combine multiple filter queries:
-* LogicalAndFilterQuery - combines filter queries by logical and operator
-* LogicalOrFilterQuery - combines filter queries by logical or operator
+* LogicalAndFilterQuery - combines filter queries by logical and operator. All separate queries have to be fulfilled to pull specific Revit element.
+* LogicalOrFilterQuery - combines filter queries by logical or operator. At least one filter query have to be fulfilled to pull specific Revit element.  
+
+### OpenWorksetsFilterQuery
+
 
