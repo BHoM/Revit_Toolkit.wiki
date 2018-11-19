@@ -38,3 +38,7 @@ Family Load Settings determine the behaviour of Revit for the situation where th
 ```
 [oM -> BHoMObj] Adapters -> Settings -> generalSettings
 ```
+This class controls general settings of Revit_Adapter such as:
+* Default Discipline - Default discipline Revit elements will be converted to. This parameter is relevant in situations when discipline could not be determine in obvious way. It controls behaviour of pull method form the model when using some of the queries such as ActiveWorksetFilterQuery or SelectionFilterQuery and elements could be covered to more than one disciple example: Revit wall can be converted to BHoM StructuralPanel (Structural discipline) or BHoM BuildingElement (Environmental discipline). There are Filter Queries which explicitly determine discipline of pulled Revit elements and default discipline parameter is omitted in this case example: FilterQuery where as input BHoM StructuralPanel type provided.
+* Replace - Determine behaviour of Revit_Adpter in case of situations when pushed BHoM Objects match existing Revit elements in model. If parameter replace set to false then Revit_Adapter will update parameters Revit ELement to match BHoM Object and update location of element (if possible and the behaviour implemented in convert method of type).
+* Tags Parameter Name - Name of Revit parameter where value of BHObject.Tags will be pulled/pushed for given BHoMObjects and Revit elements
