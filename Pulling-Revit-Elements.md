@@ -2,13 +2,13 @@ You can pull Revit elements from model by using BHoM "general" Queries such as F
 
 Use Adapter Query node to access all available filter queries. Right click on node and got to Select methods -> DataManipulation -> Filter Query when Adapter Query node placed on workspace.
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery
 ``` 
 
 ## BHoM Queries
 ### FilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> FilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> FilterQuery
 ``` 
 You can pull some of the Revit elements by providing BHoM Type for FilterQuery:
 
@@ -29,13 +29,13 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 
 ### ActiveWorksetFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> ActiveWorksetFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> ActiveWorksetFilterQuery
 ``` 
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
 ### CategoryFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> CategoryFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> CategoryFilterQuery
 ``` 
 CategoryFilterQuery allows to pull Revit Elements by providing name of Revit Category.
 
@@ -43,7 +43,7 @@ Category name input can be determined using Revit Interface by selecting element
 
 ### FamilyFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> FamilyFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> FamilyFilterQuery
 ``` 
 FamilyFilterQuery allows to pull Revit Elements by given Family name and Family Type name. You have to provide at least one input to this query otherwise no elements will be pulled. You can pull Loadable Families and System Families using this node.
 
@@ -51,8 +51,8 @@ You can use Revit interface to check required inputs for FamilyFilterQuery. Fami
 
 ### Logical Filter Queries
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> LogicalAndFilterQuery
-[Adapter -> Query] DataManipulation -> FilterQuery -> LogicalOrFilterQuery   
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> LogicalAndFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> LogicalOrFilterQuery   
 ``` 
 There are two logical filter queries which allows to combine multiple filter queries:
 * LogicalAndFilterQuery - combines filter queries by logical and operator. All separate queries have to be fulfilled to pull specific Revit element.
@@ -60,11 +60,11 @@ There are two logical filter queries which allows to combine multiple filter que
 
 ### OpenWorksetsFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> OpenWorksetsFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> OpenWorksetsFilterQuery
 ``` 
 ### SelectionFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> SelectionFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SelectionFilterQuery
 ``` 
 SelectionFilterQuery allows you to pull specific Revit Elements by:
 * Elements selected in Revit interface
@@ -73,31 +73,31 @@ SelectionFilterQuery allows you to pull specific Revit Elements by:
 
 ### SelectionSetFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> SelectionSetFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SelectionSetFilterQuery
 ``` 
 SelectionSetFilterQuery allows to pull Revit Elements saved in specific Revit Selection Filter. Provide Selection Filter name to pull elements using this query.
 
 ### SpaceFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> SpaceFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SpaceFilterQuery
 ``` 
 SpaceFilterQuery allows you to pull all Revit Spaces from model. Provide pullEdges input for the query to determine if edges of the spaces shall be provided or not. 
 
 ### TypeNameFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> TypeNameFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> TypeNameFilterQuery
 ``` 
 TypeNameFilterQuery allows to pull Revit Elements by providing Revit class name of elements.
 
 ### ViewTemplateFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> ViewTemplateFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> ViewTemplateFilterQuery
 ``` 
 ViewTemplateFilterQuery allows to pull Revit View Templates. You can pull all View Templates or View Template with given name.
 
 ### WorksetFilterQuery
 ```
-[Adapter -> Query] DataManipulation -> FilterQuery -> WorksetFilterQuery
+[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> WorksetFilterQuery
 ``` 
 WorksetFilterQuery allows to pull Revit elements from given worksets. Provide worksets names to pull elements using this query.
 
@@ -108,15 +108,15 @@ You can setup some additional parameters to determine behaviour of the pull meth
 
 ### Pull Edges
 ```
-[Engine -> Modify Object] Adapters -> SetPullEdges
-[Engine -> Query Object] Adapters -> PullEdges
+[Engine -> Modify] Adapters -> SetPullEdges
+[Engine -> Query] Adapters -> PullEdges
 ``` 
 Pull Edges property allows to specify if edges of the Revit elements shall be pulled to BHoM object. The edges will be pulled only from elements which have 3D geometry. Edges will be stored in CustomData of BHoM object under "Revit_Edges" parameter.
 
 ### Default Discipline
 ```
-[Engine -> Modify Object] Adapters -> SetDefaultDiscipline
-[Engine -> Query Object] Adapters -> DefaultDiscipline
+[Engine -> Modify] Adapters -> SetDefaultDiscipline
+[Engine -> Query] Adapters -> DefaultDiscipline
 ```
 
  
