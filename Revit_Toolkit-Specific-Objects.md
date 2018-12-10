@@ -1,15 +1,26 @@
 ### Drafting Objects
+```
+[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> DraftingObject
+```
 Drafting Objects are used to exchange information between view specific (usually 2D) Revit Elements and BHoM Objects. The following Revit elements are considered as view specific:
 * Generic Annotation
 * Detail Components
 
+![Create Drafting Object](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/DraftingObject_1.png)
+Sample above creates Detail Item symbol on Drafting view called Schematic
+
 ### Generic Objects
+```
+[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> GenericObject
+```
 Generic object are all the Revit elements which contains 3D geometry and are not fully defined in BH.oM namespace. The generic objects include, but not limited to:
 * Mechanical Equipment
 * Electrical Equipment
 * Lighting Fixtures
 * Security Devices
 
+![Create Generic Object](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/GenericObject_1.png)
+Sample above creates Mechanical Equipment family in the model
 
 ### Sheets
 
