@@ -77,6 +77,8 @@ If symbol does not exists in project and Family Library then:
 ```
 [oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> RevitFilePreview
 ```
-Revit File Preview can be used to preview information about Revit files such as Family (*.) or project (*.rvt) to view basic file information saved in metadata. You do not need to run Revit in background to get access to this information.
+Revit File Preview can be used to preview information about Revit files such as Family (*.rfa) or project (*.rvt) to view basic file information saved in metadata. You do not need to run Revit in background to get access to this information.
 
+![RevitFilePreview - Read Data](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/RevitFilePreview_1.png)
 
+Scripts above reads OmniClass number, Category name and Family types names from Mechanical Equipment families saved in specific directory.
