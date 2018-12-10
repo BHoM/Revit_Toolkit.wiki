@@ -26,8 +26,24 @@ Sample above creates Mechanical Equipment family in the model
 ```
 [oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet
 ```
+Sheets are used to exchange information between Revit Sheets Elements and BHoM Objects.
+
+![Create Sheet](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet_1.png)
+
+Sample above creates new A01 Schematic sheet
+
+![Read Sheet Names](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet_2.png)
+
+Sample above lists names of all sheets available in project.
 
 ### View Plans
+```
+[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan
+```
+Sheets are used to exchange information between Revit Sheets Elements and BHoM Objects.
+
+![Pull ViewPlan Parameter](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan_1.png)
+Sample above lists BHE_View Group parameter value of all View Plans in project.
 
 ### Viewports
 
