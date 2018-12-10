@@ -1,6 +1,6 @@
 ### Drafting Objects
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> DraftingObject
+[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> DraftingObject
 ```
 Drafting Objects are used to exchange information between view specific (usually 2D) Revit Elements and BHoM Objects. The following Revit elements are considered as view specific:
 * Generic Annotation
@@ -11,7 +11,7 @@ Sample above creates Detail Item symbol on Drafting view called Schematic
 
 ### Generic Objects
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> GenericObject
+[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> GenericObject
 ```
 Generic object are all the Revit elements which contains 3D geometry and are not fully defined in BH.oM namespace. The generic objects include, but not limited to:
 * Mechanical Equipment
@@ -24,7 +24,7 @@ Sample above creates Mechanical Equipment family in the model
 
 ### Sheets
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet
+[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet
 ```
 Sheets are used to exchange information between Revit Sheets Elements and BHoM Objects.
 
@@ -38,7 +38,7 @@ Sample above lists names of all sheets available in project.
 
 ### View Plans
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan
+[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan
 ```
 View Plans are used to exchange information between Revit View Plan Elements and BHoM Objects.
 
@@ -47,7 +47,7 @@ Sample above lists BHE_View Group parameter value of all View Plans in project.
 
 ### Viewports
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> Viewport
+[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Viewport
 ```
 Viewports are used to exchange information between Revit Viewport placed on sheet and BHoM Objects.
 
@@ -57,7 +57,7 @@ Sample above creates sheet and place viewport on it.
 
 ### Family Libraries
 ```
-[oM-> CreateObject] oM-> Adapters -> Revit -> Generic -> FamilyLibrary
+[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> FamilyLibrary
 ```
 FamilyLibrary is responsible for loading missing Family Symbols to the project. You can specify directories and files from where Revit_Toolkit push request will load family if not exists in the project. 
 
@@ -74,4 +74,9 @@ If symbol does not exists in project and Family Library then:
 2. If project does not contain family with the same name but Family Library does then RevitAdapter will load first available symbol from Family Libarary and then rename it to match Push request  
 
 ### Revit File Previews
+```
+[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> RevitFilePreview
+```
+Revit File Preview can be used to preview information about Revit files such as Family (*.) or project (*.rvt) to view basic file information saved in metadata. You do not need to run Revit in background to get access to this information.
+
 
