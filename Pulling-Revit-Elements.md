@@ -34,7 +34,7 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
 ![ActiveWorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/ActiveWorksetFilterQuery_1.png)
-Sample above demonstrate how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects. 
+Sample above demonstrate how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects.
 
 ### CategoryFilterQuery
 ```
@@ -70,10 +70,19 @@ There are two logical filter queries which allows to combine multiple filter que
 
 ![LogicalOrFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/LogicalOrFilterQuery_1.png)
 
-Above script combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria:
-1. Family Name has to be equal to Rectangular Duct or,
-2. Family Name has to be equal Round Duct and Family Type name equal to BHE_Ducts_PVC_Round / Tap or,
-3. Family Name has to be equal Round Duct and Family Type name equal BHE_Ducts_Galvanised_Pressed Bend / Spigot
+Above script combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria **A or B or C**:
+1. Family Name has to be equal to Rectangular Duct **(A)** or,
+2. Family Name has to be equal Round Duct and Family Type name equal to BHE_Ducts_PVC_Round / Tap **(B)** or,
+3. Family Name has to be equal Round Duct and Family Type name equal BHE_Ducts_Galvanised_Pressed Bend / Spigot **(C)**
+
+![LogicalAndFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/LogicalAndFilterQuery_1.png)
+
+Above script combines three filter queries **(A and B) or C**:
+1. Logical And Filter Query which combines: Category Filter Query (Category Name has to be equal to Duct Fittings) **(A)** and Family Filter Query (FamilyTypeName equals Galvanised) **(B)** or,
+2. Family Filter Query (Family Name equals Rectagular Duct and Familt Type Name equals BHE_Ducts_Galvanised_Reducing Bend / Shoe) **(C)**
+
+
+
 
 ### OpenWorksetsFilterQuery
 ```
