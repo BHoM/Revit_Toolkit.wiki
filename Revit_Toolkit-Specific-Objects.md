@@ -23,10 +23,13 @@ Generic object are all the Revit elements which contains 3D geometry and are not
 Sample above creates Mechanical Equipment family in the model
 
 ### Sheets
+```
+[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet
+```
 
 ### View Plans
 
-### Viewport
+### Viewports
 
 ### Family Libraries
 ```
