@@ -46,6 +46,14 @@ View Plans are used to exchange information between Revit View Plan Elements and
 Sample above lists BHE_View Group parameter value of all View Plans in project.
 
 ### Viewports
+```
+[oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> Viewport
+```
+Viewports are used to exchange information between Revit Viewport placed on sheet and BHoM Objects.
+
+![Create Viewport](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Viewport_1.png)
+
+Sample above creates sheet and place viewport on it.
 
 ### Family Libraries
 ```
