@@ -40,7 +40,7 @@ Sample above lists names of all sheets available in project.
 ```
 [oM-> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan
 ```
-Sheets are used to exchange information between Revit Sheets Elements and BHoM Objects.
+View Plans are used to exchange information between Revit View Plan Elements and BHoM Objects.
 
 ![Pull ViewPlan Parameter](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan_1.png)
 Sample above lists BHE_View Group parameter value of all View Plans in project.
