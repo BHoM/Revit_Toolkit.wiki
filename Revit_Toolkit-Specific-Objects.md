@@ -81,4 +81,4 @@ Revit File Preview can be used to preview information about Revit files such as 
 
 ![RevitFilePreview - Read Data](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/RevitFilePreview_1.png)
 
-Scripts above reads OmniClass number, Category name and Family types names from Mechanical Equipment families saved in specific directory.
+Script above reads OmniClass number, Category name and Family types names from Mechanical Equipment families saved in specific directory.
