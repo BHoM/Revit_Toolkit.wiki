@@ -33,13 +33,20 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 ``` 
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
+![ActiveWorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/ActiveWorksetFilterQuery_1.png)
+Sample above demonstrate how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects. 
+
 ### CategoryFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> CategoryFilterQuery
 ``` 
 CategoryFilterQuery allows to pull Revit Elements by providing name of Revit Category.
 
-Category name input can be determined using Revit Interface by selecting element and looking at its properties. 
+Category name input can be determined using Revit Interface by selecting element and looking at its properties.
+
+![CategoryFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/CategoryFilterQuery_1.png)
+
+Script above shows how to pull all selected Windows from Revit model and convert it to Environmental elements (BuilidngElement)
 
 ### FamilyFilterQuery
 ```
@@ -47,7 +54,10 @@ Category name input can be determined using Revit Interface by selecting element
 ``` 
 FamilyFilterQuery allows to pull Revit Elements by given Family name and Family Type name. You have to provide at least one input to this query otherwise no elements will be pulled. You can pull Loadable Families and System Families using this node.
 
-You can use Revit interface to check required inputs for FamilyFilterQuery. Family Name and Family Type Name can be found under Type Properties. In this case, System Families prefix "System Family:" shall be omitted for Family name input.  
+You can use Revit interface to check required inputs for FamilyFilterQuery. Family Name and Family Type Name can be found under Type Properties. In this case, System Families prefix "System Family:" shall be omitted for Family name input.
+
+![FamilyFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/FamilyFilterQuery_1.png)
+Script above pulls all elements with given family type name and collects information from System Name parameter.
 
 ### Logical Filter Queries
 ```
@@ -56,7 +66,14 @@ You can use Revit interface to check required inputs for FamilyFilterQuery. Fami
 ``` 
 There are two logical filter queries which allows to combine multiple filter queries:
 * LogicalAndFilterQuery - combines filter queries by logical and operator. All separate queries have to be fulfilled to pull specific Revit element.
-* LogicalOrFilterQuery - combines filter queries by logical or operator. At least one filter query have to be fulfilled to pull specific Revit element.  
+* LogicalOrFilterQuery - combines filter queries by logical or operator. At least one filter query have to be fulfilled to pull specific Revit element.
+
+![LogicalOrFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/LogicalOrFilterQuery_1.png)
+
+Above script combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria:
+1. Family Name has to be equal to Rectangular Duct or,
+2. Family Name has to be equal Round Duct and Family Type name equal to BHE_Ducts_PVC_Round / Tap or,
+3. Family Name has to be equal Round Duct and Family Type name equal BHE_Ducts_Galvanised_Pressed Bend / Spigot
 
 ### OpenWorksetsFilterQuery
 ```
