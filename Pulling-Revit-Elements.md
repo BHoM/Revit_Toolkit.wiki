@@ -81,13 +81,17 @@ Above script combines three filter queries **(A and B) or C**:
 1. Logical And Filter Query which combines: Category Filter Query (Category Name has to be equal to Duct Fittings) **(A)** and Family Filter Query (FamilyTypeName equals Galvanised) **(B)** or,
 2. Family Filter Query (Family Name equals Rectagular Duct and Familt Type Name equals BHE_Ducts_Galvanised_Reducing Bend / Shoe) **(C)**
 
-
-
-
 ### OpenWorksetsFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> OpenWorksetsFilterQuery
 ``` 
+
+OpenWorksetsFilterQuery allows for pulling Revit elements which are assigned to currently open worksets.
+
+![OpenWorksetsFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/OpenWorksetsFilterQuery_1.png) 
+
+This sample shows how to pull all Winodws from worksets which are currently open.
+
 ### SelectionFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SelectionFilterQuery
