@@ -156,6 +156,10 @@ Script above shows how to pull parameter value from specific View Template.
 ``` 
 WorksetFilterQuery allows to pull Revit elements from given worksets. Provide worksets names to pull elements using this query.
 
+![WorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/WorksetFilterQuery_1.png)
+
+Script above pulls all Revit MEPCurve instances (pipes and ducts) from workset called MEP.
+
 ## Additional Properties for Filter Queries
 You can setup some additional parameters to determine behaviour of the pull method:
 * Pull Edges
