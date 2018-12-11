@@ -182,6 +182,8 @@ Above scripts demonstrate how to pull edges geometry from all ducts and pipes in
 [Engine -> Query] Adapters -> DefaultDiscipline
 ```
 
- 
+You can specify different Discipline for each Filter Query. This allows to to pull bunch of objects which belongs to different disciplines via one pull request.  
 
+![Dafault Discipline](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/DefaultDiscipline_1.png)
 
+Sample above demonstrate how to use Default Discipline property. Scripts pulls all walls from the model as Environmental BHoM objects and Floors and Structural BHoM objects.
