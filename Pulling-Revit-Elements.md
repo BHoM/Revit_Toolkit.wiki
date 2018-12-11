@@ -146,6 +146,10 @@ Script above shows how to pull information from selected instances of Revit Text
 ``` 
 ViewTemplateFilterQuery allows to pull Revit View Templates. You can pull all View Templates or View Template with given name.
 
+![ViewTemplateFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/ViewTemplateFilterQuery_1.png)
+
+Script above shows how to pull parameter value from specific View Template.
+
 ### WorksetFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> WorksetFilterQuery
