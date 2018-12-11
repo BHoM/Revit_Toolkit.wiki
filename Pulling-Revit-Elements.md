@@ -172,6 +172,10 @@ You can setup some additional parameters to determine behaviour of the pull meth
 ``` 
 Pull Edges property allows to specify if edges of the Revit elements shall be pulled to BHoM object. The edges will be pulled only from elements which have 3D geometry. Edges will be stored in CustomData of BHoM object under "Revit_Edges" parameter.
 
+![Pull Edges](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/PullEdges_1.png)
+
+Above scripts demonstrate how to pull edges geometry from all ducts and pipes in the model.
+
 ### Default Discipline
 ```
 [Engine -> Modify] Adapters -> SetDefaultDiscipline
