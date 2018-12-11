@@ -101,11 +101,20 @@ SelectionFilterQuery allows you to pull specific Revit Elements by:
 * Provided ElementIds of Revit elements. One of the ways to get ElementId from Revit model is by selecting element and using "IDs of Selection" tool. 
 * Provided UniqueIds of Revit elements
 
+![SelectionFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/SelectionFilterQuery_1.png)
+
+Above script combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria **A or B or C**:
+1. Element has to be selected **(A)** or,
+2. Element Id has to be equal to 1250770 or 1252531 **(B)** or,
+3. Element UniqueId has to be equal to 00496ec7-5dfc-47be-b15a-c76aeba9d3be-001315cf **(C)**
+
 ### SelectionSetFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SelectionSetFilterQuery
 ``` 
 SelectionSetFilterQuery allows to pull Revit Elements saved in specific Revit Selection Filter. Provide Selection Filter name to pull elements using this query.
+
+
 
 ### SpaceFilterQuery
 ```
