@@ -114,19 +114,31 @@ Above script combines three separate Family Filter Queries into one logical Quer
 ``` 
 SelectionSetFilterQuery allows to pull Revit Elements saved in specific Revit Selection Filter. Provide Selection Filter name to pull elements using this query.
 
+Selection Set can be defined via Revit UI (Save Selection, Load Selection, Edit Selection buttons):
+![Revit Edit Filter](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/RevitEditFilters_1.PNG)
 
+Script below pulls elements saved in two separate selection sets:
+![SelectionSetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/SelectionSetFilterQuery_1.png)
 
 ### SpaceFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SpaceFilterQuery
 ``` 
-SpaceFilterQuery allows you to pull all Revit Spaces from model. Provide pullEdges input for the query to determine if edges of the spaces shall be provided or not. 
+SpaceFilterQuery allows you to pull all Revit Spaces from model. Provide pullEdges input for the query to determine if edges of the spaces shall be provided or not.
+
+![SpaceFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/SpaceFilterQuery_1.png)
+
+Above script shows how to pull edges of all spaces in the model. 
 
 ### TypeNameFilterQuery
 ```
 [Adapter -> CreateQuery] DataManipulation -> FilterQuery -> TypeNameFilterQuery
 ``` 
-TypeNameFilterQuery allows to pull Revit Elements by providing Revit class name of elements.
+TypeNameFilterQuery allows to pull Revit Elements by providing Revit class name of elements. Class name has to inherit from Element and be defined within Autodesk.Revit.DB namespace.
+
+![TypeNameFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/TypeNameFilterQuery_1.png)
+
+Script above shows how to pull information from selected instances of Revit TextNote class. 
 
 ### ViewTemplateFilterQuery
 ```
