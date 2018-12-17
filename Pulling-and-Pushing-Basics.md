@@ -25,5 +25,5 @@ All user visible parameters available for Revit Element are saved under CustomDa
 7. **Revit_edges** - CustomData witch stores information about edges of Revit Element. Edges of Element are pulled when PullEdges parameter of FilterQuery provided to Pull method is set to true (more information: [Pull Edges](https://github.com/BHoM/Revit_Toolkit/wiki/Pulling-Revit-Elements#pull-edges))
 
 ## Pushing BHoM Objects
-Push method and Revit Adapter is used to pull elements from Revit to BHoM enviroment. 
+BHoM Push method and Revit Adapter is used to push elements from BHoM enviroment to Revit document. 
 
