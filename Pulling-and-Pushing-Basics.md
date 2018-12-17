@@ -28,6 +28,12 @@ All user visible parameters available for Revit Element are saved under CustomDa
 BHoM Push method and Revit Adapter is used to push elements from BHoM environment to Revit document.
 
 Currently, there are two main processes when pushing BHoM Objects to Revit:
-1. Update or Replace - If Revit Adapter finds match between BHoM Object and Revit Element then default behaviour is to replace existing Revit Element. Therefore it will remove and then create new Revit Element based on BHoM object. Replace property in General Settings of Revit Adapter has to be set to false to force Revit to keep existing Element and update its parameters.
-2. Create New - If Revit Adapter does not find matching BHoM Object and Revit Element then new Revit Element is created based on BHoM object.
+1. Create New - If Revit Adapter does not find matching BHoM Object and Revit Element then new Revit Element is created based on BHoM object.
+2. Update or Replace - If Revit Adapter finds match between BHoM Object and Revit Element then default behaviour is to replace existing Revit Element. Therefore it will remove and then create new Revit Element based on BHoM object. Replace property in General Settings of Revit Adapter has to be set to false to force Revit to keep existing Element and update its parameters.
+
+![Push BHoM Object](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/PushingBHoMObject._1.png)
+
+Sample above shows how to update Width parameter of Revit Element with given ElementId.
+
+
 
