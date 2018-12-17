@@ -22,7 +22,7 @@ All user visible parameters available for Revit Element are saved under CustomDa
 6. Revit_familyName - Family Name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_FAMILY_PARAM)
 7. Revit_familyTypeName - Family Type Name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_TYPE_PARAM)
 8. Revit_categoryName - Category name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_CATEGORY_PARAM)
-7. Revit_edges - CustomData witch stores information about edges of Revit Element (more information: )
+7. Revit_edges - CustomData witch stores information about edges of Revit Element. Edges of Element are pulled when PullEdges parameter of FilterQuery provided to Pull method is set to true (more information: [Pull Edges](https://github.com/BHoM/Revit_Toolkit/wiki/Pulling-Revit-Elements#pull-edges))
 
 
 
