@@ -13,4 +13,18 @@ To pull elements from Revit to BHoM pull method and Revit Adapter is used. Curre
 2. Revit Element will be translated to GenericObject when its location can be traslated to BHoM (Point, Curve etc.) and Element is view specific (example. Revit Annotation)
 3. If condition 1 and 2 has not been met then Adapter converts Revit Element directly to BHoMObject
 
+All user visible parameters available for Revit Element are saved under CustomData of BHoM object. There are couple of hard-coded parameters included in CustomData wich helps to manipulate and identify related Revit Element. There are following hard-coded parameters:
+1. Revit_id - Id of Revit Adapter
+2. Revit_elementId - Id of Revit Element (Element.Id.IntegerValue)
+3. Revit_worksetId - Id of Workset where Revit Element belongs to (Element.WorksetId.IntegerValue)
+4. Revit_spaceId - Id of Revit Space which encloses Revit Element. This CustomData parameter is also used to store information about bounding elements (if pulled from Revit EnergyAnalysisDetailModel Autodesk.Revit.DB.Analysis.EnergyAnalysisDetailModel) 
+5. Revit_adjacentSpaceId - Id of Adjacent Revit Space (this information is included if pulled from Revit EnergyAnalysisDetailModel Autodesk.Revit.DB.Analysis.EnergyAnalysisDetailModel)
+6. Revit_familyName - Family Name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_FAMILY_PARAM)
+7. Revit_familyTypeName - Family Type Name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_TYPE_PARAM)
+8. Revit_categoryName - Category name of Revit Element (stored in Revit Built-In parameter BuiltInParameter.ELEM_CATEGORY_PARAM)
+7. Revit_edges - CustomData witch stores information about edges of Revit Element (more information: )
+
+
+
+
 ## Pushing BHoM Objects
