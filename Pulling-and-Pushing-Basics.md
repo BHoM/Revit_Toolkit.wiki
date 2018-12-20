@@ -6,6 +6,10 @@ To be able to allow communication between Revit and BHoM you need to allow acces
 
 If you do not allow for loading Cobra External Application then Revit_Toolkit will be disconnected and it will not be possible to send/receive information from Revit.
 
+General Rules:
+1. To re-run script set active for RevitAdapter to false, run script, set active to true and re-run again
+2. Revit_Toolkit can be used for Dynamo in Sandbox mode. In this case open Revit before starting Dynamo in sandbox mode.
+
 ## Pulling Revit Elements
 
 Pull method and Revit Adapter is used to pull elements from Revit to BHoM enviroment. Currently, pull method is limited to Revit objects which inherits from Adutodesk.Revit.DB.Element. If BHoM version of Revit element is not defined then Pull method will generate BHoM GenericObject, DraftingObject or BHoMObject:
