@@ -1,6 +1,6 @@
 ## Revit Adapter
 ```
-[Adapter -> Adapter] Revit -> revitAdapter
+[Adapter -> CreateAdapter] Revit -> revitAdapter
 ```
 RevitAdapter Node allows to provide two inputs:
 * revitSettings
@@ -8,7 +8,7 @@ RevitAdapter Node allows to provide two inputs:
 
 ## Revit Settings
 ```
-[oM -> BHoMObj] Adapters -> Settings -> revitSettings
+[oM -> CreateObject] Adapters -> Settings -> revitSettings
 ```
 
 Revit Settings allows to determine behaviour of Pull and Push method for Revit_Toolkit. RevitSettings are grouped into following items:
@@ -16,9 +16,12 @@ Revit Settings allows to determine behaviour of Pull and Push method for Revit_T
 * familyLoadSettings
 * generalSettings
 
+Changing RevitSettings assigned to RevitAdapter:
+![RevitSettings](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Settings/RevitSettings_1.png)
+
 ## Connection Settings
 ```
-[oM -> BHoMObj] Adapters -> Settings -> connectionSettings
+[oM -> CreateObject] Adapters -> Settings -> connectionSettings
 ```
 Connection settings define the way how Revit_Adapter will be connecting with Revit. You can determine here such parameters as:
 * Push Port - Port data will be pushed through to Revit
@@ -27,7 +30,7 @@ Connection settings define the way how Revit_Adapter will be connecting with Rev
 
 ## Family Load Settings
 ```
-[oM -> BHoMObj] Adapters -> Settings -> familyLoadSettings
+[oM -> CreateObject] Adapters -> Settings -> familyLoadSettings
 ```
 Family Load Settings determine the behaviour of Revit for the situation where the specific family or family type which describe BHoM object is not available in the model. You can specify here following parameters:
 * Family Library - determine where Revit_Adapter will be looking for missing families. Family Library allows user to specify directory or path to be looked for.
@@ -36,7 +39,7 @@ Family Load Settings determine the behaviour of Revit for the situation where th
 
 ## General Settings
 ```
-[oM -> BHoMObj] Adapters -> Settings -> generalSettings
+[oM -> CreateObject] Adapters -> Settings -> generalSettings
 ```
 This class controls general settings of Revit_Adapter such as:
 * Default Discipline - Default discipline Revit elements will be converted to. This parameter is relevant in situations when discipline could not be determine in obvious way. It controls behaviour of pull method form the model when using some of the queries such as ActiveWorksetFilterQuery or SelectionFilterQuery and elements could be covered to more than one disciple example: Revit wall can be converted to BHoM StructuralPanel (Structural discipline) or BHoM BuildingElement (Environmental discipline). There are Filter Queries which explicitly determine discipline of pulled Revit elements and default discipline parameter is omitted in this case example: FilterQuery where as input BHoM StructuralPanel type provided.
