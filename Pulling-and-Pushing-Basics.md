@@ -37,7 +37,7 @@ Currently, there are two main processes when pushing BHoM Objects to Revit:
 
 ![Push BHoM Object](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/PushingBHoMObject._1.png)
 
-Sample above shows how to update Width parameter of Revit Element with given ElementId.
+Sample above [[Updating Parameters.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pushing%20BHoM%20Objects/Updating%20Parameters.dyn)] shows how to update Width parameter of Revit Element with given ElementId.
 
 
 
