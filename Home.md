@@ -10,6 +10,4 @@ Revit tools for use in other applications and repositories, and for the Revit to
 
 [**Revit_Toolkit Specific Objects**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Revit_Toolkit-Specific-Objects)
 
-[**Samples**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Samples)
-
 [**References**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/References)
