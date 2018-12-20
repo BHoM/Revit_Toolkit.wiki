@@ -17,3 +17,7 @@ The following order is used to find matching element:
 2. ElementId of Element stored in CustomData of BHoMObject (Revit_elementId)
 
 Pinned elements will not be removed and Read-only parameters will not be updated.
+
+![Updating TitleBlock Parameters](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/UpdatingTitleBlock_1.png)
+
+The above script presents how to update parameter of existing TitleBlock
