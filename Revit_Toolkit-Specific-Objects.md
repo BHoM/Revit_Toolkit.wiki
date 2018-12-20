@@ -7,7 +7,7 @@ Drafting Objects are used to exchange information between view specific (usually
 * Detail Components
 
 ![Create Drafting Object](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/DraftingObject_1.png)
-Sample above creates Detail Item symbol on Drafting view called Schematic
+Sample above [[DraftingObject - Create Instance.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/DraftingObject%20-%20Create%20Instance.dyn)] creates Detail Item symbol on Drafting view called Schematic
 
 ### Generic Objects
 ```
@@ -34,7 +34,7 @@ Sample above creates new A01 Schematic sheet
 
 ![Read Sheet Names](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet_2.png)
 
-Sample above lists names of all sheets available in project.
+Sample above [[Sheet - Get Sheet Names.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet%20-%20Get%20Sheet%20Names.dyn)] lists names of all sheets available in project.
 
 ### View Plans
 ```
@@ -43,7 +43,8 @@ Sample above lists names of all sheets available in project.
 View Plans are used to exchange information between Revit View Plan Elements and BHoM Objects.
 
 ![Pull ViewPlan Parameter](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan_1.png)
-Sample above lists BHE_View Group parameter value of all View Plans in project.
+
+Sample above [[ViewPlan - Pull Parameter.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan%20-%20Pull%20Parameter.dyn)] lists BHE_View Group parameter value of all View Plans in project.
 
 ### Viewports
 ```
@@ -60,7 +61,6 @@ Sample above creates sheet and place viewport on it.
 [oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> FamilyLibrary
 ```
 FamilyLibrary is responsible for loading missing Family Symbols to the project. You can specify directories and files from where Revit_Toolkit push request will load family if not exists in the project. 
-
 
 ![Family Library Script](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/FamilyLibrary_1.png)
 Pushing new family Instance to the model. Family will be placed at point (0,5,0). If provided symbol (BHE_MechanicalEquipment_AHUPlant_AHUSupplyOnly : AHU Supply Only) does not exists then provided folder directory will be looked through. 
@@ -81,4 +81,4 @@ Revit File Preview can be used to preview information about Revit files such as 
 
 ![RevitFilePreview - Read Data](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/RevitFilePreview_1.png)
 
-Script above reads OmniClass number, Category name and Family types names from Mechanical Equipment families saved in specific directory.
+Script above [[RevitFilePreview - Read Data.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/RevitFilePreview%20-%20Read%20Data.dyn)] reads OmniClass number, Category name and Family types names from Mechanical Equipment families saved in specific directory.
