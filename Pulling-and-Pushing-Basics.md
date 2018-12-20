@@ -12,7 +12,7 @@ General Rules:
 
 ## Pulling Revit Elements
 
-Pull method and Revit Adapter is used to pull elements from Revit to BHoM enviroment. Currently, pull method is limited to Revit objects which inherits from Adutodesk.Revit.DB.Element. If BHoM version of Revit element is not defined then Pull method will generate BHoM GenericObject, DraftingObject or BHoMObject:
+Pull method and Revit Adapter is used to pull elements from Revit to BHoM enviroment. Currently, pull method is limited to Revit objects which inherits from Adutodesk.Revit.DB.Element. If BHoM equivalent of Revit Element is not defined then Pull method will generate BHoM GenericObject, DraftingObject or BHoMObject:
 1. Revit Element will be translated to GenericObject when its location can be traslated to BHoM (Point, Curve etc.) and Element is not view specific 
 2. Revit Element will be translated to GenericObject when its location can be traslated to BHoM (Point, Curve etc.) and Element is view specific (example. Revit Annotation)
 3. If condition 1 and 2 has not been met then Adapter converts Revit Element directly to BHoMObject
