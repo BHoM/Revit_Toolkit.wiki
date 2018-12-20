@@ -34,7 +34,7 @@ Following Revit_Toolkit specific filters can be used to pull Revit Elements:
 ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 
 ![ActiveWorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/ActiveWorksetFilterQuery_1.png)
-Sample above demonstrate how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects.
+Sample above [[FilterQuery - ActiveWorksetFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20ActiveWorksetFilterQuery.dyn)] demonstrates how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects.
 
 ### CategoryFilterQuery
 ```
@@ -46,7 +46,7 @@ Category name input can be determined using Revit Interface by selecting element
 
 ![CategoryFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/CategoryFilterQuery_1.png)
 
-Script above shows how to pull all selected Windows from Revit model and convert it to Environmental elements (BuilidngElement)
+Script above [[FilterQuery - CategoryFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20CategoryFilterQuery.dyn)] shows how to pull all selected Windows from Revit model and convert it to Environmental elements (BuilidngElement)
 
 ### FamilyFilterQuery
 ```
@@ -57,7 +57,7 @@ FamilyFilterQuery allows to pull Revit Elements by given Family name and Family 
 You can use Revit interface to check required inputs for FamilyFilterQuery. Family Name and Family Type Name can be found under Type Properties. In this case, System Families prefix "System Family:" shall be omitted for Family name input.
 
 ![FamilyFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/FamilyFilterQuery_1.png)
-Script above pulls all elements with given family type name and collects information from System Name parameter.
+Script above [[FilterQuery - FamilyFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20FamilyFilterQuery.dyn)] pulls all elements with given family type name and collects information from System Name parameter.
 
 ### Logical Filter Queries
 ```
@@ -70,14 +70,14 @@ There are two logical filter queries which allows to combine multiple filter que
 
 ![LogicalOrFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/LogicalOrFilterQuery_1.png)
 
-Above script combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria **A or B or C**:
+Above script [[FilterQuery - LogicalOrFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20LogicalOrFilterQuery.dyn)] combines three separate Family Filter Queries into one logical Query so BoMObjects pulled from Revit have to meet following criteria **A or B or C**:
 1. Family Name has to be equal to Rectangular Duct **(A)** or,
 2. Family Name has to be equal Round Duct and Family Type name equal to BHE_Ducts_PVC_Round / Tap **(B)** or,
 3. Family Name has to be equal Round Duct and Family Type name equal BHE_Ducts_Galvanised_Pressed Bend / Spigot **(C)**
 
 ![LogicalAndFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/LogicalAndFilterQuery_1.png)
 
-Above script combines three filter queries **(A and B) or C**:
+Above script [[FilterQuery - LogicalAndFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20LogicalAndFilterQuery.dyn)] combines three filter queries **(A and B) or C**:
 1. Logical And Filter Query which combines: Category Filter Query (Category Name has to be equal to Duct Fittings) **(A)** and Family Filter Query (FamilyTypeName equals Galvanised) **(B)** or,
 2. Family Filter Query (Family Name equals Rectagular Duct and Familt Type Name equals BHE_Ducts_Galvanised_Reducing Bend / Shoe) **(C)**
 
@@ -138,7 +138,7 @@ TypeNameFilterQuery allows to pull Revit Elements by providing Revit class name 
 
 ![TypeNameFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/TypeNameFilterQuery_1.png)
 
-Script above shows how to pull information from selected instances of Revit TextNote class. 
+Script above [[FilterQuery - TypeNameFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20TypeNameFilterQuery.dyn)] shows how to pull information from selected instances of Revit TextNote class. 
 
 ### ViewTemplateFilterQuery
 ```
@@ -158,7 +158,7 @@ WorksetFilterQuery allows to pull Revit elements from given worksets. Provide wo
 
 ![WorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/WorksetFilterQuery_1.png)
 
-Script above pulls all Revit MEPCurve instances (pipes and ducts) from workset called MEP.
+Script above [[FilterQuery - WorksetFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20WorksetFilterQuery.dyn)] pulls all Revit MEPCurve instances (pipes and ducts) from workset called MEP.
 
 ## Additional Properties for Filter Queries
 You can setup some additional parameters to determine behaviour of the pull method:
@@ -174,7 +174,7 @@ Pull Edges property allows to specify if edges of the Revit elements shall be pu
 
 ![Pull Edges](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/PullEdges_1.png)
 
-Above scripts demonstrate how to pull edges geometry from all ducts and pipes in the model.
+Above script [[FilterQuery - Pull Edges.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20Pull%20Edges.dyn)] demonstrates how to pull edges geometry from all ducts and pipes in the model.
 
 ### Default Discipline
 ```
@@ -186,4 +186,4 @@ You can specify different Discipline for each Filter Query. This allows to to pu
 
 ![Dafault Discipline](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/DefaultDiscipline_1.png)
 
-Sample above demonstrate how to use Default Discipline property. Scripts pulls all walls from the model as Environmental BHoM objects and Floors and Structural BHoM objects.
+Sample above [[FilterQuery - Default Discipine.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20Default%20Discipine.dyn)] demonstrates how to use Default Discipline property. Scripts pulls all walls from the model as Environmental BHoM objects and Floors and Structural BHoM objects.
