@@ -2,7 +2,7 @@
 
 BHoM Push method and Revit Adapter is used to push elements from BHoM environment to Revit document. If Revit Adapter does not find matching BHoM Object and Revit Element then new Revit Element is created based on BHoM object.
 
-The sample below shows how to create new TitleBlock instance on Sheet:
+The sample below [[Pushing TitleBlock.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pushing%20BHoM%20Objects/Pushing%20TitleBlock.dyn)] shows how to create new TitleBlock instance on Sheet:
 
 ![Pushing TitleBlock On Sheet](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/PushingTitleBlockOnSheet_1.png)
 
@@ -20,4 +20,4 @@ Pinned elements will not be removed and Read-only parameters will not be updated
 
 ![Updating TitleBlock Parameters](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/UpdatingTitleBlock_1.png)
 
-The above script presents how to update parameter of existing TitleBlock
+The above script [[Updating TitleBlock Parameters.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pushing%20BHoM%20Objects/Updating%20TitleBlock%20Parameters.dyn)] presents how to update parameter of existing TitleBlock
