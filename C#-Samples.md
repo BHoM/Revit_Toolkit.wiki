@@ -35,44 +35,44 @@ List <IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(aFilterQuery).Cast<IBHo
 ---
 Full sample of Windows Form implementation:
 ```
-    public partial class Form_Main : Form
-    {
-        public Form_Main()
-        {
-            InitializeComponent();
+ public partial class Form_Main : Form
+{
+	public Form_Main()
+	{
+		InitializeComponent();
 
-            string aDirectory = System.IO.Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location);
-            BH.Engine.Reflection.Compute.LoadAllAssemblies(aDirectory);
-        }
+		string aDirectory = System.IO.Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location);
+		BH.Engine.Reflection.Compute.LoadAllAssemblies(aDirectory);
+	}
 
-        private void Button_Pull_Click(object sender, EventArgs e)
-        {
-            ListBox_Main.Items.Clear();
+	private void Button_Pull_Click(object sender, EventArgs e)
+	{
+		ListBox_Main.Items.Clear();
 
-            RevitAdapter aRevitAdapter = new RevitAdapter(null, true);
+		RevitAdapter aRevitAdapter = new RevitAdapter(null, true);
 
-            //FilterQuery aFilterQuery = Create.LogicalAndFilterQuery(Create.CategoryFilterQuery("Mechanical Equipment"), Create.TypeNameFilterQuery("FamilyInstance"));
+		//FilterQuery aFilterQuery = Create.LogicalAndFilterQuery(Create.CategoryFilterQuery("Mechanical Equipment"), Create.TypeNameFilterQuery("FamilyInstance"));
 
-            FilterQuery aFilterQuery = Create.SelectionFilterQuery();
+		FilterQuery aFilterQuery = Create.SelectionFilterQuery();
 
-            List <IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(aFilterQuery).Cast<IBHoMObject>().ToList();
-            if (aIBHoMObjectList == null)
-            {
-                MessageBox.Show("Please Select elements in Revit Model");
-                return;
-            }
+		List <IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(aFilterQuery).Cast<IBHoMObject>().ToList();
+		if (aIBHoMObjectList == null)
+		{
+			MessageBox.Show("Please Select elements in Revit Model");
+			return;
+		}
 
-            foreach(IBHoMObject aIBHoMObject in aIBHoMObjectList)
-            {
-                ListBox_Main.Items.Add(string.Format("[{0}] {1} : {2} [Id: {3}]", aIBHoMObject.CategoryName(), aIBHoMObject.FamilyName(), aIBHoMObject.FamilyTypeName(), aIBHoMObject.ElementId()));
-            }
+		foreach(IBHoMObject aIBHoMObject in aIBHoMObjectList)
+		{
+			ListBox_Main.Items.Add(string.Format("[{0}] {1} : {2} [Id: {3}]", aIBHoMObject.CategoryName(), aIBHoMObject.FamilyName(), aIBHoMObject.FamilyTypeName(), aIBHoMObject.ElementId()));
+		}
 
-        }
+	}
 
-        private void Button_Close_Click(object sender, EventArgs e)
-        {
-            Close();
-        }
-    }
+	private void Button_Close_Click(object sender, EventArgs e)
+	{
+		Close();
+	}
+}
 ```
 Sample can be downloaded from [here](https://github.com/BHoM/samples/tree/master/Revit_Toolkit/C%23%20Samples)
