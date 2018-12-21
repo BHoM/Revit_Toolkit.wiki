@@ -8,7 +8,8 @@ If you do not allow for loading Cobra External Application then Revit_Toolkit wi
 
 General Rules:
 1. To re-run script set active for RevitAdapter to false, run script, set active to true and re-run again
-2. Revit_Toolkit can be used for Dynamo in Sandbox mode. In this case open Revit before starting Dynamo in sandbox mode.
+2. Revit_Toolkit can be used for Dynamo in Sandbox mode. In this case open Revit before starting Dynamo in sandbox mode
+3. Dynamo: always run scripts in Manual mode
 
 ## Pulling Revit Elements
 
