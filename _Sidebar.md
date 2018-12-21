@@ -10,6 +10,6 @@
 
 [**Revit_Toolkit Specific Objects**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Revit_Toolkit-Specific-Objects)
 
-[**C# Sample**](https://github.com/BHoM/Revit_Toolkit/wiki/C%23-Sample)
+[**C# Samples**](https://github.com/BHoM/Revit_Toolkit/wiki/C%23-Samples)
 
 [**References**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/References)
