@@ -1,10 +1,10 @@
 ## Introduction
 
-To be able to allow communication between Revit and BHoM you need to allow access for Revit_UI External Application. You can do it by clicking "Always Load" for following prompt:
+To be able to allow communication between Revit and BHoM you need to allow access for BHoM Revit External Application. You can do it by clicking "Always Load" for following prompt:
 
 ![Security Warning](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/General/Security%20Warning.png)
 
-If you do not allow for loading Revit_UI External Application then Revit_Toolkit will be disconnected and it will not be possible to send/receive information from Revit.
+If you do not allow for loading BHoM Revit External Application then Revit_Toolkit will be disconnected and it will not be possible to send/receive information from Revit.
 
 General Rules:
 1. To re-run script set active for RevitAdapter to false, run script, set active to true and re-run again
