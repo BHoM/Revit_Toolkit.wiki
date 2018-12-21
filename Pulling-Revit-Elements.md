@@ -35,6 +35,16 @@ ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 ![ActiveWorksetFilterQuery](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements/ActiveWorksetFilterQuery_1.png)
 Sample above [[FilterQuery - ActiveWorksetFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20ActiveWorksetFilterQuery.dyn)] demonstrates how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects.
 
+```
+            BH.oM.Adapters.Revit.Settings.GeneralSettings aGeneralSettings = BH.Engine.Adapters.Revit.Create.GeneralSettings(BH.oM.Adapters.Revit.Enums.Discipline.Environmental);
+
+            RevitAdapter aRevitAdapter = new RevitAdapter(BH.Engine.Adapters.Revit.Create.RevitSettings(null,null, aGeneralSettings), true);
+
+            FilterQuery aFilterQuery_1 = BH.Engine.Adapters.Revit.Create.ActiveWorksetFilterQuery();
+            FilterQuery aFilterQuery_2 = BH.Engine.Adapters.Revit.Create.TypeNameFilterQuery("Wall");
+
+            List<IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(BH.Engine.Adapters.Revit.Create.LogicalAndFilterQuery(aFilterQuery_1, aFilterQuery_2)).Cast<IBHoMObject>().ToList();
+```
 ### CategoryFilterQuery
 **_[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> CategoryFilterQuery_**
  
