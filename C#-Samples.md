@@ -75,4 +75,4 @@ Full sample of Windows Form implementation:
         }
     }
 ```
-Sample can be downloaded from [here](https://github.com/BHoM/samples/tree/master/Revit_Toolkit/C%23%20Sample)
+Sample can be downloaded from [here](https://github.com/BHoM/samples/tree/master/Revit_Toolkit/C%23%20Samples)
