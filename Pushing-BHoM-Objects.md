@@ -6,6 +6,19 @@ The sample below [[Pushing TitleBlock.dyn](https://github.com/BHoM/samples/blob/
 
 ![Pushing TitleBlock On Sheet](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pushing%20BHoM%20Objects/PushingTitleBlockOnSheet_1.png)
 
+```
+RevitAdapter aRevitAdapter = new RevitAdapter(null, true);
+
+string aFamilyName = "BHE_TitleBlocks_DrawingSheetA1";
+string aFamilyTypeName = "BHE_TitleBlocks_DrawingSheetA1";
+BH.oM.Geometry.Point aPoint = BH.Engine.Geometry.Create.Point(0, 0, 0);
+string aViewName = "E02 - Electrical Detail";
+
+BH.oM.Adapters.Revit.Elements.DraftingObject aDraftingObject = BH.Engine.Adapters.Revit.Create.DraftingObject(aFamilyName, aFamilyTypeName, aPoint, aViewName);
+
+List<IBHoMObject> aIBHoMObjectList = aRevitAdapter.Push(new IObject[] {aDraftingObject }).Cast<IBHoMObject>().ToList();
+```
+
 ## Updating Revit Elements
 
 Big part of the information we want to manipulate in model is stored in Revit Parameters. Therefore parameters are the main scope of the update process.
