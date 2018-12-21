@@ -1,7 +1,7 @@
 ### Drafting Objects
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> DraftingObject
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> DraftingObject_**
+
 Drafting Objects are used to exchange information between view specific (usually 2D) Revit Elements and BHoM Objects. The following Revit elements are considered as view specific:
 * Generic Annotation
 * Detail Components
@@ -10,9 +10,9 @@ Drafting Objects are used to exchange information between view specific (usually
 Sample above [[DraftingObject - Create Instance.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/DraftingObject%20-%20Create%20Instance.dyn)] creates Detail Item symbol on Drafting view called Schematic
 
 ### Generic Objects
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> GenericObject
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> GenericObject_**
+
 Generic object are all the Revit elements which contains 3D geometry and are not fully defined in BH.oM namespace. The generic objects include, but not limited to:
 * Mechanical Equipment
 * Electrical Equipment
@@ -23,9 +23,9 @@ Generic object are all the Revit elements which contains 3D geometry and are not
 Sample above creates Mechanical Equipment family in the model
 
 ### Sheets
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Sheet_**
+
 Sheets are used to exchange information between Revit Sheets Elements and BHoM Objects.
 
 ![Create Sheet](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet_1.png)
@@ -37,9 +37,9 @@ Sample above creates new A01 Schematic sheet
 Sample above [[Sheet - Get Sheet Names.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Sheet%20-%20Get%20Sheet%20Names.dyn)] lists names of all sheets available in project.
 
 ### View Plans
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> ViewPlan_**
+
 View Plans are used to exchange information between Revit View Plan Elements and BHoM Objects.
 
 ![Pull ViewPlan Parameter](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan_1.png)
@@ -47,9 +47,9 @@ View Plans are used to exchange information between Revit View Plan Elements and
 Sample above [[ViewPlan - Pull Parameter.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/ViewPlan%20-%20Pull%20Parameter.dyn)] lists BHE_View Group parameter value of all View Plans in project.
 
 ### Viewports
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Viewport
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Elements -> Viewport_**
+
 Viewports are used to exchange information between Revit Viewport placed on sheet and BHoM Objects.
 
 ![Create Viewport](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/Viewport_1.png)
@@ -57,9 +57,9 @@ Viewports are used to exchange information between Revit Viewport placed on shee
 Sample above creates sheet and place viewport on it.
 
 ### Family Libraries
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> FamilyLibrary
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> FamilyLibrary_**
+
 FamilyLibrary is responsible for loading missing Family Symbols to the project. You can specify directories and files from where Revit_Toolkit push request will load family if not exists in the project. 
 
 ![Family Library Script](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/FamilyLibrary_1.png)
@@ -74,9 +74,9 @@ If symbol does not exists in project and Family Library then:
 2. If project does not contain family with the same name but Family Library does then RevitAdapter will load first available symbol from Family Libarary and then rename it to match Push request  
 
 ### Revit File Previews
-```
-[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> RevitFilePreview
-```
+
+**_[oM -> CreateObject] oM-> Adapters -> Revit -> Generic -> RevitFilePreview_**
+
 Revit File Preview can be used to preview information about Revit files such as Family (*.rfa) or project (*.rvt) to view basic file information saved in metadata. You do not need to run Revit in background to get access to this information.
 
 ![RevitFilePreview - Read Data](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/RevitFilePreview_1.png)
