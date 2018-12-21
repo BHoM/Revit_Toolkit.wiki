@@ -1,6 +1,6 @@
 To be able to use Revit_Toolkit for .NET please make sure you have all necessary [references](https://github.com/BHoM/Revit_Toolkit/wiki/References).
 
-![BHoM Pull Sample](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/C%23%20Sample/BHoMPullSample_1.gif)
+![BHoM Pull Sample](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/C%23%20Samples/BHoMPullSample_1.gif)
 
 Please follow steps below to pull BHoM Objects from Revit via Revit_Toolkit:
 1. Load Assemblies
