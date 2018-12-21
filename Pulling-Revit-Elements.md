@@ -58,6 +58,7 @@ Script above [[FilterQuery - FamilyFilterQuery.dyn](https://github.com/BHoM/samp
 
 ### Logical Filter Queries
 **_[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> LogicalAndFilterQuery_**
+
 **_[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> LogicalOrFilterQuery_**   
 
 There are two logical filter queries which allows to combine multiple filter queries:
@@ -155,6 +156,7 @@ You can setup some additional parameters to determine behaviour of the pull meth
 
 ### Pull Edges
 **_[Engine -> Modify] Adapters -> SetPullEdges_**
+
 **_[Engine -> Query] Adapters -> PullEdges_**
  
 Pull Edges property allows to specify if edges of the Revit elements shall be pulled to BHoM object. The edges will be pulled only from elements which have 3D geometry. Edges will be stored in CustomData of BHoM object under "Revit_Edges" parameter.
