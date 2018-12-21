@@ -36,14 +36,14 @@ ActiveWorksetFilterQuery allows to pull Revit Elements from Active Revit Workset
 Sample above [[FilterQuery - ActiveWorksetFilterQuery.dyn](https://github.com/BHoM/samples/blob/master/Revit_Toolkit/Pulling%20Revit%20Elements/FilterQuery%20-%20ActiveWorksetFilterQuery.dyn)] demonstrates how to pull all Revit Walls from Active Workset and convert it to BHoM Enviromental Objects.
 
 ```
-            BH.oM.Adapters.Revit.Settings.GeneralSettings aGeneralSettings = BH.Engine.Adapters.Revit.Create.GeneralSettings(BH.oM.Adapters.Revit.Enums.Discipline.Environmental);
+BH.oM.Adapters.Revit.Settings.GeneralSettings aGeneralSettings = BH.Engine.Adapters.Revit.Create.GeneralSettings(BH.oM.Adapters.Revit.Enums.Discipline.Environmental);
 
-            RevitAdapter aRevitAdapter = new RevitAdapter(BH.Engine.Adapters.Revit.Create.RevitSettings(null,null, aGeneralSettings), true);
+RevitAdapter aRevitAdapter = new RevitAdapter(BH.Engine.Adapters.Revit.Create.RevitSettings(null,null, aGeneralSettings), true);
 
-            FilterQuery aFilterQuery_1 = BH.Engine.Adapters.Revit.Create.ActiveWorksetFilterQuery();
-            FilterQuery aFilterQuery_2 = BH.Engine.Adapters.Revit.Create.TypeNameFilterQuery("Wall");
+FilterQuery aFilterQuery_1 = BH.Engine.Adapters.Revit.Create.ActiveWorksetFilterQuery();
+FilterQuery aFilterQuery_2 = BH.Engine.Adapters.Revit.Create.TypeNameFilterQuery("Wall");
 
-            List<IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(BH.Engine.Adapters.Revit.Create.LogicalAndFilterQuery(aFilterQuery_1, aFilterQuery_2)).Cast<IBHoMObject>().ToList();
+List<IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(BH.Engine.Adapters.Revit.Create.LogicalAndFilterQuery(aFilterQuery_1, aFilterQuery_2)).Cast<IBHoMObject>().ToList();
 ```
 ### CategoryFilterQuery
 **_[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> CategoryFilterQuery_**
@@ -111,6 +111,18 @@ Above script combines three separate Family Filter Queries into one logical Quer
 1. Element has to be selected **(A)** or,
 2. Element Id has to be equal to 1250770 or 1252531 **(B)** or,
 3. Element UniqueId has to be equal to 00496ec7-5dfc-47be-b15a-c76aeba9d3be-001315cf **(C)**
+
+```
+RevitAdapter aRevitAdapter = new RevitAdapter(null, true);
+
+FilterQuery aFilterQuery_1 = BH.Engine.Adapters.Revit.Create.SelectionFilterQuery();
+FilterQuery aFilterQuery_2 = BH.Engine.Adapters.Revit.Create.SelectionFilterQuery(new int[] { 1250770, 1252531 });
+FilterQuery aFilterQuery_3 = BH.Engine.Adapters.Revit.Create.TypeNameFilterQuery("00496ec7-5dfc-47be-b15a-c76aeba9d3be-001315cf");
+
+FilterQuery aFilterQuery = BH.Engine.Adapters.Revit.Create.LogicalOrFilterQuery(new FilterQuery[] { aFilterQuery_1, aFilterQuery_2, aFilterQuery_3 });
+
+List<IBHoMObject> aIBHoMObjectList = aRevitAdapter.Pull(aFilterQuery).Cast<IBHoMObject>().ToList();
+```
 
 ### SelectionSetFilterQuery
 **_[Adapter -> CreateQuery] DataManipulation -> FilterQuery -> SelectionSetFilterQuery_**
