@@ -1,15 +1,15 @@
 **Revit_Toolkit Wiki:**
 
-[**Pulling and Pushing Basics**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Pulling-and-Pushing-Basics)
+[**Pulling and Pushing Basics**](Pulling-and-Pushing-Basics)
 
-[**Pulling Revit Elements**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Pulling-Revit-Elements)
+[**Pulling Revit Elements**](Pulling-Revit-Elements)
 
-[**Pushing BHoM Objects**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Pushing-BHoM-Objects)
+[**Pushing BHoM Objects**](Pushing-BHoM-Objects)
 
-[**Revit_Toolkit Settings**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Revit_Toolkit-Settings)
+[**Revit_Toolkit Settings**](Revit_Toolkit-Settings)
 
-[**Revit_Toolkit Specific Objects**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/Revit_Toolkit-Specific-Objects)
+[**Revit_Toolkit Specific Objects**](Revit_Toolkit-Specific-Objects)
 
 [**C# Samples**](https://github.com/BHoM/Revit_Toolkit/wiki/C%23-Samples)
 
-[**References**](https://github.com/BuroHappoldEngineering/Revit_Toolkit/wiki/References)
+[**References**](https://github.com/BHoM/Revit_Toolkit/wiki/References)
