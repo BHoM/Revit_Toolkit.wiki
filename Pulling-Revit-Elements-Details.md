@@ -8,4 +8,8 @@ First step is to determine list of Revit ElementIds will be pulled by provided `
 1. Some of the request does not ambiguously delimit Discipline (Example: Wall queried by `SelectionFilterQuery` can be pulled as 'IPhysical', structural 'Panel' therefore request has to be more specific)
 1. Discipline can be assigned by nested request.
 
-Method 'FilterRequestDictionary' is used to obtain list of requests for certain ElementId
+`FilterRequestDictionary` method is used to obtain list of requests for certain ElementId. This method returns Dictionary of ElementIds to be pulled and its requests chain:
+
+
+
+
