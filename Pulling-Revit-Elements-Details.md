@@ -10,6 +10,10 @@ First step is to determine list of Revit ElementIds will be pulled by provided `
 
 `FilterRequestDictionary` method is used to obtain list of requests for certain ElementId. This method returns Dictionary of ElementIds to be pulled and its requests chain:
 
+![FilterRequestDictionary](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements%20Details/FilterRequestDictionary.PNG)
 
-
+The picture above shows example of Request can be split into three lists/chains:
+1. Request 1 -> Logical Request 4 -> Logical Request 5
+2. Request 2 -> Logical Request 4 -> Logical Request 5
+3. Request 3 -> Logical Request 5
 
