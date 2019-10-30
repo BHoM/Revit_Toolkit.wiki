@@ -15,8 +15,17 @@ The picture above shows example of Request can be split into three lists/chains:
 2. Request 2 -> Logical Request 4 -> Logical Request 5
 3. Request 3 -> Logical Request 5
 
-# Step 2 - Pulling Revit Elements
+## Step 2 - Preparation for pull of Revit Element
 
 Once request chains for every Revit ElementId has been collected, then next step is to determine discipline and PullSettings will be used to convert Revit Element to BHoM Objects. Discipline can be taken from following sources:
 1. Directly from request in case request uniquely determine to what object Revit Element has to be converted (Example FilterRequest provided with BHoM Type)
-2. Indirectly from request in case user assigned 'DefaultDiscipline' to request (Example: for some objects 'SelectionFilterRequest' does not determine unambiguously) 
+2. Indirectly from request in case user assigned 'DefaultDiscipline' to request (Example: for some objects 'SelectionFilterRequest' does not explicit single BHoM Type for Revit Element conversion)
+3. From RevitSettings provided for RevitAdapter
+
+Once Discipline is determined for Element then PullSettings are created (if necessary) and assigned. One PullSettings are create per discipline. It is important to not unnecessary duplicate PullSettings because it stores information about all discipline specific, pulled elements.
+
+## FAQ
+
+**Why PullSettings stores information about all discipline specific, pulled elements?**
+
+Revit_Toolkit will store all links between Revit Element and BHoMObject during the proccess of pulling Revit elements and converting it to BHoM. It means Revit_toolkit knows which elements has been already pulled and thanks of that we do not to repeat conversion process each time when we pulling the same elements. This situation usually happen when 
