@@ -17,12 +17,20 @@ The picture above shows example of Request can be split into three lists/chains:
 
 ## Step 2 - Preparation for pull of Revit Element
 
-Once request chains for every Revit ElementId has been collected, then next step is to determine discipline and PullSettings will be used to convert Revit Element to BHoM Objects. Discipline can be taken from following sources:
+Once Revit Element request chains have been collected, then next step is to determine discipline and PullSettings will be used to convert Revit Element to BHoM Objects. Discipline can be taken from following sources:
 1. Directly from request in case request uniquely determine to what object Revit Element has to be converted (Example FilterRequest provided with BHoM Type)
 2. Indirectly from request in case user assigned 'DefaultDiscipline' to request (Example: for some objects 'SelectionFilterRequest' does not explicit single BHoM Type for Revit Element conversion)
 3. From RevitSettings provided for RevitAdapter
 
 Once Discipline is determined for Element then PullSettings are created (if necessary) and assigned. One PullSettings are create per discipline. It is important to not unnecessary duplicate PullSettings because it stores information about all discipline specific, pulled elements.
+
+Additional (not required) step is to determine if element edges shall also be converted to BHoM. Edges geometry will be saved in CustomData `Revit_edges` parameter. 'PullEdges' Equality of Request is used to determine if edges should be converted.
+
+Single Revit Element conversion is next step when PullSettings created and determined.
+
+## Step 3 - Element Conversion
+
+
 
 ## FAQ
 
