@@ -1,7 +1,3 @@
-Pulling Revit Elements - Details
-
-## Introduction
-
 This chapter will describe logic of the pull functionality for Revit_Toolkit.
 
 First step is to determine list of Revit ElementIds will be pulled by provided `IRequest`.List of all "nested" IRequest per ElementId has to be collected, keeping in mind that Revit_Toolkit supports logical combinations of `IRequest` (`Or` and `And`).The list also determines BHoM Discipline for Element to be pulled. To sum up, there are two reasons for collecting IRequest as a list of "nested" requests rather than single main request:
