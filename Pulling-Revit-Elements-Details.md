@@ -28,4 +28,4 @@ Once Discipline is determined for Element then PullSettings are created (if nece
 
 **Why PullSettings stores information about all discipline specific, pulled elements?**
 
-Revit_Toolkit will store all links between Revit Element and BHoMObject during the proccess of pulling Revit elements and converting it to BHoM. It means Revit_toolkit knows which elements has been already pulled and thanks of that we do not to repeat conversion process each time when we pulling the same elements. This situation usually happen when 
+Revit_Toolkit will store all links between Revit Element and BHoMObject during the proccess of pulling Revit elements and converting it to BHoM. It means Revit_toolkit knows which elements has been already pulled and thanks of that we do not to repeat conversion process each time when we pulling the same elements. This situation usually happen when pulling ElementType information.
