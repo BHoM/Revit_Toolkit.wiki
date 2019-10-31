@@ -2,6 +2,8 @@ This chapter will describe logic of the pull functionality for Revit_Toolkit.
 
 ## Step 1 - Getting request chain
 
+Method `protected override IEnumerable<IBHoMObject> Read(IRequest request)`
+
 First step is to determine list of Revit ElementIds will be pulled by provided `IRequest`.List of all "nested" IRequest per ElementId has to be collected, keeping in mind that Revit_Toolkit supports logical combinations of `IRequest` (`Or` and `And`).The list also determines BHoM Discipline for Element to be pulled. To sum up, there are two reasons for collecting IRequest as a list of "nested" requests rather than single main request:
 1. Some of the request does not ambiguously delimit Discipline (Example: Wall queried by `SelectionFilterQuery` can be pulled as 'IPhysical', structural 'Panel' therefore request has to be more specific)
 1. Discipline can be assigned by nested request.
@@ -17,6 +19,8 @@ The picture above shows example of Request can be split into three lists/chains:
 
 ## Step 2 - Preparation for pull of Revit Element
 
+Method `protected override IEnumerable<IBHoMObject> Read(IRequest request)`
+
 Once Revit Element request chains have been collected, then next step is to determine discipline and PullSettings will be used to convert Revit Element to BHoM Objects. Discipline can be taken from following sources:
 1. Directly from request in case request uniquely determine to what object Revit Element has to be converted (Example FilterRequest provided with BHoM Type)
 2. Indirectly from request in case user assigned 'DefaultDiscipline' to request (Example: for some objects 'SelectionFilterRequest' does not explicit single BHoM Type for Revit Element conversion)
@@ -30,7 +34,7 @@ Single Revit Element conversion is next step when PullSettings created and deter
 
 ## Step 3 - Element Conversion
 
-
+Method `private static IEnumerable<IBHoMObject> Read(Element element, RevitSettings revitSettings, PullSettings pullSettings = null)`
 
 ## FAQ
 
