@@ -36,6 +36,11 @@ Single Revit Element conversion is next step when PullSettings created and deter
 
 Method `private static IEnumerable<IBHoMObject> Read(Element element, RevitSettings revitSettings, PullSettings pullSettings = null)`
 
+Following diagram shows conversion process from Revit Element to BHoM Object:
+![Element Conversion](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements%20Details/ElementConversion.PNG?raw=true)
+Comments:
+1. Checking if Element has related BHoM Types is done within `Query.BHoMTypes` method.
+
 ## FAQ
 
 **Why PullSettings stores information about all discipline specific, pulled elements?**
