@@ -39,7 +39,7 @@ Method `private static IEnumerable<IBHoMObject> Read(Element element, RevitSetti
 Following diagram shows conversion process from Revit Element to BHoM Object:
 ![Element Conversion](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Pulling%20Revit%20Elements%20Details/ElementConversion.PNG?raw=true)
 Comments:
-1. Checking if Element has related BHoM Types is done within `Query.BHoMTypes` method.
+1. `Query.BHoMTypes` method is used to check if Element has related BHoM Types.
 
 ## FAQ
 
