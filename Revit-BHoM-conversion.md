@@ -13,6 +13,11 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 Due to multidisciplinarity of both BHoM and Revit, 
 
 ### BHoM CustomData vs Revit Parameters
+Each of the Revit elements and types has a range of parameters that define their characteristics. On convert these are matched with:
+- property of the correspondent BHoM object - if the element's parameter name is matched with property of BHoM object's type via the [MapSettings]()
+- key in BHoM object's `CustomData` - if the above does not apply
 
 ### Warning and error messages
-It is likely that the adapter will generate warnings and errors on converts. This is related to the fact that each Revit object contains
+It is likely that the adapter will generate warnings on converts. This is related to the fact that each Revit object consists of a multitude of information that often cannot be translated to BHoM one to one. It is important to read warning messages as they usually explain what issue has been found.
+
+Error messages, on the other hand, usually mean that a serious issue occurred on convert: either the object has not been converted due to an error in the method, or the conversion method simply does not exist. Same as with warnings, error messages should provide detailed information about the problem.
