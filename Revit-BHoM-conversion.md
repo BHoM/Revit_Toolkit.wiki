@@ -12,6 +12,32 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 ### Conversion from Revit
 Due to multidisciplinarity of both BHoM and Revit, 
 
+### ModelInstance, DraftingInstance and InstanceProperties
+a
+
+### Geometry conversion
+The table below presents geometry conversion methods offered by Revit_Toolkit.
+
+| Revit type      | Supported conversion direction | BHoM type     |
+|----------------|:--------------:|----------------|
+| `Autodesk.Revit.DB.XYZ` | < - > | `BH.oM.Geometry.Point` |
+| `Autodesk.Revit.DB.XYZ` | < - > | `BH.oM.Geometry.Vector` |
+| `Autodesk.Revit.DB.Plane` | < - > | `BH.oM.Geometry.CoordinateSystem.Cartesian` |
+| `Autodesk.Revit.DB.Line` | < - > | `BH.oM.Geometry.Line` |
+| `Autodesk.Revit.DB.Arc` | < - > | `BH.oM.Geometry.Arc` / `BH.oM.Geometry.Circle` |
+| `Autodesk.Revit.DB.Ellipse` | < - > | `BH.oM.Geometry.Ellipse` |
+| `Autodesk.Revit.DB.NurbSpline` | < - > | `BH.oM.Geometry.NurbsCurve` |
+| `Autodesk.Revit.DB.HermiteSpline` |   - > | `BH.oM.Geometry.NurbsCurve` |
+| `Autodesk.Revit.DB.Analysis.Polyloop` |  - > | `BH.oM.Geometry.Polyline` |
+| `Autodesk.Revit.DB.PolyLine` |  - > | `BH.oM.Geometry.Polyline` |
+| `Autodesk.Revit.DB.CurveLoop` | < - > | `BH.oM.Geometry.PolyCurve` |
+| `Autodesk.Revit.DB.Solid` | < -  | `BH.oM.Geometry.ISurface` |
+| `Autodesk.Revit.DB.Solid` | < -  | `BH.oM.Geometry.BoundaryRepresentation` |
+
+In a special case where Revit requires an unbound curve (e.g. in case of floor outlines) closed BHoM curves are split in half to create a continuous loop consisting of two unbound Revit curves.
+
+It is worth noting that pushing BHoM geometries directly to Revit is not allowed - they always need to be wrapped into some type of object (if are meant to be pushed as primitives, `ModelInstance` or `DraftingInstance` is recommended. Similarly, on pull, each geometrical Revit element will be wrapped into a non-primitive BHoM type.
+
 ### BHoM CustomData vs Revit Parameters
 Each of the Revit elements and types has a range of parameters that define their characteristics. On convert these are matched with:
 - property of the correspondent BHoM object - if the element's parameter name is matched with property of BHoM object's type via the [MapSettings]()
