@@ -10,4 +10,4 @@ Revit_Toolkit includes a range of support classes and methods that extend the co
 - BHoM wrappers for Revit elements: `Sheets`, `Viewports`, `IViews`, `DraftingInstances`, `ModelInstances` etc.
 - general methods to process Revit elements and documents, mainly for conversion purposes
 
-All Adapter actions can be taken from any of the BHoM-supported UIs: Grasshopper, Dynamo or Excel. Additionally, all relevant methods and classes are `public`, therefore further applications can be built upon the code base of Revit_Toolkit ([see simple Forms app sample]()).
+All Adapter actions can be taken from any of the BHoM-supported UIs: Grasshopper, Dynamo or Excel. Additionally, all relevant methods and classes are `public`, therefore other applications can be built upon the code base of Revit_Toolkit ([see simple Forms app sample]()).
