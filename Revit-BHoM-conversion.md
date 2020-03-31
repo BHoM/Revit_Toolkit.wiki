@@ -65,8 +65,21 @@ It is worth noting that pushing BHoM geometries directly to Revit is not allowed
 
 ### BHoM CustomData vs Revit Parameters
 Each of the Revit elements and types has a range of parameters that define their characteristics. On convert these are matched with:
-- property of the correspondent BHoM object - if the element's parameter name is matched with property of BHoM object's type via the [MapSettings]()
+- property of the correspondent BHoM object - if the element's parameter name is matched with property of BHoM object's type via [MapSettings]()
 - key in BHoM object's `CustomData` - if the above does not apply
+
+On Push each `CustomData` value gets copied to a matching parameter of correspondent Revit element (if such parameter exists), on Pull each parameter value gets copied to `CustomData` under key equal to parameter name.
+
+On top of that, there is a couple of hardcoded `CustomData` keys being created on Pull in order to support manipulation and identification of correspondent Revit element. These are:
+- **Revit_id** - Id of Revit Adapter
+- **Revit_elementId** - Id of Revit element (`Element.Id.IntegerValue`)
+- **Revit_worksetId** - Id of workset to which Revit element belongs (`Element.WorksetId.IntegerValue`)
+- **Revit_spaceId** - Id of Revit space that encloses Revit element, also used to store information about bounding elements (if pulled from Revit `Autodesk.Revit.DB.Analysis.EnergyAnalysisDetailModel`) 
+- **Revit_adjacentSpaceId** - Id of adjacent Revit space (this information is included if pulled from Revit `Autodesk.Revit.DB.Analysis.EnergyAnalysisDetailModel`)
+- **Revit_familyName** - family name of Revit element (stored in Revit built-in parameter `BuiltInParameter.ELEM_FAMILY_PARAM`)
+- **Revit_familyTypeName** - family type name of Revit element (stored in Revit built-in parameter `BuiltInParameter.ELEM_TYPE_PARAM`)
+- **Revit_categoryName** - category name of Revit element (stored in Revit built-in parameter `BuiltInParameter.ELEM_CATEGORY_PARAM`)
+- **Revit_edges** - curves representing edges of Revit element (pulled only if [`RevitPullConfig.PullEdges`] is set to `true`)
 
 ### Warning and error messages
 It is likely that the adapter will generate warnings on converts. This is related to the fact that each Revit object consists of a multitude of information that often cannot be translated to BHoM one to one. It is important to read warning messages as they usually explain what issue has been found.
