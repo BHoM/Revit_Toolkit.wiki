@@ -2,18 +2,43 @@ Revit_Toolkit provides bi-directional conversion between Revit and BHoM. This co
 
 Sections below explain the practicalities of that process, while its code mechanics is discussed in [Code structure](Code-structure).
 
-### Conversion to Revit
-Conversion from BHoM to Revit is rather simple: the BHoM object is coming through `BH.UI.Revit.Engine.Convert.IToRevit`, which points it to the appropriate `ToRevit` method that creates an element in the active Revit document. Table below contains a list of BHoM types that can be converted, together with their relevant Revit types. As a general rule, analytical objects (of types that belong to namespaces `BH.oM.Structure` or `BH.oM.Environment`) are not allowed to be pushed to Revit - their physical equivalents (objects of types from `BH.oM.Physical` namespace) should be used instead.
-
-| BHoM type      | Revit type     |
-|----------------|----------------|
-| X | Y |
-
 ### Conversion from Revit
-Due to multidisciplinarity of both BHoM and Revit, 
+Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not always a singular problem: some elements can be converted into multiple BHoM types, depending on user's discipline preference set in [`RevitPullConfig`](). Table below contains a matrix of possible converts organized by discipline.
+
+| Revit type     | BHoM Physical  |  BHoM Structural |  BHoM Envinronments |  BHoM Architecture|
+|----------------|----------------|------------------|---------------------|-------------------|
+| X | Y | Y | Y | Y |
+
+In case of conversion to structural BHoM types, Revit element is first queried for its analytical model, and its physical representation is used only if the former does not exist.
+
+### Conversion to Revit
+Conversion from BHoM to Revit is rather simple: the BHoM object is coming through `BH.UI.Revit.Engine.Convert.IToRevit`, which points it to the appropriate `ToRevit` method that creates an element in the active Revit document. Table below contains a list of BHoM types that can be converted, together with their relevant Revit types. As a general rule, analytical objects (of types that belong to namespaces `BH.oM.Structure` or `BH.oM.Environment`) are not allowed to be pushed to Revit - their physical equivalents (objects of types from `BH.oM.Physical` namespace) should be used instead. So far, the only exception from that rule is `BH.oM.Environment.Elements.Space`.
+
+| BHoM type      | Revit Category     | Revit Type     |
+|----------------|----------------|----------------|
+| `BH.oM.Geometry.SettingOut.Grid` | Grids | `Autodesk.Revit.DB.Grid` |
+| `BH.oM.Geometry.SettingOut.Level` | Levels | `Autodesk.Revit.DB.Level` |
+| `BH.oM.Environment.Elements.Space` | Spaces | `Autodesk.Revit.DB.Mechanical.Space` |
+| `BH.oM.Physical.Elements.Column` | Structural Columns | `Autodesk.Revit.DB.FamilyInstance` |
+| `BH.oM.Physical.Elements.Beam` | Structural Framing| `Autodesk.Revit.DB.FamilyInstance` |
+| `BH.oM.Physical.Elements.Floor` | Floors | `Autodesk.Revit.DB.Floor` |
+| `BH.oM.Physical.Elements.Wall` | Walls | `Autodesk.Revit.DB.Wall` |
+| `BH.oM.Physical.Elements.Roof` | Roofs | `Autodesk.Revit.DB.RoofBase` |
+| `oM.Adapters.Revit.Elements.ViewPlan` | Roofs | `Autodesk.Revit.DB.ViewPlan` |
+| `BH.oM.Physical.Elements.Viewport` | Roofs | `Autodesk.Revit.DB.Viewport` |
+| `BH.oM.Physical.Elements.ViewSheet` | Roofs | `Autodesk.Revit.DB.Sheet` |
+
+Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [here]().
 
 ### ModelInstance, DraftingInstance and InstanceProperties
-a
+There are three powerful generic types in Revit_Adapter that can wrap any Revit element. These are:
+- `ModelInstance` - any Revit view independent element that has `Location` property
+- `DraftingInstance` - any Revit view dependent element that has `Location` property
+- `InstanceProperties` - any Revit `ElementType` or `GraphicsStyle `
+
+The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions. More information about pushing `ModelInstances` and `DraftingInstances` can be found [here]().
+
+On Pull, Revit elements are converted to BHoM objects of mentioned types when any more suitable convert method cannot be found. If that fails too, a `BHoMObject` with only basic information is returned.
 
 ### Geometry conversion
 The table below presents geometry conversion methods offered by Revit_Toolkit.
