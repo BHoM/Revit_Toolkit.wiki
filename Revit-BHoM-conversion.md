@@ -11,3 +11,5 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 
 ### Conversion from Revit
 Due to multidisciplinarity of both BHoM and Revit, 
+
+### Warning and error messages
