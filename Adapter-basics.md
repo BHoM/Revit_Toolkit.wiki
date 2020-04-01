@@ -18,3 +18,5 @@ Once the Adapter is successfully set up, one of the actions can be executed:
 - [Pull elements from Revit]()
 - [Push BHoM objects to Revit]()
 - [Remove elements from Revit]()
+
+Push and Pull include [conversion](Revit-BHoM-conversion) from and to Revit, which is being triggered on the fly - it is highly recommended to read this section carefully in order to understand all aspects of this process.
