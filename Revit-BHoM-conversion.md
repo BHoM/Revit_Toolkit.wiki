@@ -5,9 +5,29 @@ Sections below explain the practicalities of that process, while its code mechan
 ### Conversion from Revit
 Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not always a singular problem: some elements can be converted into multiple BHoM types, depending on user's discipline preference set in [`RevitPullConfig`](). Table below contains a matrix of possible converts organized by discipline.
 
-| Revit type     | BHoM Physical  |  BHoM Structural |  BHoM Envinronments |  BHoM Architecture|
-|----------------|----------------|------------------|---------------------|-------------------|
-| X | Y | Y | Y | Y |
+| Revit Category | Revit Type     | BHoM Physical  |  BHoM Structural |  BHoM Envinronments |  BHoM Architecture|
+|----------------|----------------|----------------|------------------|---------------------|-------------------|
+| Grids | `Autodesk.Revit.DB.Grid` | `BH.oM.Geometry.SettingOut.Grid` | `BH.oM.Geometry.SettingOut.Grid` | `BH.oM.Geometry.SettingOut.Grid` | `BH.oM.Geometry.SettingOut.Grid` |
+| Levels | `Autodesk.Revit.DB.Level` | `BH.oM.Geometry.SettingOut.Level` | `BH.oM.Geometry.SettingOut.Level` | `BH.oM.Geometry.SettingOut.Level` | `BH.oM.Geometry.SettingOut.Level` |
+| Walls | `Autodesk.Revit.DB.Wall` | `BH.oM.Physical.Elements.Wall` | `BH.oM.Structure.Elements.Panel` | `BH.oM.Environment.Elements.Panel` | `BH.oM.Physical.Elements.Wall` |
+| Floors / Foundation Slabs | `Autodesk.Revit.DB.Floor` | `BH.oM.Physical.Elements.Floor` | `BH.oM.Structure.Elements.Panel` | `BH.oM.Environment.Elements.Panel` | `BH.oM.Physical.Elements.Floor` |
+| Roofs | `Autodesk.Revit.DB.RoofBase` | `BH.oM.Physical.Elements.Roof` | `BH.oM.Structure.Elements.Panel` | `BH.oM.Environment.Elements.Panel` | `BH.oM.Physical.Elements.Roof` |
+| Structural Columns | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Physical.Elements.Column` | `List<BH.oM.Structure.Elements.Bar>` |  | `BH.oM.Physical.Elements.Column` |
+| Structural Framing | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Physical.Elements.Beam` / `BH.oM.Physical.Elements.Bracing` | `List<BH.oM.Structure.Elements.Bar>` |  | `BH.oM.Physical.Elements.Beam` / `BH.oM.Physical.Elements.Bracing` |
+| Windows | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Physical.Elements.Window` |  | `BH.oM.Physical.Elements.Window` | `BH.oM.Physical.Elements.Window` |
+| Doors | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Physical.Elements.Door` |  | `BH.oM.Physical.Elements.Door` | `BH.oM.Physical.Elements.Door` |
+| Curtain Panels | `Autodesk.Revit.DB.Panel` | `BH.oM.Physical.Elements.Window` |  | `BH.oM.Physical.Elements.Window` | `BH.oM.Physical.Elements.Window` |
+| Ceilings | `Autodesk.Revit.DB.Ceiling` | `BH.oM.Architecture.Elements.Ceiling` |  | `BH.oM.Environment.Elements.Panel` | `BH.oM.Architecture.Elements.Ceiling` |
+| Spaces / Rooms | `Autodesk.Revit.DB.SpatialElement` | `BHoM.Architecture.Elements.Room` |  | `BH.oM.Environment.Elements.Space` | `BHoM.Architecture.Elements.Room` |
+| Project Information | `Autodesk.Revit.DB.ProjectInfo` |  |  | `BH.oM.Environment.Elements.Building` |  |
+| Analytical Surfaces | `Autodesk.Revit.DB.Analysis.EnergyAnalysisSpace` | `BH.oM.Environment.Elements.Space` |  | `BH.oM.Environment.Elements.Space` | `BH.oM.Environment.Elements.Space` |
+| Interior, Exterior, Shades | `Autodesk.Revit.DB.Analysis.EnergyAnalysisSurface` | `BH.oM.Environment.Elements.Panel` |  | `BH.oM.Environment.Elements.Panel` | `BH.oM.Environment.Elements.Panel` |
+| Opening | `Autodesk.Revit.DB.Analysis.EnergyAnalysisOpening` | `BH.oM.Environment.Elements.Panel` |  | `BH.oM.Environment.Elements.Panel` | `BH.oM.Environment.Elements.Panel` |
+| Families | `Autodesk.Revit.DB.Family` | `BH.oM.Adapters.Revit.Elements.Family` | `BH.oM.Adapters.Revit.Elements.Family` | `BH.oM.Adapters.Revit.Elements.Family` | `BH.oM.Adapters.Revit.Elements.Family` |
+| Materials | `Autodesk.Revit.DB.Material` | `BH.oM.Physical.Materials.Material` | `BH.oM.Structure.MaterialFragments.IMaterialFragment` | `BH.oM.Environment.MaterialFragments.SolidMaterial` | `BH.oM.Physical.Materials.Material` |
+| Sheets | `Autodesk.Revit.DB.Sheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` |
+| Viewports | `Autodesk.Revit.DB.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` |
+| Views (Plan) | `Autodesk.Revit.DB.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` |
 
 In case of conversion to structural BHoM types, Revit element is first queried for its analytical model, and its physical representation is used only if the former does not exist.
 
@@ -18,15 +38,15 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 |----------------|----------------|----------------|
 | `BH.oM.Geometry.SettingOut.Grid` | Grids | `Autodesk.Revit.DB.Grid` |
 | `BH.oM.Geometry.SettingOut.Level` | Levels | `Autodesk.Revit.DB.Level` |
-| `BH.oM.Environment.Elements.Space` | Spaces | `Autodesk.Revit.DB.Mechanical.Space` |
+| `BH.oM.Physical.Elements.Wall` | Walls | `Autodesk.Revit.DB.Wall` |
+| `BH.oM.Physical.Elements.Floor` | Floors | `Autodesk.Revit.DB.Floor` |
+| `BH.oM.Physical.Elements.Roof` | Roofs | `Autodesk.Revit.DB.RoofBase` |
 | `BH.oM.Physical.Elements.Column` | Structural Columns | `Autodesk.Revit.DB.FamilyInstance` |
 | `BH.oM.Physical.Elements.Beam` | Structural Framing| `Autodesk.Revit.DB.FamilyInstance` |
-| `BH.oM.Physical.Elements.Floor` | Floors | `Autodesk.Revit.DB.Floor` |
-| `BH.oM.Physical.Elements.Wall` | Walls | `Autodesk.Revit.DB.Wall` |
-| `BH.oM.Physical.Elements.Roof` | Roofs | `Autodesk.Revit.DB.RoofBase` |
-| `oM.Adapters.Revit.Elements.ViewPlan` | Views (Plan) | `Autodesk.Revit.DB.ViewPlan` |
-| `BH.oM.Physical.Elements.Viewport` | Viewports | `Autodesk.Revit.DB.Viewport` |
-| `BH.oM.Physical.Elements.ViewSheet` | Sheets | `Autodesk.Revit.DB.Sheet` |
+| `BH.oM.Environment.Elements.Space` | Spaces | `Autodesk.Revit.DB.Mechanical.Space` |
+| `BH.oM.Adapters.Revit.Elements.ViewPlan` | Views (Plan) | `Autodesk.Revit.DB.ViewPlan` |
+| `BH.oM.Adapters.Revit.Elements.Viewport` | Viewports | `Autodesk.Revit.DB.Viewport` |
+| `BH.oM.Adapters.Revit.Elements.ViewSheet` | Sheets | `Autodesk.Revit.DB.Sheet` |
 
 Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [here]().
 
