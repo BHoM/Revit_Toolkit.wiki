@@ -4,5 +4,5 @@ The code of Revit_Toolkit is different from standard BHoM pattern, which is caus
     - Revit_Engine (`BH.Engine.Adapters.Revit`) - methods to process the objects from Revit_oM
     - Revit_Adapter (`BH.Adapter.Revit`) - BHoM side of Revit-specific implementation of `BHoMAdapter` without CRUD, which is sitting on the Revit side of the solution (see below)
 - Revit side:
-    - Adapter_Revit_UI and Revit_UI (`BH.UI.Revit`) - Revit side of Revit-specific implementation of `BHoMAdapter`, including adapter action handlers, CRUD and Revit event handlers
+    - Adapter_Revit_UI and Revit_UI (`BH.UI.Revit`) - Revit side of Revit-specific implementation of `BHoMAdapter`, including adapter action methods, CRUD as well as Revit Listener plugin and event handlers
     - Revit_Engine (`BH.Engine.Adapters.Revit`) - methods to process the objects from Revit_oM
