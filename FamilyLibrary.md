@@ -12,4 +12,4 @@ If symbol does not exists in project and Family Library then:
 
 ![Family Library Script](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/FamilyLibrary_1.png)
 
-In the script above, the family will be placed at point (0,5,0). If provided symbol (_BHE_MechanicalEquipment_AHUPlant_AHUSupplyOnly : AHU Supply Only_) does not exists then provided folder directory will be looked through. 
+In the script above, a family instance will be placed at point (0,5,0). If provided symbol (_BHE_MechanicalEquipment_AHUPlant_AHUSupplyOnly : AHU Supply Only_) does not exist then provided directory will be looked through. 
