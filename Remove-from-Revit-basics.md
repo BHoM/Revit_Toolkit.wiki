@@ -3,7 +3,7 @@ Removing elements from Revit to BHoM works very similar to [pulling], with the d
 - **Request** (which Revit elements are meant to be removed?) 
 - **Action config** (settings of this particular action - optional, if not specified, default values are used)
 
-Once the request and action config are ready, the Remove action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
+Once the adapter and inputs are ready, the Remove action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
 
 ### Request
 Requests are listed and explained in [requests and filtering]() section.
