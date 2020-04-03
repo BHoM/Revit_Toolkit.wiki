@@ -1,5 +1,5 @@
-### Setup
-In order to activate, Revit_Adapter requires to be set up in two places:
+### Introduction
+Adapter is the heart of information exchange process between BHoM and Revit. No interaction can happen without it, therefore activating it should be the first step to take when working with Revit_Toolkit. In order to activate, Revit_Adapter requires to be set up in two places:
 - [Revit]()
 - one of the UIs:
     - [Grasshopper]()
