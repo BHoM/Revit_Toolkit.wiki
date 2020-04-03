@@ -1,3 +1,4 @@
+### Setup
 In order to activate, Revit_Adapter requires to be set up in two places:
 - [Revit]()
 - one of the UIs:
