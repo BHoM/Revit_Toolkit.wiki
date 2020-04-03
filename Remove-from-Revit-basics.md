@@ -1,7 +1,7 @@
 ### Introduction
 Removing elements from Revit to BHoM works very similar to [pulling], with the difference that the Revit elements get removed instead of extracted and converted to BHoM. In order to perform Remove action, the adapter needs to be [set up correctly](https://github.com/BHoM/Revit_Toolkit/wiki/Revit-Adapter-basics) first. Once this is done, the user needs to specify two basic Remove inputs:
 - **Request** (which Revit elements are meant to be removed?) 
-- **Action config** (setting of this particular action- optional, if not specified, default values are used)
+- **Action config** (settings of this particular action - optional, if not specified, default values are used)
 
 Once the request and action config are ready, the Remove action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
 
