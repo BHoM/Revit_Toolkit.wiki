@@ -25,6 +25,7 @@
 
 - _Push_:    
 [**Basics**]()  
+[**Push types**]()  
 [**Push in Grasshopper**]()  
 [**Push in Dynamo**]()  
 [**Push in Excel**]()  
