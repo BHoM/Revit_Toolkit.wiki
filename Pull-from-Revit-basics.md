@@ -10,7 +10,7 @@ Requests are listed and explained in [requests and filtering]() section.
 
 ### Action config
 Pull action config is represented by `RevitPullConfig` and allows to specify the following settings:
-- `Discipline` - discipline, in which the user works (_Physical_ - default, _Structural_, _Building Environments_, _Architecture_) - more details on that subject can be found in [Revit <=> BHoM conversion](Revit-BHoM-conversion)
+- `Discipline` - discipline, in which the user works (_Physical_ - default, _Structural_, _Building Environments_, _Architecture_) - more details on that subject can be found in [Revit BHoM conversion](Revit-BHoM-conversion)
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be pulled (default is `false`)
 - `PullEdges` - if true, edges of Revit elements will be pulled and placed in pulled BHoM object's [`CustomData`]() under key _Revit_edges_ (default is `false`)
 - `IncludeNonVisible` - if `PullEdges` is true and this is true, invisible edges of Revit elements will be pulled too (default is `false`)
