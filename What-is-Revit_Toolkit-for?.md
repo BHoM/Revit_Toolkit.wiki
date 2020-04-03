@@ -1,4 +1,4 @@
-Revit_Toolkit is a set of tools that enable and support exchange of information between BHoM and Revit. The heart of the process is [the Adapter]() that links Revit with BHoM. It allows for the following actions:
+Revit_Toolkit is a set of tools that enable and support exchange of information between BHoM and Revit. The heart of the process is [the Adapter](Revit-Adapter-basics) that links Revit with BHoM. It allows for the following actions:
 - [Pull from Revit to BHoM]()
 - [Push from BHoM to Revit]()
 - [Remove Revit elements]()
