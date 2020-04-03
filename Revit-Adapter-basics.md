@@ -10,9 +10,9 @@ Both ends of the adapter communicate with each other based on Sockets - it is im
 
 ### Adapter actions
 Once the Adapter is successfully set up, adapter actions can be performed:
-- [Pull elements from Revit]()
-- [Push BHoM objects to Revit]()
-- [Remove elements from Revit]()
+- [Pull elements from Revit](Pull-from-Revit-basics)
+- [Push BHoM objects to Revit](Push-to-Revit-basics)
+- [Remove elements from Revit](Remove-from-Revit-basics)
 
 Push and Pull include [conversion](Revit-BHoM-conversion) from and to Revit, which is being triggered on the fly - it is highly recommended to read this section carefully in order to understand all aspects of this process.
 
@@ -20,7 +20,7 @@ Push and Pull include [conversion](Revit-BHoM-conversion) from and to Revit, whi
 There is a range of settings that can be specified in `RevitSettings` for each adapter instance. These are:
 - `ConnectionSettings` - socket connection settings for Revit Adapter
 - `FamilyLoadSettings` - Revit family load settings for Revit Adapter - currently it is on prototype stage with limited functionality
-- [`MapSettings`](MapSettings)
+- [`MapSettings`](MapSettings) - relationships between property names of BHoM types and parameter names of correspondent Revit elements
 - `DistanceTolerance` - used in geometry processing
 - `AngleTolerance` - used in geometry processing
 
