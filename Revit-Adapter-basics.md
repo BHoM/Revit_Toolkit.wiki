@@ -5,10 +5,10 @@ In order to activate, Revit_Adapter requires to be set up in two places:
     - [Dynamo]()
     - [Excel]()
 
-Once it is set up, Adapter actions can be performed.
+Both ends of the adapter communicate with each other based on Sockets - it is important to set same socket ports on both ends (otherwise they will not _see each other_). There should be only one Revit instance open per each port couple, therefore, if one wants to work with more than one instance of Revit at the same time, it is recommended to [change ports]().
 
 ### Adapter actions
-Once the Adapter is successfully set up, one of the actions can be executed:
+Once the Adapter is successfully set up, adapter actions can be performed:
 - [Pull elements from Revit]()
 - [Push BHoM objects to Revit]()
 - [Remove elements from Revit]()
