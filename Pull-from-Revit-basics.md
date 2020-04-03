@@ -1,5 +1,5 @@
 ### Introduction
-Pulling elements from Revit to BHoM means extracting them from the Revit model combined with converting them to BHoM. In order to perform that action, the adapter needs to be [set up correctly](https://github.com/BHoM/Revit_Toolkit/wiki/Revit-Adapter-basics) first. Once this is done, the user needs to specify two basic Pull inputs:
+Pulling elements from Revit to BHoM means extracting them from the Revit model combined with [converting them to BHoM](Revit-BHoM-conversion). In order to perform that action, the adapter needs to be [set up correctly](https://github.com/BHoM/Revit_Toolkit/wiki/Revit-Adapter-basics) first. Once this is done, the user needs to specify two basic Pull inputs:
 - **Request** (which Revit elements are meant to be pulled?) 
 - **Action config** (settings of this particular action - optional, if not specified, default values are used)
 
