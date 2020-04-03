@@ -7,13 +7,13 @@
 [**License**](https://github.com/BHoM/Revit_Toolkit#license)   
 
 - _Adapter_:    
-[**Basics**](Adapter-basics)  
+[**Basics**](Revit-Adapter-basics)  
 [**Revit <-> BHoM conversion**](Revit-BHoM-conversion)  
 [**Setup in Revit**]()  
 [**Setup in Grasshopper**]()  
 [**Setup in Dynamo**]()  
 [**Setup in Excel**]()  
-[**Details**]()  
+[**Details**](Revit-Adapter-Details)  
 
 - _Pull_:    
 [**Basics**]()  
