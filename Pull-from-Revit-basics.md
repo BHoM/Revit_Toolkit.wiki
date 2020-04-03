@@ -3,7 +3,7 @@ Pulling elements from Revit to BHoM means extracting them from the Revit model c
 - **Request** (which Revit elements are meant to be pulled?) 
 - **Action config** (settings of this particular action - optional, if not specified, default values are used)
 
-Once the request and action config are ready, the Pull action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
+Once the adapter and inputs are ready, the Pull action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
 
 ### Request
 Requests are listed and explained in [requests and filtering]() section.
