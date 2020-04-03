@@ -16,7 +16,7 @@
 [**Details**](Revit-Adapter-Details)  
 
 - _Pull_:    
-[**Basics**]()  
+[**Basics**](Pull-from-Revit-basics)  
 [**Requests and filtering**]()  
 [**Pull in Grasshopper**]()  
 [**Pull in Dynamo**]()  
@@ -24,7 +24,7 @@
 [**Details**]()  
 
 - _Push_:    
-[**Basics**]()  
+[**Basics**](Push-to-Revit-basics)  
 [**Push types**]()  
 [**Push in Grasshopper**]()  
 [**Push in Dynamo**]()  
@@ -32,16 +32,16 @@
 [**Details**]()  
 
 - _Remove_:    
-[**Basics**]()  
+[**Basics**](Remove-from-Revit-basics)  
 [**Remove in Grasshopper**]()  
 [**Remove in Dynamo**]()  
 [**Remove in Excel**]()  
 [**Details**]()  
 
 - _Other topics_:    
-[**MapSettings**]()  
-[**FamilyLibrary**]()  
-[**RevitFilePreview**]()  
+[**MapSettings**](MapSettings)  
+[**FamilyLibrary**](FamilyLibrary)  
+[**RevitFilePreview**](RevitFilePreview)  
 [**Conventions**]()  
 
 - _References_:    
