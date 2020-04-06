@@ -31,6 +31,8 @@ Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not 
 
 In case of conversion to structural BHoM types, Revit element is first queried for its analytical model, and its physical representation is used only if the former does not exist.
 
+If a Revit element is requested to be pulled and there is no explicit convert method for its type and given discipline, it will get converted into a [`ModelInstance`, `DraftingInstance` or `InstanceProperties`](). If that fails too, a `BHoMObject` with only basic information is returned. The conversion procedure is shown in the flowchart below.
+
 ### Conversion to Revit
 Conversion from BHoM to Revit is rather simple: the BHoM object is coming through `BH.UI.Revit.Engine.Convert.IToRevit`, which points it to the appropriate `ToRevit` method that creates an element in the active Revit document. Table below contains a list of BHoM types that can be converted, together with their relevant Revit types. As a general rule, analytical objects (of types that belong to namespaces `BH.oM.Structure` or `BH.oM.Environment`) are not allowed to be pushed to Revit - their physical equivalents (objects of types from `BH.oM.Physical` namespace) should be used instead. So far, the only exception from that rule is `BH.oM.Environment.Elements.Space`.
 
@@ -50,15 +52,17 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 
 Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [here]().
 
+It is possible to push almost any Revit element using `ModelInstance` and `DraftingInstance`, explained in more detail below.
+
 ### ModelInstance, DraftingInstance and InstanceProperties
 There are three powerful generic types in Revit_Adapter that can wrap any Revit element. These are:
 - `ModelInstance` - any Revit view independent element that has `Location` property
 - `DraftingInstance` - any Revit view dependent element that has `Location` property
 - `InstanceProperties` - any Revit `ElementType` or `GraphicsStyle `
 
-The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions. More information about pushing `ModelInstances` and `DraftingInstances` can be found [here]().
+The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions - examples of these can be found in [samples]().
 
-On Pull, Revit elements are converted to BHoM objects of mentioned types when any more suitable convert method cannot be found. If that fails too, a `BHoMObject` with only basic information is returned.
+The usage of `ModelInstance`, `DraftingInstance` and `InstanceProperties` on Pull has been explained in [one of the previous paragraphs](Revit-BHoM-conversion#conversion-from-revit).
 
 ### Geometry conversion
 The table below presents geometry conversion methods offered by Revit_Toolkit.
