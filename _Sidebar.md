@@ -25,7 +25,7 @@
 
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
-[**Push types**]()  
+[**Push types**](Push-types)  
 [**Push in Grasshopper**]()  
 [**Push in Dynamo**]()  
 [**Push in Excel**]()  
@@ -42,7 +42,7 @@
 [**MapSettings**](MapSettings)  
 [**FamilyLibrary**](FamilyLibrary)  
 [**RevitFilePreview**](RevitFilePreview)  
-[**Conventions**]()  
+[**Conventions**](Conventions)  
 
 - _References_:    
 [**BHoM Wiki**](https://github.com/BHoM/documentation/wiki)  
