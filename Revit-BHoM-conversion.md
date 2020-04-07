@@ -52,7 +52,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.Adapters.Revit.Elements.Viewport` | Viewports | `Autodesk.Revit.DB.Viewport` |
 | `BH.oM.Adapters.Revit.Elements.ViewSheet` | Sheets | `Autodesk.Revit.DB.Sheet` |
 
-Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [here]().
+Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [in samples]().
 
 It is possible to push almost any Revit element using `ModelInstance` and `DraftingInstance`, explained in more detail below.
 
