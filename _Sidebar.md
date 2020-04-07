@@ -9,6 +9,7 @@
 - _Adapter_:    
 [**Basics**](Revit-Adapter-basics)  
 [**Revit <-> BHoM conversion**](Revit-BHoM-conversion)  
+[**BHoM vs Revit identity**](BHoM-vs-Revit-identity)  
 [**Setup in Revit**]()  
 [**Setup in Grasshopper**]()  
 [**Setup in Dynamo**]()  
