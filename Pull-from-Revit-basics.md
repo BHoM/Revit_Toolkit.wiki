@@ -6,13 +6,13 @@ Pulling elements from Revit to BHoM means extracting them from the Revit model c
 Once the adapter and inputs are ready, the Pull action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
 
 ### Request
-Requests are listed and explained in [requests and filtering]() section.
+Requests are listed and explained in [requests and filtering](Requests-and-filtering) section.
 
 ### Action config
 Pull action config is represented by `RevitPullConfig` and allows to specify the following settings:
 - `Discipline` - discipline, in which the user works (_Physical_ - default, _Structural_, _Building Environments_, _Architecture_) - this determines types of BHoM objects, to which the requested Revit elements are converted - more on that subject can be found in [Revit BHoM conversion](Revit-BHoM-conversion)
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be pulled (default is `false`)
-- `PullEdges` - if true, edges of Revit elements will be pulled and placed in pulled BHoM object's [`CustomData`]() under key _Revit_edges_ (default is `false`)
+- `PullEdges` - if true, edges of Revit elements will be pulled and placed in pulled BHoM object's `CustomData` under key _Revit_edges_ (default is `false`)
 - `IncludeNonVisible` - if `PullEdges` is true and this is true, invisible edges of Revit elements will be pulled too (default is `false`)
 
 ### Details
