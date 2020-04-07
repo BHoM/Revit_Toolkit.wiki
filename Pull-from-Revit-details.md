@@ -1,7 +1,7 @@
 This chapter explains in detail the Pull action - it is recommended to read [Revit Adapter details](Revit-Adapter-Details) section first for the information about mechanics of the adapter itself.
 
 As explained in [Pull from Revit basics](Pull-from-Revit-basics), there are two action-specific inputs that drive Pull:
-- **Request** of type deriving from `IRequest`
+- **Request** of type deriving from `IRequest` explained in more detail in a [dedicated section](Requests-and-filtering)
 - **Action config** of type `RevitPullConfig`
 
 They are specified as arguments of the `Pull` method of `RevitAdapter`. Depending on the thread on which the `Pull` method is executed, they will be either sent via Sockets as a data package (if `Pull` is executed outside of Revit thread) or passed directly to `RevitUIAdapter` (if everything is run on a single Revit thread).
