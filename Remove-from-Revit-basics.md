@@ -6,7 +6,7 @@ Removing elements from Revit to BHoM works very similar to [pulling], with the d
 Once the adapter and inputs are ready, the Remove action needs to be activated - in visual programming environment this is done by setting its `active` property to `true`.
 
 ### Request
-Requests are listed and explained in [requests and filtering]() section.
+Requests are listed and explained in [requests and filtering](Requests-and-filtering) section.
 
 ### Action config
 Remove action config is represented by `RevitRemoveConfig` and allows to specify the following settings:
@@ -15,4 +15,4 @@ Remove action config is represented by `RevitRemoveConfig` and allows to specify
 - `RemovePinned` - if true, pinned Revit elements will be removed (default is `false`)
 
 ### Details
-Code mechanics of the Remove adapter action is explained in [Remove Details]() section.
+Code mechanics of the Remove adapter action is explained in [Remove Details](Remove-from-Revit-details) section.
