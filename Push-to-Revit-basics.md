@@ -18,4 +18,4 @@ Push action config is represented by `RevitPushConfig` and allows to specify the
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be processed (default is `false`)
 
 ### Details
-Code mechanics of the Push adapter action is explained in [Push Details]() section.
+Code mechanics of the Push adapter action is explained in [Push Details](Push-to-Revit-details) section.
