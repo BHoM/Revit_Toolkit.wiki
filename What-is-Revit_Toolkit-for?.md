@@ -3,10 +3,10 @@ Revit_Toolkit is a set of tools that enable and support exchange of information 
 - [Push from BHoM to Revit](Push-to-Revit-basics)
 - [Remove Revit elements](Remove-from-Revit-basics)
 
-Push and Pull include [conversion]() from and to Revit, which is being triggered on the fly.
+Push and Pull include [conversion](Revit-BHoM-conversion) from and to Revit, which is being triggered on the fly.
 
 Revit_Toolkit includes a range of support classes and methods that extend the core BHoM to embrace the complexity of Revit. These, among others, are:
-- [dedicated Requests]() supported by a range of [filtering methods](https://github.com/BHoM/Revit_Toolkit/tree/master/Engine_Revit_UI/Query/ElementIds) that allow specified queries
+- [dedicated Requests](Requests-and-filtering) supported by a range of [filtering methods](https://github.com/BHoM/Revit_Toolkit/tree/master/Engine_Revit_UI/Query/ElementIds) that allow specified queries
 - BHoM wrappers for Revit elements: `Sheets`, `Viewports`, `IViews`, `DraftingInstances`, `ModelInstances` etc.
 - general methods to process Revit elements and documents, mainly for conversion purposes
 
