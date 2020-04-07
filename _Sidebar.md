@@ -22,7 +22,7 @@
 [**Pull in Grasshopper**]()  
 [**Pull in Dynamo**]()  
 [**Pull in Excel**]()  
-[**Details**]()  
+[**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
@@ -30,14 +30,14 @@
 [**Push in Grasshopper**]()  
 [**Push in Dynamo**]()  
 [**Push in Excel**]()  
-[**Details**]()  
+[**Details**](Push-to-Revit-details)  
 
 - _Remove_:    
 [**Basics**](Remove-from-Revit-basics)  
 [**Remove in Grasshopper**]()  
 [**Remove in Dynamo**]()  
 [**Remove in Excel**]()  
-[**Details**]()  
+[**Details**](Remove-from-Revit-details)  
 
 - _Other topics_:    
 [**MapSettings**](MapSettings)  
