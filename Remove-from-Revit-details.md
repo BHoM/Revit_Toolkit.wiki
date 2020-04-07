@@ -14,4 +14,4 @@ Finally, the number of deleted elements is returned to `RevitAdapter` (using a S
 
 The diagram below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/Remove.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
 
-![Remove action flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/Remoe.png)
+![Remove action flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/Remove.png)
