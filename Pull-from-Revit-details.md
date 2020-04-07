@@ -1,0 +1,23 @@
+This chapter explains in detail the Pull action - it is recommended to read [Revit Adapter details](Revit-Adapter-Details) section first for the information about mechanics of the adapter itself.
+
+As explained in [Pull from Revit basics](Pull-from-Revit-basics), there are two action-specific inputs that drive Pull:
+- **Request** of type deriving from `IRequest`
+- **Action config** of type `RevitPullConfig`
+
+They are specified as arguments of the `Pull` method of `RevitAdapter`. Depending on the thread on which the `Pull` method is executed, they will be either sent via Sockets as a data package (if `Pull` is executed outside of Revit thread) or passed directly to `RevitUIAdapter` (if everything is run on a single Revit thread).
+
+Next, `RevitUIAdapter` triggers Pull action, which points directly to `Read` CRUD method. `Read` executes following tasks:
+1. collects ElementIds of Revit elements that meet requirements set by the Request (done in `BH.UI.Revit.Engine.Query.ElementIds`)
+2. checks discipline enforced by:
+    - Request - this happens e.g. when the filter is `FilterRequest` with `Type` property equal to `BH.oM.Structure.Elements.Bar` - pulling of elements of given type is possible only for structural discipline
+    - `RevitPullConfig` - value carried by `Discipline` property
+   
+    If discipline is not enforced by any of the two above, `Discipline.Physical` is used as default. Conflict between disciplines is not allowed: if both Request and `RevitPullConfig` enforce a discipline (none of them is equal to `Discipline.Undefined`) and the disciplines enforced by each are not equal, the operation is cancelled with an error.
+3. Retrieves the Revit elements under ElementIds from point 1. and [converts them to BHoM for discipline](Revit-BHoM-conversion#conversion-from-revit) determined in point 2. Conversion of all elements is being driven by `BH.UI.Revit.Engine.Convert.IFromRevit` dispatcher method.
+4. If `RevitPullConfig.PullEdges` is set to `true` the edges of each pulled element are extracted with `BH.UI.Revit.Engine.Query.Curves`.
+
+Finally, the converted BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
+
+The diagram below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/Pull.png)) maps out the above workflow. In fact, it is an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
+
+![Pull action flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/Pull.png)
