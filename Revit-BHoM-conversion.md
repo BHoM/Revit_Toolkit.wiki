@@ -3,7 +3,7 @@ Revit_Toolkit provides bi-directional conversion between Revit and BHoM. This co
 Sections below explain the practicalities of that process, while its code mechanics is discussed in [Push details](Push-to-Revit-details) and [Pull details](Pull-from-Revit-details) sections.
 
 ### Conversion from Revit
-Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not always a singular problem: some elements can be converted into multiple BHoM types, depending on user's discipline preference set in [`RevitPullConfig`](). Table below contains a matrix of possible converts organized by discipline.
+Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not always a singular problem: some elements can be converted into multiple BHoM types, depending on user's discipline preference set in [`RevitPullConfig`](Pull-from-Revit-basics#action-config). Table below contains a matrix of possible converts organized by discipline.
 
 | Revit Category | Revit Type     | BHoM Physical  |  BHoM Structural |  BHoM Envinronments |  BHoM Architecture|
 |----------------|----------------|----------------|------------------|---------------------|-------------------|
