@@ -64,7 +64,7 @@ There are three powerful generic types in Revit_Adapter that can wrap any Revit 
 
 The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions - examples of these can be found in [samples]().
 
-The usage of `ModelInstance`, `DraftingInstance` and `InstanceProperties` on Pull has been explained in [one of the previous paragraphs](Revit-BHoM-conversion#conversion-from-revit).
+The usage of `ModelInstance`, `DraftingInstance` and `InstanceProperties` on Pull has been explained in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-revit) paragraph.
 
 ### Geometry conversion
 The table below presents geometry conversion methods offered by Revit_Toolkit.
