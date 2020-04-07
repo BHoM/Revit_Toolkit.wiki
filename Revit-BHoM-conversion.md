@@ -1,6 +1,6 @@
 Revit_Toolkit provides bi-directional conversion between Revit and BHoM. This conversion is an integral part of Push and Pull Adapter actions - besides simply translating Revit elements into BHoM objects, it ensures [correctness of the units](https://github.com/BHoM/documentation/wiki/BHoM-Units-conventions) and, in general, allows representing Revit objects outside of Revit context.
 
-Sections below explain the practicalities of that process, while its code mechanics is discussed in [Push details]() and [Pull details]() sections.
+Sections below explain the practicalities of that process, while its code mechanics is discussed in [Push details](Push-to-Revit-details) and [Pull details](Pull-from-Revit-details) sections.
 
 ### Conversion from Revit
 Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not always a singular problem: some elements can be converted into multiple BHoM types, depending on user's discipline preference set in [`RevitPullConfig`](). Table below contains a matrix of possible converts organized by discipline.
