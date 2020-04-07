@@ -4,7 +4,7 @@ Revit element is being considered correspondent to a BHoM object when the latter
 
 Currently following `PushTypes` are provided by the [Adapter](https://github.com/BHoM/documentation/wiki/Adapter-Actions#push), with following actions being taken for each:
 
-| `PushType`      | Revit element exists     | Revit element does not exist     |
+| PushType      | Revit element exists     | Revit element does not exist     |
 |----------------|:--------------:|:--------------:|
 | `CreateOnly` | do nothing | create new element  |
 | `UpdateOnly` | update existing element | do nothing |
