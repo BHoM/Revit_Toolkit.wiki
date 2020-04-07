@@ -9,9 +9,9 @@ They are specified as arguments of the `Push` method of `RevitAdapter`. Dependin
 
 Next, `RevitUIAdapter` triggers Push action, which, depending on `PushType`, points to a combination of `Delete`, `Create` and `Update` [CRUD methods](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm), as explained below. 
 
-- If `PushType` includes deleting Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and deletes them by calling Delete [CRUD method](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm).
-- If `PushType` includes creating Revit elements, `Push` method [creates new Revit elements based on BHoM objects](Revit-BHoM-conversion#conversion-to-revit) by calling Create [CRUD method](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm). Conversion is driven by `BH.UI.Revit.Engine.Convert.IToRevit` dispatcher method.
-- If `PushType` includes updating Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and updates them by calling Update [CRUD method](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm). Two methods are required to explicitly update a Revit element of given type:
+- If `PushType` includes deleting Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and deletes them by calling Delete CRUD method.
+- If `PushType` includes creating Revit elements, `Push` method [creates new Revit elements based on BHoM objects](Revit-BHoM-conversion#conversion-to-revit) by calling Create CRUD method. Conversion is driven by `BH.UI.Revit.Engine.Convert.IToRevit` dispatcher method.
+- If `PushType` includes updating Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and updates them by calling Update CRUD method. Two methods are required to explicitly update a Revit element of given type:
     - type-specific `BH.UI.Revit.Engine.Modify.Update` that handles properties and parameters
     - type-specific `BH.UI.Revit.Engine.Modify.SetLocation` that handles geometry of the element
     
