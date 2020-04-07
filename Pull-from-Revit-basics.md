@@ -16,4 +16,4 @@ Pull action config is represented by `RevitPullConfig` and allows to specify the
 - `IncludeNonVisible` - if `PullEdges` is true and this is true, invisible edges of Revit elements will be pulled too (default is `false`)
 
 ### Details
-Code mechanics of the Pull adapter action is explained in [Pull Details]() section.
+Code mechanics of the Pull adapter action is explained in [Pull Details](Pull-from-Revit-details) section.
