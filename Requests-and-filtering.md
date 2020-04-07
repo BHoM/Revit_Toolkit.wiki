@@ -24,7 +24,7 @@ First category that could be distinguished, are Requests that force parsing all 
 | `FilterByVisibleInView` | Filters all elements visible in a given Revit view. |
 | `FilterByWorkset` | Filters all elements in a given Revit workset. |
 
-### Filtering Revit elements of given category by properties
+### Filtering Revit elements of given category
 Another specific group of Requests are the ones parsing only elements of given Revit category, which start with a prefix _Filter[CategoryName]_.
 | Request | Description |
 |----------------|--------------|
