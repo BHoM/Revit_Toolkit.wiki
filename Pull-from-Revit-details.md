@@ -7,7 +7,7 @@ As explained in [Pull from Revit basics](Pull-from-Revit-basics), there are two 
 They are specified as arguments of the `Pull` method of `RevitAdapter`. Depending on the thread on which the `Pull` method is executed, they will be either sent via Sockets as a data package (if `Pull` is executed outside of Revit thread) or passed directly to `RevitUIAdapter` (if everything is run on a single Revit thread).
 
 Next, `RevitUIAdapter` triggers Pull action, which points directly to `Read` [CRUD method](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm). `Read` executes following tasks:
-1. Collects ElementIds of Revit elements that meet requirements set by the Request (done in `BH.UI.Revit.Engine.Query.ElementIds`)
+1. Collects ElementIds of Revit elements that meet requirements set by the Request (done in `BH.UI.Revit.Engine.Query.ElementIds`).
 2. Checks discipline enforced by:
     - Request - this happens e.g. when the filter is `FilterRequest` with `Type` property equal to `BH.oM.Structure.Elements.Bar` - pulling of elements of given type is possible only for structural discipline
     - `RevitPullConfig` - value carried by `Discipline` property
