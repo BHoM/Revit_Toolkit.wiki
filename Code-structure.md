@@ -8,6 +8,6 @@ The code of Revit_Toolkit is different from standard BHoM pattern, which is caus
     - **Engine_Revit_UI** (`BH.UI.Revit.Engine`) - methods to process Revit objects ([filter](Requests-and-filtering), [convert](Revit-BHoM-conversion), query etc.)
 
 The relationship and interaction between Revit side and BHoM side of the Adapter is explained in [Adapter Details](Revit-Adapter-Details) section, including a flowchart explaining the process on high level. Similarly, each of the adapter actions is mapped out in action specific section:
-- [Pull Details]()
-- [Push Details]()
-- [Remove Details]()
+- [Pull Details](Pull-from-Revit-details)
+- [Push Details](Push-to-Revit-details)
+- [Remove Details](Remove-from-Revit-details)
