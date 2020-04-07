@@ -37,7 +37,7 @@ Another specific group of Requests are the ones parsing only elements of given R
 | `FilterViewTemplateByName` | Filters Revit view templates by name. If the template name is left blank, all view templates will be filtered. |
 
 ### Special Requests
-Last group of Requests are the special ones.
+Last group of Requests are the special ones that do not fall into neither of the above categories.
 | Request | Description |
 |----------------|--------------|
 | `EnergyAnalysisModelRequest` | Filters all elements that are contained in Revit's energy analysis model. |
