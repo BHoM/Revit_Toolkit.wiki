@@ -6,7 +6,7 @@ Adapter is the heart of information exchange process between BHoM and Revit. No 
     - [Dynamo]()
     - [Excel]()
 
-Both ends of the adapter communicate with each other based on Sockets - it is important to set same socket ports on both ends (otherwise they will not _see each other_). There should be only one Revit instance open per each port couple, therefore, if one wants to work with more than one instance of Revit at the same time, it is recommended to [change ports]().
+Both ends of the adapter communicate with each other based on Sockets - it is important to set same socket ports on both ends (otherwise they will not _see each other_). There should be only one Revit instance open per each port couple, therefore, if one wants to work with more than one instance of Revit at the same time, it is recommended to change ports.
 
 ### Adapter actions
 Once the Adapter is successfully set up, adapter actions can be performed:
