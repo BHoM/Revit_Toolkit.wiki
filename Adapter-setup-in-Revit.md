@@ -6,4 +6,4 @@ If Revit Listener has been successfully loaded, it should be visible in the Add-
 
 ![Revit Listener]()
 
-As explained in the [introduction](Revit-Adapter-basics#introduction), only one Revit instance is allowed per each port couple - the latter can be changed by clicking _Update Ports_ button. It is worth noting that this action should not be required as long as the user is working with only one instance of Revit. In such case default ports can simply be used.
+As explained in the [introduction](Revit-Adapter-basics#introduction), only one Revit instance is allowed per each port couple - the latter can be changed by clicking _Update Ports_ button.
