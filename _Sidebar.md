@@ -48,4 +48,4 @@
 - _References_:    
 [**BHoM Wiki**](https://github.com/BHoM/documentation/wiki)  
 [**BHoM Adapter**](https://github.com/BHoM/documentation/wiki/Introduction-to-the-BHoM_Adapter)  
-[**Sample scripts**](https://github.com/BHoM/samples)  
+[**Sample scripts**](https://github.com/BHoM/samples/tree/master/Revit_Toolkit)  
