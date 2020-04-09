@@ -5,6 +5,7 @@
 [**Code structure**](Code-structure)  
 [**Building from source and debugging**](https://github.com/BHoM/Revit_Toolkit#build-revit_toolkit-from-source)  
 [**License**](https://github.com/BHoM/Revit_Toolkit#license)   
+[**Sample scripts**](https://github.com/BHoM/samples/tree/master/Revit_Toolkit)  
 
 - _Adapter_:    
 [**Basics**](Revit-Adapter-basics)  
@@ -48,4 +49,3 @@
 - _References_:    
 [**BHoM Wiki**](https://github.com/BHoM/documentation/wiki)  
 [**BHoM Adapter**](https://github.com/BHoM/documentation/wiki/Introduction-to-the-BHoM_Adapter)  
-[**Sample scripts**](https://github.com/BHoM/samples/tree/master/Revit_Toolkit)  
