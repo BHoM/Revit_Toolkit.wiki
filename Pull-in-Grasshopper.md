@@ -18,8 +18,10 @@ The example below shows a simple exercise of pulling all Revit elements that can
 ### Disciplines
 
 ### Pulling energy analysis model
+Energy analysis is a specific discipline that requires information about meta information (e.g. topology or building location) that is often not needed for other disciplines. Therefore `EnergyAnalysisModelRequest` in order to ease the process of pulling comprehensive data from Revit energy analysis model.
 
+![Pull energy analysis model in Grasshopper](https://user-images.githubusercontent.com/26874773/78938834-3e3ad880-7ab3-11ea-8ced-591efa11efae.png)
 
 ### Pulling edges
 A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements.
-![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78938175-0d0dd880-7ab2-11ea-99ae-b10a7b1a3191.png)
+![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78938798-2e22f900-7ab3-11ea-87bd-33e99ba0340d.png)
