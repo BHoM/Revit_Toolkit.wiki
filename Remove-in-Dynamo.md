@@ -12,6 +12,6 @@ The example below shows a simple exercise of deleting all Revit elements that ha
 ![Remove in Dynamo](https://user-images.githubusercontent.com/26874773/78933337-750bf100-7aa9-11ea-8e32-7a0d259732b3.gif)
 
 ### Removing pinned elements and closed worksets
-By default, `Remove` will not delete pinned elements as well as the ones on closed worksets. To enable processing the mentioned groups, the user needs to set the action config (typically created with `CreateObject` component). The script below ([full size](https://user-images.githubusercontent.com/26874773/78936101-3462a680-7aae-11ea-8724-f046d1069af5.png)) shows how to delete all generic annotations from the model, incl. pinned ones and ones on closed worksets. 
+By default, `Remove` will not delete pinned elements as well as the ones on closed worksets. To enable processing the mentioned groups, the user needs to set the action config (typically created with `CreateObject` component). The script below ([full size](https://user-images.githubusercontent.com/26874773/78936884-b8695e00-7aaf-11ea-91db-a8453520e660.png)) shows how to delete all generic annotations from the model, incl. pinned ones and ones on closed worksets. 
 
-![Remove pinned in Dynamo](https://user-images.githubusercontent.com/26874773/78936101-3462a680-7aae-11ea-8724-f046d1069af5.png)
+![Remove pinned in Dynamo](https://user-images.githubusercontent.com/26874773/78936884-b8695e00-7aaf-11ea-91db-a8453520e660.png)
