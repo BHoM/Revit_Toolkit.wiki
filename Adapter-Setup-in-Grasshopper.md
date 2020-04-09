@@ -6,6 +6,6 @@ In case of any issues, as a first line of bugfixing, it is recommended to deacti
 
 ![Adapter Setup in Grasshopper](https://user-images.githubusercontent.com/26874773/78887481-39990480-7a60-11ea-8a44-ea9109cab478.gif)
 
-Once that step is done, [settings](Revit-Adapter-basics#settings) can be further specified - the animation below shows how maximum timeout has been quickly changed to 60 minutes (default is 10, which may be not enough for massive adapter actions) using **Ctrl+Shift+B**. It is worth noting that required input type can be looked up by hovering the mouse over a certain input.
+Once the adapter can be successfully activated, [settings](Revit-Adapter-basics#settings) can be further specified - the animation below shows how maximum timeout has been quickly changed to 60 minutes (default is 10, which may be not enough for massive adapter actions) using **Ctrl+Shift+B**. It is worth noting that required input type can be looked up by hovering the mouse over a certain input.
 
 ![Adapter Settings in Grasshopper](https://user-images.githubusercontent.com/26874773/78888165-67cb1400-7a61-11ea-9625-b5d82b534e6b.gif)
