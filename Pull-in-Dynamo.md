@@ -12,13 +12,19 @@ The example below shows a simple exercise of pulling all Revit elements that can
 ![Pull in Dynamo](https://user-images.githubusercontent.com/26874773/78930661-c6fe4800-7aa4-11ea-903d-a4beef57bb37.gif)
 
 ### Pulling selection
+One of the more practical ways to specify elements for pull is simply selecting them in Revit and using `FilterBySelection`.
+
+![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
+
 
 ### Complex requests
 
 ### Disciplines
 
 ### Pulling energy analysis model
+Energy analysis is a specific discipline that requires information about meta information (e.g. topology or building location) that is often not needed for other disciplines. Therefore `EnergyAnalysisModelRequest` in order to ease the process of pulling comprehensive data from Revit energy analysis model.
 
+![Pull energy analysis model in Dynamo](https://user-images.githubusercontent.com/26874773/78939418-62e38000-7ab4-11ea-8c06-4bd4a4fda865.png)
 
 ### Pulling edges
 A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of structural foundations.
