@@ -21,3 +21,5 @@ The example below shows a simple exercise of pulling all Revit elements that can
 
 
 ### Pulling edges
+A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements.
+![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78938175-0d0dd880-7ab2-11ea-99ae-b10a7b1a3191.png)
