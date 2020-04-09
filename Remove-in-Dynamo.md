@@ -1,7 +1,7 @@
 **Note:** It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM. Besides that, it is worth having a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section before reading this page.
 
 ### Basics
-Having the adapter successfully set up, one can start interacting with Revit. In general, `Remove` action is very similar to [`Pull`](Pull-in-Grasshopper) (although instead of pulling it deletes elements). `Remove` component behaves like a standard Dynamo component, so can be placed on canvas with a right click action (or by selection from side menu). Request, on the other hand, is a solely BHoM type, therefore it requires using `CreateObject` component (`CreateRequest` is currently on prototype stage and does not capture all Requests).
+Having the adapter successfully set up, one can start interacting with Revit. In general, `Remove` action is very similar to [`Pull`](Pull-in-Dynamo) (although instead of pulling it deletes elements). `Remove` component behaves like a standard Dynamo component, so can be placed on canvas with a right click action (or by selection from side menu). Request, on the other hand, is a solely BHoM type, therefore it requires using `CreateObject` component (`CreateRequest` is currently on prototype stage and does not capture all Requests).
 
 The example below shows a simple exercise of deleting all Revit elements that have value of `Mark` parameter equal to _Pc-2.1_. There is a few details that might be worth noticing:
 - `FilterByParameterText` allows prefiltering the objects before interacting with them.
