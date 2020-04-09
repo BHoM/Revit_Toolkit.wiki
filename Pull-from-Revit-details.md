@@ -18,6 +18,6 @@ Next, `RevitUIAdapter` triggers Pull action, which points directly to `Read` [CR
 
 Finally, the converted BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
-The diagram below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/Pull.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
+The diagram below ([full size](https://user-images.githubusercontent.com/26874773/78884805-d016f700-7a5b-11ea-9f9a-779ca6e5e0da.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
 
-![Pull action flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/Pull.png)
+![Pull action flowchart](https://user-images.githubusercontent.com/26874773/78884805-d016f700-7a5b-11ea-9f9a-779ca6e5e0da.png)
