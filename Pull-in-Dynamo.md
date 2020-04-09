@@ -22,5 +22,5 @@ The example below shows a simple exercise of pulling all Revit elements that can
 
 ### Pulling edges
 A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of structural foundations.
-![Pull edges in Dynamo](https://user-images.githubusercontent.com/26874773/78937925-940e8100-7ab1-11ea-92b3-aa8ef5b2ace7.png)
+![Pull edges in Dynamo](https://user-images.githubusercontent.com/26874773/78939239-10a25f00-7ab4-11ea-80f5-2e36ec36b7cb.png)
 
