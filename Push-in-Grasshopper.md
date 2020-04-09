@@ -7,7 +7,7 @@ The example below shows a simple exercise of pushing a few sheets to Revit. Ther
 - `SetProperty` is a general use component that can set any property of a BHoM Object. If the object does not have a property under given name, the value is set to `CustomData`, which later [can be set to Revit element's parameter](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters). In large simplification, this is similar to _SetParameterByName_ component in Dynamo.
 - Push will not run as long as it is not activated (`active == true`).
 
-![Push in Grasshopper](https://user-images.githubusercontent.com/26874773/78931037-7a673c80-7aa5-11ea-9cb2-358d7a16bf7b.gif)
+![Push in Grasshopper](https://user-images.githubusercontent.com/26874773/78934014-7b4e9d00-7aaa-11ea-8257-5c6aef92d1dd.gif)
 
 ### Pushing elements
 The example above
