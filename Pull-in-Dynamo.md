@@ -11,10 +11,12 @@ The example below shows a simple exercise of pulling all Revit elements that can
 
 ![Pull in Dynamo](https://user-images.githubusercontent.com/26874773/78930661-c6fe4800-7aa4-11ea-903d-a4beef57bb37.gif)
 
+### Pulling selection
 
 ### Complex requests
 
-### Pull of energy analysis model
+### Pulling energy analysis model
 
 
 ### Pulling edges
+
