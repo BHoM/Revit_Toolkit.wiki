@@ -12,4 +12,4 @@ In a case when the UI runs on Revit thread (Dynamo or a custom Revit app), data 
 
 Both scenarios are presented in the flowchart below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/RevitAdapter.png)). Flowchart explaining each of the adapter actions can be found in [Pull](Pull-from-Revit-details)/[Push](Push-to-Revit-details)/[Remove](Remove-from-Revit-details) detail sections.
 
-![Revit Adapter flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/RevitAdapter.png)
+![Revit Adapter flowchart](https://user-images.githubusercontent.com/26874773/78884623-89290180-7a5b-11ea-80b3-b878b263849a.png)
