@@ -1,6 +1,6 @@
 **Note:** It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM. Besides that, it is worth having a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section before reading this page.
 
-The animation below shows how to set up Revit Adapter in Dynamo. In order to do that, one can either select _CreateAdapter_ component from the navigation pane to the left or create it using right click menu. Once the Adapter component is placed on canvas, its `active` input needs to be set to `true` - that is the moment when the connection between Revit and the Adapter is being established.
+The animation below shows how to set up Revit Adapter in Dynamo. In order to do that, one can either select _CreateAdapter_ component from the navigation pane to the left or create it using right click menu. Once the Adapter component is placed on canvas, its `active` input needs to be set to `true` - that is the moment when the connection between Revit and the Adapter is being established. `IsValid` query allows to check if the adapter has been set up correctly on the BHoM side.
 
 ![Adapter Setup in Dynamo]()
 
