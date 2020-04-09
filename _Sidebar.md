@@ -10,9 +10,9 @@
 [**Basics**](Revit-Adapter-basics)  
 [**Revit <-> BHoM conversion**](Revit-BHoM-conversion)  
 [**BHoM vs Revit identity**](BHoM-vs-Revit-identity)  
-[**Setup in Revit**]()  
-[**Setup in Grasshopper**]()  
-[**Setup in Dynamo**]()  
+[**Setup in Revit**](Adapter-setup-in-Revit)  
+[**Setup in Grasshopper**](Adapter-Setup-in-Grasshopper)  
+[**Setup in Dynamo**](Adapter-Setup-in-Dynamo)  
 [**Setup in Excel**]()  
 [**Details**](Revit-Adapter-Details)  
 
