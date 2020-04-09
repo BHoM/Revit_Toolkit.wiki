@@ -2,7 +2,7 @@
 
 The animation below shows how to set up Revit Adapter in Dynamo. In order to do that, one can either select _CreateAdapter_ component from the navigation pane to the left or create it using right click menu. Once the Adapter component is placed on canvas, its `active` input needs to be set to `true` - that is the moment when the connection between Revit and the Adapter is being established. `IsValid` query allows to check if the adapter has been set up correctly on the BHoM side.
 
-![Adapter Setup in Dynamo]()
+![Adapter Setup in Dynamo](https://user-images.githubusercontent.com/26874773/78896790-67d31000-7a71-11ea-8bb3-bff33c7a1cda.gif)
 
 Once that step is done, [settings](Revit-Adapter-basics#settings) can be further specified - the animation below shows how maximum timeout has been quickly changed to 60 minutes (default is 10, which may be not enough for massive adapter actions) using _CreateObject_ components. It is worth noting that required input type can be looked up by hovering the mouse over a certain input.
 
