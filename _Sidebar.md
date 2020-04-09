@@ -19,23 +19,23 @@
 - _Pull_:    
 [**Basics**](Pull-from-Revit-basics)  
 [**Requests and filtering**](Requests-and-filtering)  
-[**Pull in Grasshopper**]()  
-[**Pull in Dynamo**]()  
+[**Pull in Grasshopper**](Pull-in-Grasshopper)  
+[**Pull in Dynamo**](Pull-in-Dynamo)  
 [**Pull in Excel**](Pull-in-Excel)  
 [**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
 [**Push types**](Push-types)  
-[**Push in Grasshopper**]()  
-[**Push in Dynamo**]()  
+[**Push in Grasshopper**](Push-in-Grasshopper)  
+[**Push in Dynamo**](Push-in-Dynamo)  
 [**Push in Excel**](Push-in-Excel)  
 [**Details**](Push-to-Revit-details)  
 
 - _Remove_:    
 [**Basics**](Remove-from-Revit-basics)  
-[**Remove in Grasshopper**]()  
-[**Remove in Dynamo**]()  
+[**Remove in Grasshopper**](Remove-in-Grasshopper)  
+[**Remove in Dynamo**](Remove-in-Dynamo)  
 [**Remove in Excel**](Remove-in-Excel)  
 [**Details**](Remove-from-Revit-details)  
 
