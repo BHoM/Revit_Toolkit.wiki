@@ -11,10 +11,11 @@ The example below shows a simple exercise of pulling all Revit elements that can
 
 ![Pull in Grasshopper](https://user-images.githubusercontent.com/26874773/78929093-1000cd00-7aa2-11ea-85c9-fc864cfa9832.gif)
 
+### Pulling selection
 
 ### Complex requests
 
-### Pull of energy analysis model
+### Pulling energy analysis model
 
 
 ### Pulling edges
