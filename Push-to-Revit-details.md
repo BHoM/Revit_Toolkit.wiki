@@ -19,6 +19,6 @@ Next, `RevitUIAdapter` triggers Push action, which, depending on `PushType`, poi
 
 Finally, the successfully pushed BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
-The diagram below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/Push.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
+The diagram below ([full size](https://user-images.githubusercontent.com/26874773/78884885-f046b600-7a5b-11ea-9f5e-6d582dcfb889.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
 
-![Push action flowchart](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Flowcharts/Push.png)
+![Push action flowchart](https://user-images.githubusercontent.com/26874773/78884885-f046b600-7a5b-11ea-9f5e-6d582dcfb889.png)
