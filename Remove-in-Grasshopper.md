@@ -10,3 +10,6 @@ The example below shows a simple exercise of deleting all Revit sheets using cat
 ![Remove in Grasshopper](https://user-images.githubusercontent.com/26874773/78932528-f4002a00-7aa7-11ea-85ca-5ba63f57a0e8.gif)
 
 ### Removing pinned elements and closed worksets
+By default, `Remove` will not delete pinned elements as well as the ones on closed worksets. To enable processing the mentioned groups, the user needs to set the action config (typically created with **Ctrl+Shift+B** menu). The script below ([full size](https://user-images.githubusercontent.com/26874773/78937071-17c76e00-7ab0-11ea-924e-23f0d8390797.png)) shows how to delete all generic annotations from the model, incl. pinned ones and ones on closed worksets. 
+
+![Remove pinned in Grasshopper](https://user-images.githubusercontent.com/26874773/78937071-17c76e00-7ab0-11ea-924e-23f0d8390797.png)
