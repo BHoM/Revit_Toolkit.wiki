@@ -10,6 +10,6 @@ In general case, the adapter action procedure can be explained as follows: once 
 
 In a case when the UI runs on Revit thread (Dynamo or a custom Revit app), data exchange between the threads is not needed. Instead, an instance of `RevitUIAdapter` is assigned to `RevitAdapter.InternalAdapter` static property and CRUD methods get triggered directly based on instructions received by the `RevitAdapter`.
 
-Both scenarios are presented in the flowchart below ([full size](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Revit_Toolkit/Flowcharts/RevitAdapter.png)). Flowchart explaining each of the adapter actions can be found in [Pull](Pull-from-Revit-details)/[Push](Push-to-Revit-details)/[Remove](Remove-from-Revit-details) detail sections.
+Both scenarios are presented in the flowchart below ([full size](https://user-images.githubusercontent.com/26874773/78884623-89290180-7a5b-11ea-80b3-b878b263849a.png)). Flowchart explaining each of the adapter actions can be found in [Pull](Pull-from-Revit-details)/[Push](Push-to-Revit-details)/[Remove](Remove-from-Revit-details) detail sections.
 
 ![Revit Adapter flowchart](https://user-images.githubusercontent.com/26874773/78884623-89290180-7a5b-11ea-80b3-b878b263849a.png)
