@@ -13,7 +13,7 @@
 [**Setup in Revit**](Adapter-setup-in-Revit)  
 [**Setup in Grasshopper**](Adapter-Setup-in-Grasshopper)  
 [**Setup in Dynamo**](Adapter-Setup-in-Dynamo)  
-[**Setup in Excel**]()  
+[**Setup in Excel**](Adapter-Setup-in-Excel)  
 [**Details**](Revit-Adapter-Details)  
 
 - _Pull_:    
@@ -21,7 +21,7 @@
 [**Requests and filtering**](Requests-and-filtering)  
 [**Pull in Grasshopper**]()  
 [**Pull in Dynamo**]()  
-[**Pull in Excel**]()  
+[**Pull in Excel**](Pull-in-Excel)  
 [**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
@@ -29,14 +29,14 @@
 [**Push types**](Push-types)  
 [**Push in Grasshopper**]()  
 [**Push in Dynamo**]()  
-[**Push in Excel**]()  
+[**Push in Excel**](Push-in-Excel)  
 [**Details**](Push-to-Revit-details)  
 
 - _Remove_:    
 [**Basics**](Remove-from-Revit-basics)  
 [**Remove in Grasshopper**]()  
 [**Remove in Dynamo**]()  
-[**Remove in Excel**]()  
+[**Remove in Excel**](Remove-in-Excel)  
 [**Details**](Remove-from-Revit-details)  
 
 - _Other topics_:    
