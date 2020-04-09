@@ -6,4 +6,4 @@ The animation below shows how to set up Revit Adapter in Dynamo. In order to do 
 
 Once that step is done, [settings](Revit-Adapter-basics#settings) can be further specified - the animation below shows how maximum timeout has been quickly changed to 60 minutes (default is 10, which may be not enough for massive adapter actions) using _CreateObject_ components. It is worth noting that required input type can be looked up by hovering the mouse over a certain input.
 
-![Adapter Settings in Dynamo]()
+![Adapter Settings in Dynamo](https://user-images.githubusercontent.com/26874773/78898860-c8b01780-7a74-11ea-9abf-b196fbf798a5.gif)
