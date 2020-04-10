@@ -34,6 +34,6 @@ Energy analysis is a specific discipline that requires information about meta in
 ![Pull energy analysis model in Grasshopper](https://user-images.githubusercontent.com/26874773/78938834-3e3ad880-7ab3-11ea-8ced-591efa11efae.png)
 
 ### Pulling edges
-A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements.
+A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements ([full size](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)). Following [Conversion section](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters), the edges are stored in BHoM object's `CustomData` under _Revit_edges_ key - easiest way to retrieve it is to use `GetProperty` component, alternatively the object and its `CustomData` can be decomposed with `Explode`.
 
-![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78938798-2e22f900-7ab3-11ea-87bd-33e99ba0340d.png)
+![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)
