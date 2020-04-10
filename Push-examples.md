@@ -4,7 +4,6 @@
 - It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM.
 
 ### Pushing elements
-The example above
 
 ### ModelInstances and DraftingInstances
 
