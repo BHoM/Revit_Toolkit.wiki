@@ -7,6 +7,9 @@
 One of the more practical ways to specify elements for pull is simply selecting them in Revit and using `FilterBySelection`.
 
 ![Pull selection in Grasshopper](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)
+
+![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
+
 ### Complex requests
 
 ### Disciplines
@@ -23,7 +26,11 @@ Energy analysis is a specific discipline that requires information about meta in
 
 ![Pull energy analysis model in Grasshopper](https://user-images.githubusercontent.com/26874773/78938834-3e3ad880-7ab3-11ea-8ced-591efa11efae.png)
 
+![Pull energy analysis model in Dynamo](https://user-images.githubusercontent.com/26874773/78939418-62e38000-7ab4-11ea-8c06-4bd4a4fda865.png)
+
 ### Pulling edges
 A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements ([full size](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)). Following [Conversion section](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters), the edges are stored in BHoM object's `CustomData` under _Revit_edges_ key - easiest way to retrieve it is to use `GetProperty` component, alternatively the object and its `CustomData` can be decomposed with `Explode`.
 
 ![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)
+
+![Pull edges in Dynamo](https://user-images.githubusercontent.com/26874773/78939239-10a25f00-7ab4-11ea-80f5-2e36ec36b7cb.png)
