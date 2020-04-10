@@ -71,6 +71,8 @@ As mentioned in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-re
 
 ------
 
+[![Pull disciplines in Dynamo](https://user-images.githubusercontent.com/26874773/79000042-2e230780-7b4c-11ea-8d81-9e9944a375da.png)](https://user-images.githubusercontent.com/26874773/79000042-2e230780-7b4c-11ea-8d81-9e9944a375da.png)
+
 ### Pulling energy analysis model
 Energy analysis is a specific discipline that requires information about meta information (e.g. topology or building location) that is often not needed for other disciplines. Therefore `EnergyAnalysisModelRequest` in order to ease the process of pulling comprehensive data from Revit energy analysis model.
 
