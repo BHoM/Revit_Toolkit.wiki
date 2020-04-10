@@ -1,1 +1,22 @@
-### - UNDER CONSTRUCTION -
+**Note:** It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM. Besides that, it is worth having a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section before reading this page.
+
+### Complex requests
+
+### Disciplines
+As mentioned in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-revit) section, depending on the discipline set in Action config, Revit elements can be converted to different BHoM objects. A vivid example of that is shown in the script below ([full size](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)). Revit walls are being converted to:
+- `BH.oM.Physical.Elements.Wall` for Physical discipline
+- `BH.oM.Structure.Elements.Panel` for Structural discipline
+- `BH.oM.Environment.Elements.Panel` for Environmental discipline
+
+![Pull disciplines in Grasshopper](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)
+
+
+### Pulling energy analysis model
+Energy analysis is a specific discipline that requires information about meta information (e.g. topology or building location) that is often not needed for other disciplines. Therefore `EnergyAnalysisModelRequest` in order to ease the process of pulling comprehensive data from Revit energy analysis model.
+
+![Pull energy analysis model in Grasshopper](https://user-images.githubusercontent.com/26874773/78938834-3e3ad880-7ab3-11ea-8ced-591efa11efae.png)
+
+### Pulling edges
+A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements ([full size](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)). Following [Conversion section](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters), the edges are stored in BHoM object's `CustomData` under _Revit_edges_ key - easiest way to retrieve it is to use `GetProperty` component, alternatively the object and its `CustomData` can be decomposed with `Explode`.
+
+![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)
