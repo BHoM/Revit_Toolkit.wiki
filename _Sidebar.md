@@ -23,6 +23,7 @@
 [**Pull in Grasshopper**](Pull-in-Grasshopper)  
 [**Pull in Dynamo**](Pull-in-Dynamo)  
 [**Pull in Excel**](Pull-in-Excel)  
+[**Examples**](Pull-examples)  
 [**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
@@ -31,6 +32,7 @@
 [**Push in Grasshopper**](Push-in-Grasshopper)  
 [**Push in Dynamo**](Push-in-Dynamo)  
 [**Push in Excel**](Push-in-Excel)  
+[**Examples**](Push-examples)  
 [**Details**](Push-to-Revit-details)  
 
 - _Remove_:    
@@ -38,6 +40,7 @@
 [**Remove in Grasshopper**](Remove-in-Grasshopper)  
 [**Remove in Dynamo**](Remove-in-Dynamo)  
 [**Remove in Excel**](Remove-in-Excel)  
+[**Examples**](Remove-examples)  
 [**Details**](Remove-from-Revit-details)  
 
 - _Other topics_:    
