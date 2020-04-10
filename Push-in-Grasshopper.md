@@ -9,10 +9,4 @@ The example below shows a simple exercise of pushing a few sheets to Revit. Ther
 
 ![Push in Grasshopper](https://user-images.githubusercontent.com/26874773/78934428-32e3af00-7aab-11ea-9dfe-a29771f47c67.gif)
 
-### Pushing elements
-The example above
-
-### ModelInstances and DraftingInstances
-
-### Update
-**Note:** Update is currently in prototype stage and might not always work as expected.
+More examples is available in [Push examples](Push-examples) page.
