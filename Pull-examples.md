@@ -13,6 +13,53 @@ One of the more practical ways to specify elements for pull is simply selecting 
 [![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
 
 ### Complex requests
+It is possible to combine multiple filters with each other to create very specified queries. The example below shows how to pull all elements that can be converted to either structural bars or structural panels, which also have a parameter _Structural_ (checkbox type) equal to `true`.
+
+[![Complex request 1 in Grasshopper](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)
+
+------
+
+[![Complex request 1 in Dynamo](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)
+
+Sometimes pull needs to be done in more than one step. Below it is shown how to first pull the active view and then use it to pull all detail items that belong to it.
+
+[![Complex request 2 in Grasshopper](https://user-images.githubusercontent.com/26874773/78998013-05007800-7b48-11ea-8b2d-2c8c10888f7b.png)](https://user-images.githubusercontent.com/26874773/78998013-05007800-7b48-11ea-8b2d-2c8c10888f7b.png)
+
+------
+
+[![Complex request 2 in Dynamo](https://user-images.githubusercontent.com/26874773/78998247-80622980-7b48-11ea-9c05-c67153d61a5b.png)](https://user-images.githubusercontent.com/26874773/78998247-80622980-7b48-11ea-9c05-c67153d61a5b.png)
+
+Another example of two step pull is pulling family type: first the family itself is pulled, then it is queried for all its types. Worth noting is the fact that error in Grasshopper component is caused by the empty input - once the pull is executed successfully, it will turn standard gray.
+
+[![Complex request 3 in Grasshopper](https://user-images.githubusercontent.com/26874773/78998338-b30c2200-7b48-11ea-82ee-53342b907cc9.png)](https://user-images.githubusercontent.com/26874773/78998338-b30c2200-7b48-11ea-82ee-53342b907cc9.png)
+
+------
+
+[![Complex request 3 in Dynamo](https://user-images.githubusercontent.com/26874773/78998977-fe730000-7b49-11ea-968a-02ed5b9958c8.png)](https://user-images.githubusercontent.com/26874773/78998977-fe730000-7b49-11ea-968a-02ed5b9958c8.png)
+
+It is important to distinguish pulling types (above) from pulling elements of a given type. Example below shows the latter (pulling actual HEA 300 beams, instead of HEA 300 family type).
+
+[![Complex request 4 in Grasshopper](https://user-images.githubusercontent.com/26874773/78999097-3c702400-7b4a-11ea-87bf-085ae304d812.png)](https://user-images.githubusercontent.com/26874773/78999097-3c702400-7b4a-11ea-87bf-085ae304d812.png)
+
+------
+
+[![Complex request 4 in Dynamo](https://user-images.githubusercontent.com/26874773/78999113-45f98c00-7b4a-11ea-8942-690385982479.png)](https://user-images.githubusercontent.com/26874773/78999113-45f98c00-7b4a-11ea-8942-690385982479.png)
+
+The next example shows how to pull plan views, which name starts with _Structural_ prefix. Such view can be then manipulated (with [Push]()) or used for further queries.
+
+[![Complex request 5 in Grasshopper](https://user-images.githubusercontent.com/26874773/78999239-848f4680-7b4a-11ea-8d37-f5838155e17d.png)](https://user-images.githubusercontent.com/26874773/78999239-848f4680-7b4a-11ea-8d37-f5838155e17d.png)
+
+------
+
+[![Complex request 5 in Dynamo](https://user-images.githubusercontent.com/26874773/78999262-8ce78180-7b4a-11ea-9ba2-aa6ecabea6fc.png)](https://user-images.githubusercontent.com/26874773/78999262-8ce78180-7b4a-11ea-9ba2-aa6ecabea6fc.png)
+
+For those familiar with [Revit API](https://www.revitapidocs.com), it is possible to filter the elements by their API type. It is worth noticing that this method works only for types that inherit from `Autodesk.Revit.DB.Element`.
+
+[![Complex request 6 in Grasshopper](https://user-images.githubusercontent.com/26874773/78999350-b7393f00-7b4a-11ea-91b4-dedca037ee85.png)](https://user-images.githubusercontent.com/26874773/78999350-b7393f00-7b4a-11ea-91b4-dedca037ee85.png)
+
+------
+
+[![Complex request 6 in Dynamo](https://user-images.githubusercontent.com/26874773/78999520-1e56f380-7b4b-11ea-8a11-9119b798e500.png)](https://user-images.githubusercontent.com/26874773/78999520-1e56f380-7b4b-11ea-8a11-9119b798e500.png)
 
 ### Disciplines
 As mentioned in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-revit) section, depending on the discipline set in Action config, Revit elements can be converted to different BHoM objects. A vivid example of that is shown in the script below. Revit walls are being converted to:
