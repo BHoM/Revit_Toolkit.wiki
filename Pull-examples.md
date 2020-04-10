@@ -6,11 +6,11 @@
 ### Pulling selection
 One of the more practical ways to specify elements for pull is simply selecting them in Revit and using `FilterBySelection`.
 
-![Pull selection in Grasshopper](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)
+[![Pull selection in Grasshopper](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)
 
 ------
 
-![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
+[![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
 
 ### Complex requests
 
@@ -20,7 +20,7 @@ As mentioned in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-re
 - `BH.oM.Structure.Elements.Panel` for Structural discipline
 - `BH.oM.Environment.Elements.Panel` for Environmental discipline
 
-[![Pull disciplines in Grasshopper](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png){:target="_blank"}
+[![Pull disciplines in Grasshopper](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)
 
 ------
 
