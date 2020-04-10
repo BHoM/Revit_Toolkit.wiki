@@ -20,6 +20,13 @@ One of the more practical ways to specify elements for pull is simply selecting 
 ### Complex requests
 
 ### Disciplines
+As mentioned in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-revit) section, depending on the discipline set in Action config, Revit elements can be converted to different BHoM objects. A vivid example of that is shown in the script below ([full size](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)). Revit walls are being converted to:
+- `BH.oM.Physical.Elements.Wall` for Physical discipline
+- `BH.oM.Structure.Elements.Panel` for Structural discipline
+- `BH.oM.Environment.Elements.Panel` for Environmental discipline
+
+![Pull disciplines in Grasshopper](https://user-images.githubusercontent.com/26874773/78989255-6a963980-7b33-11ea-92fd-699b7f336d25.png)
+
 
 ### Pulling energy analysis model
 Energy analysis is a specific discipline that requires information about meta information (e.g. topology or building location) that is often not needed for other disciplines. Therefore `EnergyAnalysisModelRequest` in order to ease the process of pulling comprehensive data from Revit energy analysis model.
@@ -28,4 +35,5 @@ Energy analysis is a specific discipline that requires information about meta in
 
 ### Pulling edges
 A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements.
+
 ![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78938798-2e22f900-7ab3-11ea-87bd-33e99ba0340d.png)
