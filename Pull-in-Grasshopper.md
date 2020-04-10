@@ -9,8 +9,3 @@ The example below shows a simple exercise of pulling all Revit elements that can
 - The pull component is turning orange indicating that it threw a [warning](Revit-BHoM-conversion#warning-and-error-messages). That is often acceptable, although should never be left unnoticed.
 
 ![Pull in Grasshopper](https://user-images.githubusercontent.com/26874773/78929093-1000cd00-7aa2-11ea-85c9-fc864cfa9832.gif)
-
-### Pulling selection
-One of the more practical ways to specify elements for pull is simply selecting them in Revit and using `FilterBySelection`.
-
-![Pull selection in Grasshopper](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)
