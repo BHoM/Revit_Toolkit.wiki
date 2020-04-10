@@ -9,10 +9,4 @@ The example below shows a simple exercise of pushing a level to Revit. There is 
 
 ![Push in Dynamo](https://user-images.githubusercontent.com/26874773/78935163-7d196000-7aac-11ea-8b87-c19b7bbfd2ab.gif)
 
-### Pushing elements
-The example above
-
-### ModelInstances and DraftingInstances
-
-### Update
-**Note:** Update is currently in prototype stage and might not always work as expected.
+More examples is available in [Push examples](Push-examples) page.
