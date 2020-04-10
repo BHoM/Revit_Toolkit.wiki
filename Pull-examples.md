@@ -12,7 +12,7 @@ One of the more practical ways to specify elements for pull is simply selecting 
 
 [![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
 
-### Complex requests
+### Complex filters
 It is possible to combine multiple filters with each other to create very specified queries. The example below shows how to pull all elements that can be converted to either structural bars or structural panels, which also have a parameter _Structural_ (checkbox type) equal to `true`.
 
 [![Complex request 1 in Grasshopper](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)
