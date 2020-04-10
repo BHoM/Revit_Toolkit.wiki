@@ -1,5 +1,12 @@
-**Note:** It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM. Besides that, it is worth having a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section before reading this page.
+**Notes:**
+- It is worth having a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section and the rest of this Wiki before reading this page.
+- All scripts presented on this page are available in [samples](https://github.com/BHoM/samples/tree/master/Revit_Toolkit).
+- It is highly recommended to switch to **_Manual_** mode when working with Dynamo and BHoM.
 
+### Pulling selection
+One of the more practical ways to specify elements for pull is simply selecting them in Revit and using `FilterBySelection`.
+
+![Pull selection in Grasshopper](https://user-images.githubusercontent.com/26874773/78938992-9376ea00-7ab3-11ea-9826-df4177714257.png)
 ### Complex requests
 
 ### Disciplines
