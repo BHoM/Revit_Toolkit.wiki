@@ -22,4 +22,4 @@ Push action config is represented by `RevitPushConfig` and allows to specify the
 If `RevitPushConfig` is left empty, default values will be used.
 
 ### Details
-Code mechanics of the Push adapter action is explained in [Push Details](Push-to-Revit-details) section.
+Code mechanics of the Push adapter action is explained in [Push to Revit details](Push-to-Revit-details) section.
