@@ -45,7 +45,7 @@ It is important to distinguish pulling types (above) from pulling elements of a 
 
 [![Complex request 4 in Dynamo](https://user-images.githubusercontent.com/26874773/78999113-45f98c00-7b4a-11ea-8942-690385982479.png)](https://user-images.githubusercontent.com/26874773/78999113-45f98c00-7b4a-11ea-8942-690385982479.png)
 
-The next example shows how to pull plan views, which name starts with _Structural_ prefix. Such view can be then manipulated (with [Push]()) or used for further queries.
+The next example shows how to pull plan views, which name starts with _Structural_ prefix. Such view can be then manipulated (with [Push](Push-examples#update)) or used for further queries.
 
 [![Complex request 5 in Grasshopper](https://user-images.githubusercontent.com/26874773/78999239-848f4680-7b4a-11ea-8d37-f5838155e17d.png)](https://user-images.githubusercontent.com/26874773/78999239-848f4680-7b4a-11ea-8d37-f5838155e17d.png)
 
@@ -83,7 +83,7 @@ Energy analysis is a specific discipline that requires information about meta in
 [![Pull energy analysis model in Dynamo](https://user-images.githubusercontent.com/26874773/78939418-62e38000-7ab4-11ea-8c06-4bd4a4fda865.png)](https://user-images.githubusercontent.com/26874773/78939418-62e38000-7ab4-11ea-8c06-4bd4a4fda865.png)
 
 ### Pulling edges
-A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements. Following [BHoM CustomData vs Revit Parameters](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters) section, the edges are stored in BHoM object's `CustomData` under _Revit_edges_ key - easiest way to retrieve it is to use `GetProperty` component (only in Grasshopper), alternatively the object and its `CustomData` can be decomposed with `Explode`.
+A _hidden_ feature of action config: pulling any elements together with their edges as shown in Revit! In case below, of framing elements. As explained in [BHoM CustomData vs Revit Parameters](Revit-BHoM-conversion#bhom-customdata-vs-revit-parameters) section, the edges are stored in BHoM object's `CustomData` under _Revit_edges_ key - easiest way to retrieve it is to use `GetProperty` component (only in Grasshopper), alternatively the object and its `CustomData` can be decomposed with `Explode`.
 
 [![Pull edges in Grasshopper](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)](https://user-images.githubusercontent.com/26874773/78990081-c661c200-7b35-11ea-905f-53d0933e852d.png)
 
