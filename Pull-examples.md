@@ -21,7 +21,7 @@ It is possible to combine multiple filters with each other to create very specif
 
 [![Complex request 1 in Dynamo](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)
 
-Sometimes pull needs to be done in more than one step. Below it is shown how to first pull the active view and then use it to pull all detail items that belong to it.
+Sometimes pull needs to be done in more than one step. Below it is shown how to first pull the active view and then use it to pull all detail items that belong to it. As can be seen, FilterByViewSpecific takes BHoMObject as an argument - it _knows_ that this object represents a given Revit view thanks to relationship explained in (BHoM vs Revit identity](BHoM-vs-Revit-identity) section.
 
 [![Complex request 2 in Grasshopper](https://user-images.githubusercontent.com/26874773/78998013-05007800-7b48-11ea-8b2d-2c8c10888f7b.png)](https://user-images.githubusercontent.com/26874773/78998013-05007800-7b48-11ea-8b2d-2c8c10888f7b.png)
 
