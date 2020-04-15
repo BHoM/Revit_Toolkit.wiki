@@ -6,7 +6,7 @@
 ### Pushing elements
 As mentioned in [Push to Revit basics](Push-to-Revit-basics#objects) section, Revit element types are name matched BHoM object properties. Therefore, the only property that is relevant for `Construction` of BHoM walls and floors as well as `Property` of BHoM framing elements is their name - all others will be simply ignored on Push.
 
-The scripts below show how to push a primitive building to Revit. To make that happen, **family types with names used in the script need to be loaded to the model**. [`PushType`](Push-types) is set to CreateOnly, which means that the attempt to update the existing elements will not be made.
+The scripts below show how to push a primitive building to Revit. To make that happen, **family types with names used in the script need to be loaded to the model**. [`PushType`](Push-types) is set to `CreateOnly`, which means that the attempt to update the existing elements will not be made.
 
 [![Push elements in Grasshopper](https://user-images.githubusercontent.com/26874773/79354045-2a242a80-7f3c-11ea-92b2-5ed66eb374e0.png)](https://user-images.githubusercontent.com/26874773/79354045-2a242a80-7f3c-11ea-92b2-5ed66eb374e0.png)
 
@@ -42,8 +42,19 @@ If only the name is specified on definition of a model instance or drafting inst
 ### Update
 **Note:** Update is currently in prototype stage and might not always work as expected.
 
-[![Push elements in Grasshopper]()]()
+Once the element is pulled from Revit, one can e.g. change one of its parameters (by using `SetProperty`) and push back to Revit, as shown in the example below. To update the elements instead of creating new, [`PushType`](Push-types) needs to be set either to `UpdateOnly` or `DeleteThenCreate`. Worth noting is the fact that error in Grasshopper component is caused by the empty input - once the pull is executed successfully, it will turn standard gray.
+
+
+[![Update parameter in Grasshopper](https://user-images.githubusercontent.com/26874773/79356143-dff07880-7f3e-11ea-89ff-cf13e289a170.png)](https://user-images.githubusercontent.com/26874773/79356143-dff07880-7f3e-11ea-89ff-cf13e289a170.png)
 
 ------
 
-[![Push elements in Dynamo]()]()
+[![Update parameter in Dynamo](https://user-images.githubusercontent.com/26874773/79356163-e67ef000-7f3e-11ea-8bc1-d0db061e64c8.png)](https://user-images.githubusercontent.com/26874773/79356163-e67ef000-7f3e-11ea-8bc1-d0db061e64c8.png)
+
+Not only elements can be manipulated. Update can be successfully applied to families or types as well, for example to batch rename or changing any other settings.
+
+[![Update family names in Grasshopper](https://user-images.githubusercontent.com/26874773/79356146-e1ba3c00-7f3e-11ea-87b4-e89b738073f0.png)](https://user-images.githubusercontent.com/26874773/79356146-e1ba3c00-7f3e-11ea-87b4-e89b738073f0.png)
+
+------
+
+[![Update family names in Dynamo](https://user-images.githubusercontent.com/26874773/79356170-e848b380-7f3e-11ea-9297-449ce63267e6.png)](https://user-images.githubusercontent.com/26874773/79356170-e848b380-7f3e-11ea-9297-449ce63267e6.png)
