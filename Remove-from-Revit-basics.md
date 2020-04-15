@@ -14,5 +14,7 @@ Remove action config is represented by `RevitRemoveConfig` and allows to specify
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be removed (default is `false`)
 - `RemovePinned` - if true, pinned Revit elements will be removed (default is `false`)
 
+If `RevitRemoveConfig` is left empty, default values will be used.
+
 ### Details
 Code mechanics of the Remove adapter action is explained in [Remove Details](Remove-from-Revit-details) section.
