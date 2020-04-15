@@ -1,5 +1,7 @@
 **Note:** Before reading this page, it is recommended to have a look at [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM) section.
 
+**Important:** on the first run it may happen that pull will fail with connection error - simply refreshing `active` to `true` should help in that case.
+
 Having the adapter successfully set up, one can start interacting with Revit. `Pull` behaves like a standard Grasshopper component, so can be placed on canvas with a standard double left click action. Request, on the other hand, is a solely BHoM type, therefore it is easiest to invoke it with **Ctrl+Shift+B** menu, with an alternative of using `CreateObject` component (`CreateRequest` is currently on prototype stage and does not capture all Requests).
 
 The example below shows a simple exercise of pulling all Revit elements that can be converted into BHoM `IFramingElements` (which capture both columns and framing). There is a few details that might be worth noticing:
