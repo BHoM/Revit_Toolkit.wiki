@@ -8,6 +8,7 @@ Besides that, a tag can be added to all newly created elements. Once the adapter
 
 ### Objects
 Any BHoM objects can be attempted to be pushed, but only the ones that have a BHoM -> Revit conversion method implemented will be created in Revit document - a full list of such types can be found in [Revit BHoM conversion](Revit-BHoM-conversion) section. If a given Revit type is not matched with any BHoM type, one can try to use [`ModelInstance` or `DraftingInstance`](Revit-BHoM-conversion#modelinstance-draftinginstance-and-instanceproperties) as a powerful workaround. 
+
 **Important!** Conversion of BHoM object properties to Revit family types is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [here](Push-examples#pushing-elements).
 
 ### Push type
