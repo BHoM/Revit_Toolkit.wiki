@@ -12,6 +12,6 @@ Next, `RevitUIAdapter` triggers Remove action, which points directly to `Delete`
 
 Finally, the number of deleted elements is returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
-The diagram below ([full size](https://user-images.githubusercontent.com/26874773/78884892-f2107980-7a5b-11ea-9b06-94fedee48f19.png)) maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
+The diagram below maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
 
-![Remove action flowchart](https://user-images.githubusercontent.com/26874773/78884892-f2107980-7a5b-11ea-9b06-94fedee48f19.png)
+[![Remove action flowchart](https://user-images.githubusercontent.com/26874773/78884892-f2107980-7a5b-11ea-9b06-94fedee48f19.png)](https://user-images.githubusercontent.com/26874773/78884892-f2107980-7a5b-11ea-9b06-94fedee48f19.png)
