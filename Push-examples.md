@@ -42,8 +42,9 @@ If only the name is specified on definition of a model instance or drafting inst
 ### Update
 **Note:** Update is currently in prototype stage and might not always work as expected.
 
-Once the element is pulled from Revit, one can e.g. change one of its parameters (by using `SetProperty`) and push back to Revit, as shown in the example below. To update the elements instead of creating new, [`PushType`](Push-types) needs to be set either to `UpdateOnly` or `DeleteThenCreate`. Worth noting is the fact that error in Grasshopper component is caused by the empty input - once the pull is executed successfully, it will turn standard gray.
+Once the element is pulled from Revit, one can e.g. change one of its parameters (by using `SetProperty`) and push back to Revit, as shown in the example below. To update the elements instead of creating new, [`PushType`](Push-types) needs to be set either to `UpdateOnly` or `DeleteThenCreate`.
 
+Worth noting is the fact that error in Grasshopper component is caused by the empty input - once the pull is executed successfully, it will turn standard gray. Similarily, the warning on Push does not always need to mean that the push had not succeeded - it might happen that e.g. the update of location had not worked, but it was not meant to happen actually.
 
 [![Update parameter in Grasshopper](https://user-images.githubusercontent.com/26874773/79356143-dff07880-7f3e-11ea-89ff-cf13e289a170.png)](https://user-images.githubusercontent.com/26874773/79356143-dff07880-7f3e-11ea-89ff-cf13e289a170.png)
 
