@@ -17,5 +17,7 @@ Push action config is represented by `RevitPushConfig` and allows to specify the
 - `SuppressFailureMessages` - if true, Revit warnings are suppressed in order not to interrupt the element creation procedure (default is `false`)
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be processed (default is `false`)
 
+If `RevitPushConfig` is left empty, default values will be used.
+
 ### Details
 Code mechanics of the Push adapter action is explained in [Push Details](Push-to-Revit-details) section.
