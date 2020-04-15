@@ -17,4 +17,4 @@ Remove action config is represented by `RevitRemoveConfig` and allows to specify
 If `RevitRemoveConfig` is left empty, default values will be used.
 
 ### Details
-Code mechanics of the Remove adapter action is explained in [Remove Details](Remove-from-Revit-details) section.
+Code mechanics of the Remove adapter action is explained in [Remove from Revit details](Remove-from-Revit-details) section.
