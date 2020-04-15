@@ -24,5 +24,7 @@ There is a range of settings that can be specified in `RevitSettings` for each a
 - `DistanceTolerance` - used in geometry processing
 - `AngleTolerance` - used in geometry processing
 
+If `RevitSettings` are not set, default settings will be used (which should be perfectly fine in most cases).
+
 ### Details
 Code mechanics of the Revit_Adapter is explained in [Adapter Details section](Revit-Adapter-Details).
