@@ -18,4 +18,4 @@ Pull action config is represented by `RevitPullConfig` and allows to specify the
 If `RevitPullConfig` is left empty, default values will be used.
 
 ### Details
-Code mechanics of the Pull adapter action is explained in [Pull Details](Pull-from-Revit-details) section.
+Code mechanics of the Pull adapter action is explained in [Pull from Revit details](Pull-from-Revit-details) section.
