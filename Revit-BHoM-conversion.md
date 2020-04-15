@@ -52,7 +52,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.Adapters.Revit.Elements.Viewport` | Viewports | `Autodesk.Revit.DB.Viewport` |
 | `BH.oM.Adapters.Revit.Elements.ViewSheet` | Sheets | `Autodesk.Revit.DB.Sheet` |
 
-Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available [in examples](Push-examples#pushing-elements).
+Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available in [examples](Push-examples#pushing-elements).
 
 It is possible to push almost any Revit element using `ModelInstance` and `DraftingInstance`, explained in more detail below.
 
@@ -62,7 +62,7 @@ There are three powerful generic types in Revit_Adapter that can wrap any Revit 
 - `DraftingInstance` - any Revit view dependent element that has `Location` property
 - `InstanceProperties` - any Revit `ElementType` or `GraphicsStyle `
 
-The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions - examples of these can be found in [samples]().
+The above types can be used on Push to create Revit elements that do not have a correspondent BHoM type, e.g. mechanical equipment, generic annotations or filled regions - examples of these can be found in [examples](Push-examples#modelinstances-and-draftinginstances).
 
 The usage of `ModelInstance`, `DraftingInstance` and `InstanceProperties` on Pull has been explained in [Conversion from Revit](Revit-BHoM-conversion#conversion-from-revit) paragraph.
 
