@@ -15,5 +15,7 @@ Pull action config is represented by `RevitPullConfig` and allows to specify the
 - `PullEdges` - if true, edges of Revit elements will be pulled and placed in pulled BHoM object's `CustomData` under key _Revit_edges_ (default is `false`)
 - `IncludeNonVisible` - if `PullEdges` is true and this is true, invisible edges of Revit elements will be pulled too (default is `false`)
 
+If `RevitPullConfig` is left empty, default values will be used.
+
 ### Details
 Code mechanics of the Pull adapter action is explained in [Pull Details](Pull-from-Revit-details) section.
