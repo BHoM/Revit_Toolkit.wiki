@@ -51,7 +51,7 @@ Once the element is pulled from Revit, one can e.g. change one of its parameters
 
 [![Update parameter in Dynamo](https://user-images.githubusercontent.com/26874773/79356163-e67ef000-7f3e-11ea-8bc1-d0db061e64c8.png)](https://user-images.githubusercontent.com/26874773/79356163-e67ef000-7f3e-11ea-8bc1-d0db061e64c8.png)
 
-Not only elements can be manipulated. Update can be successfully applied to families or types as well, for example to batch rename or changing any other settings.
+Not only elements can be manipulated. Update can be successfully applied to families or types as well, for example to batch rename or changing any other settings. It is worth noting that if the name parameter is left blank on family pull, all families in the model are being pulled in one go.
 
 [![Update family names in Grasshopper](https://user-images.githubusercontent.com/26874773/79356146-e1ba3c00-7f3e-11ea-87b4-e89b738073f0.png)](https://user-images.githubusercontent.com/26874773/79356146-e1ba3c00-7f3e-11ea-87b4-e89b738073f0.png)
 
