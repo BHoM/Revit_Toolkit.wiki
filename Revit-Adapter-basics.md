@@ -1,12 +1,12 @@
 ### Introduction
-Adapter is the heart of information exchange process between BHoM and Revit. No interaction can happen without it, therefore activating it should be the first step to take when working with Revit_Toolkit. In order to activate, Revit_Adapter requires to be set up in two places:
-- [Revit](Adapter-setup-in-Revit)
-- one of the UIs:
-    - [Grasshopper](Adapter-Setup-in-Grasshopper)
-    - [Dynamo](Adapter-Setup-in-Dynamo)
-    - [Excel](Adapter-Setup-in-Excel)
+Adapter is the heart of information exchange process between BHoM and Revit. No interaction can happen without it, therefore activating it should be the first step to take when working with Revit_Toolkit. In order to activate, you need to:
+- [Set up the Revit_Adapter in Revit](Adapter-setup-in-Revit)
+- Set up the Revit_Adapter in one or more of the UIs:
+    - [Set up in Grasshopper](Adapter-Setup-in-Grasshopper)
+    - [Set up in Dynamo](Adapter-Setup-in-Dynamo)
+    - [Set up in Excel](Adapter-Setup-in-Excel)
 
-Both ends of the adapter communicate with each other based on Sockets - it is important to set same socket ports on both ends (otherwise they will not _see each other_). There should be only one Revit instance open per each port couple, therefore, if one wants to work with more than one instance of Revit at the same time, it is recommended to change ports. In case of only one Revit instance running, default ports (14128, 14129) are suggested.
+Both ends of the Adapter communicate with each other based on Sockets - it is important to set same socket ports on both ends (otherwise they will not _see each other_). There should be only one Revit instance open per each port couple, therefore, if one wants to work with more than one instance of Revit at the same time, it is recommended to change ports. In case of only one Revit instance running, default ports (14128, 14129) are suggested.
 
 ### Adapter actions
 Once the Adapter is successfully set up, adapter actions can be performed:
