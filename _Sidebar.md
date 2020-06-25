@@ -11,6 +11,7 @@
 [**Basics**](Revit-Adapter-basics)  
 [**Revit <-> BHoM conversion**](Revit-BHoM-conversion)  
 [**BHoM vs Revit identity**](BHoM-vs-Revit-identity)  
+[**Handling of Parameters**](Handling-of-Parameters)  
 [**Setup in Revit**](Adapter-setup-in-Revit)  
 [**Setup in Grasshopper**](Adapter-Setup-in-Grasshopper)  
 [**Setup in Dynamo**](Adapter-Setup-in-Dynamo)  
