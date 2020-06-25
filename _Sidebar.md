@@ -45,7 +45,6 @@
 [**Details**](Remove-from-Revit-details)  
 
 - _Other topics_:    
-[**MapSettings**](MapSettings)  
 [**FamilyLibrary**](FamilyLibrary)  
 [**RevitFilePreview**](RevitFilePreview)  
 [**Conventions**](Conventions)  
