@@ -1,4 +1,4 @@
-### General concept
+### Introduction
 Efficient handling of Revit parameters is one of the key features of Revit_Toolkit. It is possible thanks to `RevitParameter` BHoM wrappers that are being generated per each parameter of an element (and its type) on Pull and unwrapped on Push. `RevitParameters` are stored in dedicated fragments that are attached to the BHoM object correspondent with the Revit element. For full control over what is pulled vs what is pushed, separate fragments for Pull (`RevitPulledParameters`) and Push (`RevitParametersToPush`) are used.
 
 More details can be found in the next paragraphs, examples are available [here]().
