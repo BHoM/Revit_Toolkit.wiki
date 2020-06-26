@@ -10,12 +10,12 @@ They are specified as arguments of the `Push` method of `RevitAdapter`. Dependin
 Next, `RevitUIAdapter` triggers Push action, which, depending on `PushType`, points to a combination of `Delete`, `Create` and `Update` [CRUD methods](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm), as explained below. 
 
 - If `PushType` includes deleting Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and deletes them by calling Delete CRUD method.
-- If `PushType` includes creating Revit elements, `Push` method [creates new Revit elements based on BHoM objects](Revit-BHoM-conversion#conversion-to-revit) by calling Create CRUD method. Conversion is driven by `BH.UI.Revit.Engine.Convert.IToRevit` dispatcher method. To avoid converting any of the objects more than once, identifier of each object that has been converted in a given adapter action is being stored in `refObjects` dictionary together with the output of the convert.
+- If `PushType` includes creating Revit elements, `Push` method [creates new Revit elements based on BHoM objects](Revit-BHoM-conversion#conversion-to-revit) by calling Create CRUD method. Conversion is driven by `BH.Revit.Engine.Core.Convert.IToRevit` dispatcher method. To avoid converting any of the objects more than once, identifier of each object that has been converted in a given adapter action is being stored in `refObjects` dictionary together with the output of the convert.
 - If `PushType` includes updating Revit elements, `Push` method collects ElementIds of Revit elements that are [linked to relevant BHoM objects](BHoM-vs-Revit-identity) and updates them by calling Update CRUD method. Two methods are required to explicitly update a Revit element of given type:
-    - type-specific `BH.UI.Revit.Engine.Modify.Update` that handles properties and parameters
-    - type-specific `BH.UI.Revit.Engine.Modify.SetLocation` that handles geometry of the element
+    - type-specific `BH.Revit.Engine.Core.Modify.Update` that handles properties and parameters
+    - type-specific `BH.Revit.Engine.Core.Modify.SetLocation` that handles geometry of the element
     
-    The above are being dispatched by `BH.UI.Revit.Engine.Modify.IUpdate` and `BH.UI.Revit.Engine.Modify.ISetLocation` respectively. If type-specific `Update` method does not exist, only the `CustomData` values will be copied over to Revit element's correspondent parameters.
+    The above are being dispatched by `BH.Revit.Engine.Core.Modify.IUpdate` and `BH.Revit.Engine.Core.Modify.ISetLocation` respectively. If type-specific `Update` method does not exist, only the `CustomData` values will be copied over to Revit element's correspondent parameters.
 
 Finally, the successfully pushed BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
