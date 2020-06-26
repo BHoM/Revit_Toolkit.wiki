@@ -14,7 +14,6 @@ Pull action config is represented by `RevitPullConfig` and allows to specify the
 - `IncludeClosedWorksets` - if true, Revit elements from closed worksets will be pulled (default is `false`)
 - `GeometryConfig` - settings defining the geometrical representation (the actual geometrical object representing the element in Revit) to be pulled (by default nothing) - more information available in [Pull of Geometry and Representation](Pull-of-Geometry-and-Representation)
 - `RepresentationConfig` - settings defining the mesh representation to be pulled (by default nothing) - more information available in [Pull of Geometry and Representation](Pull-of-Geometry-and-Representation)
-- `IncludeNonVisible` - if `PullEdges` is true and this is true, invisible edges of Revit elements will be pulled too (default is `false`)
 
 If `RevitPullConfig` is left empty, default values will be used.
 
