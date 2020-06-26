@@ -21,4 +21,4 @@ Finally, the converted BHoM objects are returned to `RevitAdapter` (using a Sock
 
 The diagram below maps out the above workflow - it should be read as an action-specific variation of the _Adapter action_ stage of the [general Adapter flowchart](Revit-Adapter-Details).
 
-[![Pull action flowchart](https://user-images.githubusercontent.com/26874773/78884805-d016f700-7a5b-11ea-9f9a-779ca6e5e0da.png)](https://user-images.githubusercontent.com/26874773/78884805-d016f700-7a5b-11ea-9f9a-779ca6e5e0da.png)
+[![Pull action flowchart](https://user-images.githubusercontent.com/26874773/85879220-3f3df500-b7da-11ea-964d-7f65297cae2a.png)](https://user-images.githubusercontent.com/26874773/85879220-3f3df500-b7da-11ea-964d-7f65297cae2a.png)
