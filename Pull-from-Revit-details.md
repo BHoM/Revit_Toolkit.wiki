@@ -14,7 +14,8 @@ Next, `RevitUIAdapter` triggers Pull action, which points directly to `Read` [CR
    
     If discipline is not enforced by any of the two above, `Discipline.Physical` is used as default. Conflict between disciplines is not allowed: if both Request and `RevitPullConfig` enforce a discipline (none of them is equal to `Discipline.Undefined`) and the disciplines enforced by each are not equal, the operation is cancelled with an error.
 3. Retrieves the Revit elements under ElementIds from point 1. and [converts them to BHoM for discipline](Revit-BHoM-conversion#conversion-from-revit) determined in point 2. Conversion of all elements is being driven by `BH.Revit.Engine.Core.Convert.IFromRevit` dispatcher method. To avoid converting any of the objects more than once, identifier of each object that has been converted in a given adapter action is being stored in `refObjects` dictionary together with the output of the convert.
-4. If `RevitPullConfig.PullEdges` is set to `true` the edges of each pulled element are extracted with `BH.Revit.Engine.Core.Query.Curves`.
+4. If `PullGeometryConfig` contains instruction to pull geometry, it is extracted from the elements and attached to the output BHoM objects' `CustomData`.
+5. If `PullRepresentationConfig` contains instruction to pull mesh representation, it is extracted from the elements and attached to the output BHoM objects' `CustomData`.
 
 Finally, the converted BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
