@@ -51,4 +51,4 @@ Last group of Requests are the special ones that do not fall into neither of the
 | `LogicalNotRequest` | Logical structure that inverts the query specified by the input request, i.e. any object that fits this request will be excluded from a pull. |
 
 ### Programmatic filtering
-On code level, each Revit-applicable type that inherits from `IRequest` is coupled with a `BH.UI.Revit.Engine.Query.ElementIds` method that extracts the ElementIds of Revit elements that match the requirements it imposes. These methods can be used without prior creation of `IRequest`.
+On code level, each Revit-applicable type that inherits from `IRequest` is coupled with a `BH.Revit.Engine.Core.ElementIds` method that extracts the ElementIds of Revit elements that match the requirements it imposes. These methods can be used without prior creation of `IRequest`.
