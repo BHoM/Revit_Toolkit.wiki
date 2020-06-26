@@ -7,7 +7,7 @@ As explained in [Remove from Revit basics](Remove-from-Revit-basics), there are 
 They are specified as arguments of the `Revit` method of `RevitAdapter`. Depending on the thread on which the `Remove` method is executed, they will be either sent via Sockets as a data package (if `Remove` is executed outside of Revit thread) or passed directly to `RevitUIAdapter` (if everything is run on a single Revit thread).
 
 Next, `RevitUIAdapter` triggers Remove action, which points directly to `Delete` [CRUD method](https://github.com/BHoM/documentation/wiki/Adapter-Actions#the-crud-paradigm). `Delete` executes following tasks:
-1. Collects ElementIds of Revit elements that meet requirements set by the Request (done in `BH.UI.Revit.Engine.Query.ElementIds`).
+1. Collects ElementIds of Revit elements that meet requirements set by the Request (done in `BH.Revit.Engine.Core.Query.ElementIds`).
 2. Deletes the Revit elements under ElementIds from point 1.
 
 Finally, the number of deleted elements is returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
