@@ -11,7 +11,7 @@ As mentioned above, on Pull, the parameters of a Revit element get wrapped into 
 ### Pushing Revit elements with parameters
 Out of the box, default parameter values will be assigned when creating a Revit element based on a BHoM object. This can be overwritten by setting the parameters to push (stored in `RevitParametersToPush`, as described in the first paragraph) with `SetRevitParameter` method. Similarly, when an existing element is updated on Push, only the parameters explicitly instructed to be overwritten (`SetRevitParameter` method) will change. Diagram below explains the process:
 
-![Update parameters](https://user-images.githubusercontent.com/26874773/85868605-cd11e400-b7ca-11ea-9880-32b20b6237a9.png)
+![UpdateParameters](https://user-images.githubusercontent.com/26874773/85868605-cd11e400-b7ca-11ea-9880-32b20b6237a9.png)
 
 By default, when a Revit element gets updated, first its parameters are overwritten and then the location is updated. This means that if the user sets values to location-related parameters, the change may not take place due to being superseded by location update. To avoid that, it is possible to prevent the element's location from being updated by switching `SetLocationOnUpdate` property of [`RevitPushConfig`](Push-to-Revit-basics#action-config) to `false` .
 
@@ -34,4 +34,4 @@ What is more, mapping can also be applied to type parameters, using `ElementType
 
 Parameter maps are created per type, therefore a map specified for columns will not affect e.g. walls. The whole concept is mapped out in the diagram below.
 
-![image](https://user-images.githubusercontent.com/26874773/82684268-95a39b00-9c52-11ea-928f-67563474b930.png)
+![ParameterSettings](https://user-images.githubusercontent.com/26874773/82684268-95a39b00-9c52-11ea-928f-67563474b930.png)
