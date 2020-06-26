@@ -11,7 +11,8 @@ First category that could be distinguished, are Requests that force parsing all 
 | `FilterByCategory` | Filters all elements of a Revit category. |
 | `FilterByDBTypeName` | Filters all elements of given Autodesk.Revit.DB type. Information about types can be found in the Revit API documentation. |
 | `FilterByElementIds` | Filters elements by their ElementIds. |
-| `FilterByFamilyAndTypeName` | Filters all elements of given Revit family, optionally narrowing the search to a specific family type. |
+| `FilterByFamilyType` | Filters all elements of given Revit family type. |
+| `FilterByFamilyAndTypeName` | Filters all elements of given Revit family and type, with option to loose the search by leaving one of the input names blank. |
 | `FilterByParameterBool` | Filters elements based on given Boolean parameter value criterion. |
 | `FilterByParameterElementId` | Filters elements based on given ElementId parameter value criterion." |
 | `FilterByParameterExistence` | Filters elements the have (or do not have) a parameter with given name. |
@@ -20,6 +21,7 @@ First category that could be distinguished, are Requests that force parsing all 
 | `FilterByParameterText` | Filters elements based on given text parameter value criterion. |
 | `FilterBySelectionSet` | Filters elements contained in a given Revit Selection Set. |
 | `FilterByUniqueIds` | Filters elements by their UniqueIds. |
+| `FilterByUsage` | Filters used/unused elements in a Revit document. |
 | `FilterByViewSpecific` | Filters elements specific to (owned by) a given view in Revit. |
 | `FilterByVisibleInView` | Filters all elements visible in a given Revit view. |
 | `FilterByWorkset` | Filters all elements in a given Revit workset. |
@@ -30,7 +32,10 @@ Another specific group of Requests are the ones parsing only elements of given R
 |----------------|--------------|
 | `FilterActiveView` | Filters the active view in Revit. |
 | `FilterFamilyByName` | Filters Revit families by name. If the family name is left blank, all families will be filtered. |
-| `FilterFamilyTypesOfFamily` | Filters Revit family types that belong to a given Revit family. |
+| `FilterFamilyTypeByName` | Filters Revit family types by names of theirs and their parent family, with option to loose the search by leaving one or both of the input names blank. |
+| `FilterMemberElements` | Filters elements being members of selection sets, assemblies, systems etc. |
+| `FilterModelElements` | Filters elements that have geometrical representation in the Revit model. |
+| `FilterTypesOfFamily` | Filters Revit family types that belong to a given Revit family. |
 | `FilterViewByName` | Filters Revit views by name. If the view name is left blank, all families will be filtered. |
 | `FilterViewsByTemplate` | Filters all Revit views that implement a given view template. |
 | `FilterViewsByType` | Filters all views of given type. |
@@ -43,6 +48,7 @@ Last group of Requests are the special ones that do not fall into neither of the
 | `EnergyAnalysisModelRequest` | Filters all elements that are contained in Revit's energy analysis model. |
 | `LogicalOrRequest` | Logical structure that allows joining multiple requests using [OR statement](https://en.wikipedia.org/wiki/OR_gate). |
 | `LogicalAndRequest` | Logical structure that allows joining multiple requests using [AND statement](https://en.wikipedia.org/wiki/AND_gate). |
+| `LogicalNotRequest` | Logical structure that inverts the query specified by the input request, i.e. any object that fits this request will be excluded from a pull. |
 
 ### Programmatic filtering
 On code level, each Revit-applicable type that inherits from `IRequest` is coupled with a `BH.UI.Revit.Engine.Query.ElementIds` method that extracts the ElementIds of Revit elements that match the requirements it imposes. These methods can be used without prior creation of `IRequest`.
