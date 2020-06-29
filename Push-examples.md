@@ -59,3 +59,8 @@ Not only elements can be manipulated. Update can be successfully applied to fami
 ------
 
 [![Update family names in Dynamo](https://user-images.githubusercontent.com/26874773/79356170-e848b380-7f3e-11ea-9297-449ce63267e6.png)](https://user-images.githubusercontent.com/26874773/79356170-e848b380-7f3e-11ea-9297-449ce63267e6.png)
+
+### Mapping parameters on Push
+As explained in [Parameter mapping](Handling-of-Parameters#parameter-mapping) section, values stored in BHoM object's properties and Revit parameter wrappers attached to it can be mapped into parameters of a Revit element or its type under different names. The script below pushes a wall and copies over the name of the BHoM object to the wall's Mark parameter, plus it copies over a single value attached to the BHoM object to two parameters of the wall and its type.
+
+[![Mapping parameters on Push](https://user-images.githubusercontent.com/26874773/86028224-ee283e00-ba31-11ea-9575-f96e67c82ec4.png)](https://user-images.githubusercontent.com/26874773/86028224-ee283e00-ba31-11ea-9575-f96e67c82ec4.png)
