@@ -14,6 +14,14 @@ The scripts below show how to push a primitive building to Revit. To make that h
 
 [![Push elements in Dynamo](https://user-images.githubusercontent.com/26874773/79354178-5cce2300-7f3c-11ea-92b9-e2f58487f2b4.png)](https://user-images.githubusercontent.com/26874773/79354178-5cce2300-7f3c-11ea-92b9-e2f58487f2b4.png)
 
+### Pushing framing elements
+When pushing framing elements to Revit, they get created exactly in the physical location of the BHoM object regardless the values of parameters, i.e. if the pushed beam is meant to be adjusted to its top face, its final location in space will be exactly same as in BHoM, with vertical adjustment parameter set to _Top_ (its driving curve will move up with regard to the driving curve of the framing in BHoM).
+
+To match the driving curves of a BHoM framing with the adjusted Revit element, one first needs to push the element with the parameters unset, and then update only the parameters using `RevitPushConfig.SetLocationOnUpdate == false`. Both scenarios are shown in the script below.
+
+[![Push framing elements](https://user-images.githubusercontent.com/26874773/86032460-b0c6af00-ba37-11ea-8292-e24c51cd5c23.png)](https://user-images.githubusercontent.com/26874773/86032460-b0c6af00-ba37-11ea-8292-e24c51cd5c23.png)
+
+
 ### ModelInstances and DraftingInstances
 `ModelInstances` can be used to push objects of types that are not natively supported by BHoM. A sample below shows how to apply this technique to mechanical ducts.
 
