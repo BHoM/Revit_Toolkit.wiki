@@ -16,7 +16,7 @@ Out of the box, default parameter values will be assigned when creating a Revit 
 By default, when a Revit element gets updated, first its parameters are overwritten and then the location is updated. This means that if the user sets values to location-related parameters, the change may not take place due to being superseded by location update. To avoid that, it is possible to prevent the element's location from being updated by switching `SetLocationOnUpdate` property of [`RevitPushConfig`](Push-to-Revit-basics#action-config) to `false` .
 
 ### Parameter mapping
-**Note:** The concept of parameter mapping is complex to explain, but easy to use. Therefore, it is recommended to look at the examples [here](Pull-examples#mapping-parameters-on-pull) in order to capture the practicalities of it.
+**Note:** The concept of parameter mapping is complex to explain, but easy to use. Therefore, it is recommended to look at the examples [here](Pull-examples#mapping-parameters-on-pull) and [here](Push-examples#mapping-parameters-on-push) in order to capture the practicalities of it.
 
 It may sometimes happen that different families have the same value stored under different parameter names. In such case, there is a need to map the values from more than one source into a single set. This can be done with the use of custom parameter settings that are part of [Revit adapter settings](Revit-Adapter-basics#settings).
 
