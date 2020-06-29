@@ -97,7 +97,7 @@ Is it also possible to pull the mesh representation of a Revit element - this ca
 [![Pull representation](https://user-images.githubusercontent.com/26874773/85882268-40255580-b7df-11ea-86e7-573d998da59f.png)](https://user-images.githubusercontent.com/26874773/85882268-40255580-b7df-11ea-86e7-573d998da59f.png)
 
 ### Mapping parameters on Pull
-As explained in [Parameter mapping](Handling-of-Parameters#parameter-mapping) section, values stored in Revit parameters under different names can be mapped into a single parameter wrapper in BHoM. The script below pulls all columns from the model and copies over from their type parameter values named _b_ or _Height_ to a single BHoM parameter named _ProfileHeight_. What is more, it overwrites BHoM objects' names with _Column Location Mark_ parameter values.
+As explained in [Parameter mapping](Handling-of-Parameters#parameter-mapping) section, values stored in parameters of a Revit element or its type under different names can be mapped into a single parameter wrapper in BHoM. The script below pulls all columns from the model and copies over from their type parameter values named _b_ or _Height_ to a single BHoM parameter named _ProfileHeight_. What is more, it overwrites BHoM objects' names with _Column Location Mark_ parameter values.
 
 **Note:** The script is meant to be run with the Revit sample named _rst_basic_sample_project.rvt_ available in Revit samples folder.
 [![Mapping parameters on Pull](https://user-images.githubusercontent.com/26874773/86023199-a56d8680-ba2b-11ea-883f-4341aed6cc55.png)](https://user-images.githubusercontent.com/26874773/86023199-a56d8680-ba2b-11ea-883f-4341aed6cc55.png)
