@@ -14,6 +14,11 @@ The scripts below show how to push a primitive building to Revit. To make that h
 
 [![Push elements in Dynamo](https://user-images.githubusercontent.com/26874773/79354178-5cce2300-7f3c-11ea-92b9-e2f58487f2b4.png)](https://user-images.githubusercontent.com/26874773/79354178-5cce2300-7f3c-11ea-92b9-e2f58487f2b4.png)
 
+### Pushing elements with parameters
+In order to create a Revit element with predefined values of parameters or to update it, the user first needs to set parameter value using `SetRevitParameter` or `SetRevitParameters` method. First allows to set only one parameter at a time, while the second can take lists of parameter names and values. The example below shows how to push a grid of columns with predefined parameters, either by setting the parameters one by one or in batch.
+
+[![Push elements with parameters](https://user-images.githubusercontent.com/26874773/86146125-167a7000-baf8-11ea-90f7-dffa6051483e.png)](https://user-images.githubusercontent.com/26874773/86146125-167a7000-baf8-11ea-90f7-dffa6051483e.png)
+
 ### Pushing framing elements
 When pushing framing elements to Revit, they get created exactly in the physical location of the BHoM object regardless the values of parameters, i.e. if the pushed beam is meant to be adjusted to its top face, its final location in space will be exactly same as in BHoM, with vertical adjustment parameter set to _Top_ (its driving curve will move up with regard to the driving curve of the framing in BHoM).
 
