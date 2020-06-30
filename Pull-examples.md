@@ -12,6 +12,11 @@ One of the more practical ways to specify elements for pull is simply selecting 
 
 [![Pull selection in Dynamo](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)](https://user-images.githubusercontent.com/26874773/78939518-97573c00-7ab4-11ea-9c68-78eacb99fb0f.png)
 
+### Inspecting parameters
+As explained in [Handling of parameters](Handling-of-Parameters) section, each BHoM object representing a pulled Revit element has a fragment containing information about all parameters of the latter. These can be queried either as a batch or only value of a chosen one can be extracted. The example below shows both options excercised on a pulled wall.
+
+[![Inspect parameters](https://user-images.githubusercontent.com/26874773/86139774-6b19ed00-baf0-11ea-9b96-76e01ce746b3.png)](https://user-images.githubusercontent.com/26874773/86139774-6b19ed00-baf0-11ea-9b96-76e01ce746b3.png)
+
 ### Advanced filters
 It is possible to combine multiple filters with each other to create very specified queries. The example below shows how to pull all elements that can be converted to either structural bars or structural panels, which also have a parameter _Structural_ (checkbox type) equal to `true`.
 
