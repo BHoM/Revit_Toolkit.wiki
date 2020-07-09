@@ -18,13 +18,13 @@ As explained in [Handling of parameters](Handling-of-Parameters) section, each B
 [![Inspect parameters](https://user-images.githubusercontent.com/26874773/86139774-6b19ed00-baf0-11ea-9b96-76e01ce746b3.png)](https://user-images.githubusercontent.com/26874773/86139774-6b19ed00-baf0-11ea-9b96-76e01ce746b3.png)
 
 ### Advanced filters
-It is possible to combine multiple filters with each other to create very specified queries. The example below shows how to pull all elements that can be converted to either structural bars or structural panels, which also have a parameter _Structural_ (checkbox type) equal to `true`.
+It is possible to combine multiple filters with each other to create very specified queries. The example below shows how to pull all elements that can be converted to either structural bars or structural panels, which also have a parameter _Enable Analytical Model_ (checkbox type) equal to `true`.
 
-[![Complex request 1 in Grasshopper](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)](https://user-images.githubusercontent.com/26874773/78997746-755ac980-7b47-11ea-8317-975cc7928457.png)
+[![Complex request 1 in Grasshopper](https://user-images.githubusercontent.com/26874773/87020691-7ea21380-c1d4-11ea-8df3-8e3048f76861.png)](https://user-images.githubusercontent.com/26874773/87020691-7ea21380-c1d4-11ea-8df3-8e3048f76861.png)
 
 ------
 
-[![Complex request 1 in Dynamo](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)](https://user-images.githubusercontent.com/26874773/78997907-c965ae00-7b47-11ea-93cf-ad0363d64df5.png)
+[![Complex request 1 in Dynamo](https://user-images.githubusercontent.com/26874773/87020868-c032be80-c1d4-11ea-8ed9-c32a3d6daa99.png)](https://user-images.githubusercontent.com/26874773/87020868-c032be80-c1d4-11ea-8ed9-c32a3d6daa99.png)
 
 Sometimes pull needs to be done in more than one step. Below it is shown how to first pull the active view and then use it to pull all detail items that belong to it. As can be seen, FilterByViewSpecific takes BHoMObject as an argument - it _knows_ that this object represents a given Revit view thanks to relationship explained in [BHoM vs Revit identity](BHoM-vs-Revit-identity) section.
 
