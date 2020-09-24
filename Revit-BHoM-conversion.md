@@ -28,6 +28,9 @@ Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not 
 | Sheets | `Autodesk.Revit.DB.Sheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` | `BH.oM.Adapters.Revit.Elements.ViewSheet` |
 | Viewports | `Autodesk.Revit.DB.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` | `BH.oM.Adapters.Revit.Elements.Viewport` |
 | Views (Plan) | `Autodesk.Revit.DB.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` | `BH.oM.Adapters.Revit.Elements.ViewPlan` |
+| Ducts | `Autodesk.Revit.DB.Mechanical.Duct` | `BH.oM.MEP.Elements.Duct` |  | `BH.oM.MEP.Elements.Duct` | `BH.oM.MEP.Elements.Duct` |
+| Pipes | `Autodesk.Revit.DB.Plumbing.Pipe` | `BH.oM.MEP.Elements.Pipe` |  | `BH.oM.MEP.Elements.Pipe` | `BH.oM.MEP.Elements.Pipe` |
+| Wires | `Autodesk.Revit.DB.Electrical.Wire` | `BH.oM.MEP.Elements.Wire` |  | `BH.oM.MEP.Elements.Wire` | `BH.oM.MEP.Elements.Wire` |
 
 In case of conversion to structural BHoM types, Revit element is first queried for its analytical model, and its physical representation is used only if the former does not exist.
 
