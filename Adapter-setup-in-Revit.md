@@ -1,13 +1,11 @@
-RevitAdapter is communicating with Revit via the **Revit Listener** plugin.
-
-Once BHoM is installed (or Revit_Toolkit compiled, if built from source), Revit Listener should automatically load on startup of Revit 2018, 2019 and 2020. 
+RevitAdapter is communicating with Revit via a dedicated BHoM plugin. Once BHoM is installed (or Revit_Toolkit compiled, if built from source), it should automatically load on startup of Revit 2018, 2019, 2020 and 2021. 
 
 Activation of the plugin may be required upon starting Revit for the first time after BHoM installation. Simply click _Always Load_ not to see the popup again:
 
-![Security Warning](https://user-images.githubusercontent.com/26874773/78886249-2a18bc00-7a5e-11ea-8c89-1ae9cca436bc.png)
+![Security Warning](https://user-images.githubusercontent.com/26874773/102640869-6e1a9f80-415b-11eb-9209-1111b3134667.png)
 
-After that, if Revit Listener has been successfully loaded, it should be visible in the `Add-Ins` tab on Revit ribbon.
+After that, if the adapter has been successfully loaded, it should be visible in the _BHoM_ ribbon tab in _Revit Adapter_ panel.
 
-![Revit Listener](https://user-images.githubusercontent.com/26874773/78885375-c346d300-7a5c-11ea-96a7-c8999e768771.png)
+![Revit Listener](https://user-images.githubusercontent.com/26874773/102641290-20526700-415c-11eb-83b1-0fd8c4cd85f4.png)
 
-As explained in the [introduction](Revit-Adapter-basics#introduction), only one Revit instance is allowed per each port couple - the latter can be changed by clicking _Update Ports_ button.
+In order to activate the adapter, the user needs to click _Activate_ - Revit then starts to listen for BHoM instructions on default ports (14128 and 14129). As explained in the [introduction](Revit-Adapter-basics#introduction), only one Revit instance is allowed per each port couple - the latter can be changed by clicking _Update Ports_ button.
