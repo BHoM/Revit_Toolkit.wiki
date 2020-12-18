@@ -11,5 +11,7 @@ As mentioned in the previous section, the information about identity of a Revit 
 - `FamilyName` - Family of the Revit element correspondent to the BHoM object.
 - `FamilyTypeName` - Family type of the Revit element correspondent to the BHoM object.
 - `FamilyTypeId` - ElementId of family type of the Revit element correspondent to the BHoM object.
+- `OwnerViewId` - ElementId of view that owns the Revit element correspondent to the BHoM object.
+- `ParentElementId` - ElementId of the parent element of the Revit element correspondent to the BHoM object.
 
 The identifiers of a BHoM object can be retrieved with `GetRevitIdentifiers` or `GetRevitParameterValue` method.
