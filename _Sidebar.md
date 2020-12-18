@@ -12,6 +12,7 @@
 [**Revit <-> BHoM conversion**](Revit-BHoM-conversion)  
 [**BHoM vs Revit identity**](BHoM-vs-Revit-identity)  
 [**Handling of Parameters**](Handling-of-Parameters)  
+[**Conventions**](Conventions)  
 [**Setup in Revit**](Adapter-setup-in-Revit)  
 [**Setup in Grasshopper**](Adapter-Setup-in-Grasshopper)  
 [**Setup in Dynamo**](Adapter-Setup-in-Dynamo)  
@@ -31,6 +32,7 @@
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
 [**Push types**](Push-types)  
+[**FamilyLibrary**](FamilyLibrary)  
 [**Push in Grasshopper**](Push-in-Grasshopper)  
 [**Push in Dynamo**](Push-in-Dynamo)  
 [**Push in Excel**](Push-in-Excel)  
@@ -44,11 +46,6 @@
 [**Remove in Excel**](Remove-in-Excel)  
 [**Examples**](Remove-examples)  
 [**Details**](Remove-from-Revit-details)  
-
-- _Other topics_:    
-[**FamilyLibrary**](FamilyLibrary)  
-[**RevitFilePreview**](RevitFilePreview)  
-[**Conventions**](Conventions)  
 
 - _References_:    
 [**BHoM Wiki**](https://github.com/BHoM/documentation/wiki)  
