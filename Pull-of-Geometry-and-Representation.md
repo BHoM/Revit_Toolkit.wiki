@@ -5,7 +5,7 @@ By default, Revit elements are pulled and converted to the BHoM objects as expla
 - `PullSurfaces` - if true, surfaces of elements will be pulled and stored in `RevitRepresentation` fragment, queryable using `RevitSurfaces` method
 - `PullMeshes` - if true, meshed surfaces of elements will be pulled and stored in `RevitRepresentation` fragment, queryable using `RevitMeshes` method
 - `MeshDetailLevel` - detail level of mesh to be pulled, correspondent to level of detail in Revit
-- `IncludeNonVisible` - invisible element parts will be pulled and passed to `CustomData` if true
+- `IncludeNonVisible` - invisible element parts will be pulled and passed to `RevitRepresentation` fragment if true
 
 `PullRepresentationConfig` specifies render mesh settings:
 - `PullRenderMesh` - if true, mesh representation of elements will be pulled and stored in `RevitRepresentation` fragment, queryable using `RenderMeshes` method
