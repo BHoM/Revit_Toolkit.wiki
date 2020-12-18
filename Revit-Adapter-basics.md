@@ -19,7 +19,7 @@ Push and Pull include [conversion](Revit-BHoM-conversion) from and to Revit, whi
 ### Settings
 There is a range of settings that can be specified in `RevitSettings` for each adapter instance. These are:
 - `ConnectionSettings` - socket connection settings for Revit Adapter
-- `FamilyLoadSettings` - Revit family load settings for Revit Adapter - currently it is on prototype stage with limited functionality
+- `FamilyLoadSettings` - Revit family load settings for Revit Adapter
 - [`ParameterSettings`](Handling-of-Parameters#parameter-mapping) - relationships between property names of BHoM types and parameter names of correspondent Revit elements
 - `DistanceTolerance` - used in geometry processing
 - `AngleTolerance` - used in geometry processing
