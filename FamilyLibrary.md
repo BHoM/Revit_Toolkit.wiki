@@ -1,15 +1,9 @@
-**Important:** this feature is a prototype and may not work as expected.
-
-`FamilyLibrary` is responsible for loading missing Family Symbols to the project. You can specify directories and files from where Revit_Toolkit push request will load family if not exists in the project.
+`FamilyLibrary` is a settings object allowing for loading missing Families and Family Types to the project. It can be attached to `RevitAdapter` by setting `RevitSettings.FamilyLoadSettings.FamilyLibrary` property. On `Push`, if a requested Family or Family or Family Type is not loaded to the project, the adapter will parse the specified library in search for it. Once found, it will be loaded on the fly.
 
 Following order will be considered when seeking Family Symbol for loadable family:
 1. Families already loaded into the project
-2. Family Symbols found in Family Library provided
+2. Family Types found in Family Library provided
 
-If symbol does not exists in project and Family Library then: 
-1. If project contains family with the same name then RevitAdapter will copy and rename first existing symbol of project Family.
-2. If project does not contain family with the same name but Family Library does then RevitAdapter will load first available symbol from Family Libarary and then rename it to match Push object.
+The script below shows how to supply families from _C:\Desktop\MyLibrary_ folders to the adapter, so that it could load them automatically.
 
-![Family Library Script](https://github.com/BHoM/documentation/blob/master/wiki/images/Revit_Toolkit/Revit_Toolkit%20Specific%20Objects/FamilyLibrary_1.png)
-
-In the script above, a family instance will be placed at point (0, 5, 0). If provided symbol (_BHE_MechanicalEquipment_AHUPlant_AHUSupplyOnly : AHU Supply Only_) does not exist then provided directory will be looked through. 
+![Family Library Script](https://user-images.githubusercontent.com/26874773/102645648-14b66e80-4163-11eb-9345-4f09039736fd.png)
