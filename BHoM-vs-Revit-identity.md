@@ -5,13 +5,13 @@ Exchange of information between Revit and BHoM often requires linking the object
 
 ### RevitIdentifiers
 As mentioned in the previous section, the information about identity of a Revit element correspondent to a BHoM object is stored in `RevitIdentifiers` fragment of the latter. That fragment contains a few important pieces of information:
-- `UniqueId` - UniqueId of the Revit element correspondent to the BHoM object.
-- `ElementId` - ElementId of the Revit element correspondent to the BHoM object.
-- `CategoryName` - Category of the Revit element correspondent to the BHoM object.
-- `FamilyName` - Family of the Revit element correspondent to the BHoM object.
-- `FamilyTypeName` - Family type of the Revit element correspondent to the BHoM object.
-- `FamilyTypeId` - ElementId of family type of the Revit element correspondent to the BHoM object.
-- `OwnerViewId` - ElementId of view that owns the Revit element correspondent to the BHoM object.
-- `ParentElementId` - ElementId of the parent element of the Revit element correspondent to the BHoM object.
+- `UniqueId` - UniqueId of the Revit element correspondent to the BHoM object
+- `ElementId` - ElementId of the Revit element correspondent to the BHoM object
+- `CategoryName` - Category of the Revit element correspondent to the BHoM object
+- `FamilyName` - Family of the Revit element correspondent to the BHoM object
+- `FamilyTypeName` - Family type of the Revit element correspondent to the BHoM object
+- `FamilyTypeId` - ElementId of family type of the Revit element correspondent to the BHoM object
+- `OwnerViewId` - ElementId of view that owns the Revit element correspondent to the BHoM object
+- `ParentElementId` - ElementId of the parent element of the Revit element correspondent to the BHoM object
 
 The identifiers of a BHoM object can be retrieved with `GetRevitIdentifiers` or `GetRevitParameterValue` method.
