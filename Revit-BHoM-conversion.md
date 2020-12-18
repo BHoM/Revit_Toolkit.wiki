@@ -102,6 +102,9 @@ It is worth noting that pushing BHoM geometries directly to Revit is not allowed
 ### Conversion of Parameters and Identity Information
 Revit parameters can be pulled from and pushed to Revit together with an element. That is possible thanks to the fragment-based scheme explained in [Handling of Parameters](Handling-of-Parameters) section. Besides that, the information about identity of Revit elements correspondent to the BHoM objects is stored in `RevitIdentifiers` fragment as explained in [BHoM vs Revit identity](BHoM-vs-Revit-identity).
 
+### Material Take-offs
+It is possible to pull a material take-off of any Revit element on `Pull`. It can be achieved by using [`RevitPullConfig` with `PullMaterialTakeOff` property set to `true`](https://github.com/BHoM/Revit_Toolkit/wiki/Pull-from-Revit-basics#action-config). Once that is done, `RevitMaterialTakeOff` fragment will be added to each pulled BHoM object, which can then be converted into an `ExplicitBulk` using `MaterialTakeoff` query.
+
 ### Warning and error messages
 It is likely that the adapter will generate warnings on converts. This is related to the fact that each Revit object consists of a multitude of information that often cannot be translated to BHoM one to one. It is important to read warning messages as they usually explain what issue has been found.
 
