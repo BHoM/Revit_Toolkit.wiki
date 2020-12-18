@@ -15,7 +15,7 @@ Next, `RevitUIAdapter` triggers Push action, which, depending on `PushType`, poi
     - type-specific `BH.Revit.Engine.Core.Modify.Update` that handles properties and parameters
     - type-specific `BH.Revit.Engine.Core.Modify.SetLocation` that handles geometry of the element
     
-    The above are being dispatched by `BH.Revit.Engine.Core.Modify.IUpdate` and `BH.Revit.Engine.Core.Modify.ISetLocation` respectively. If type-specific `Update` method does not exist, only the `CustomData` values will be copied over to Revit element's correspondent parameters.
+    The above are being dispatched by `BH.Revit.Engine.Core.Modify.IUpdate` and `BH.Revit.Engine.Core.Modify.ISetLocation` respectively. If type-specific `Update` method does not exist, only the parameter values will be copied over to the Revit element, as explained [here](https://github.com/BHoM/Revit_Toolkit/wiki/Handling-of-Parameters).
 
 Finally, the successfully pushed BHoM objects are returned to `RevitAdapter` (using a Sockets bypass if `RevitAdapter` and `RevitUIAdapter` do not run on the same thread).
 
