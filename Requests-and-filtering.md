@@ -19,6 +19,7 @@ First category that could be distinguished, are Requests that force parsing all 
 | `FilterByParameterInteger` | Filters elements based on given integer parameter value criterion. |
 | `FilterByParameterNumber` | Filters elements based on given floating point number parameter value criterion. |
 | `FilterByParameterText` | Filters elements based on given text parameter value criterion. |
+| `FilterByScopeBox` | Filters elements located at least partially inside a given Revit Scope Box. |
 | `FilterBySelectionSet` | Filters elements contained in a given Revit Selection Set. |
 | `FilterByUniqueIds` | Filters elements by their UniqueIds. |
 | `FilterByUsage` | Filters used/unused elements in a Revit document. |
