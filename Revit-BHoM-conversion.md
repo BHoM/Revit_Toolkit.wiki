@@ -50,6 +50,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.Physical.Elements.Roof` | Roofs | `Autodesk.Revit.DB.RoofBase` |
 | `BH.oM.Physical.Elements.Column` | Structural Columns | `Autodesk.Revit.DB.FamilyInstance` |
 | `BH.oM.Physical.Elements.Beam` | Structural Framing| `Autodesk.Revit.DB.FamilyInstance` |
+| `BH.oM.Physical.Reinforcement.IReinforcingBar` | Structural Rebar| `Autodesk.Revit.DB.Structure.Rebar` |
 | `BH.oM.Environment.Elements.Space` | Spaces | `Autodesk.Revit.DB.Mechanical.Space` |
 | `BH.oM.Adapters.Revit.Elements.ViewPlan` | Views (Plan) | `Autodesk.Revit.DB.ViewPlan` |
 | `BH.oM.Adapters.Revit.Elements.Viewport` | Viewports | `Autodesk.Revit.DB.Viewport` |
