@@ -33,7 +33,8 @@ Due to multidisciplinarity of both BHoM and Revit, conversion from Revit is not 
 | Wires | `Autodesk.Revit.DB.Electrical.Wire` | `BH.oM.MEP.System.Wire` |  | `BH.oM.MEP.System.Wire` | `BH.oM.MEP.System.Wire` |  |
 | Cable Trays| `Autodesk.Revit.DB.Electrical.CableTray` | `BH.oM.MEP.System.CableTray` |  | `BH.oM.MEP.System.CableTray` | `BH.oM.MEP.System.CableTray` |  |
 | Fittings | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.MEP.System.Fittings.Fitting` |  | `BH.oM.MEP.System.Fittings.Fitting` | `BH.oM.MEP.System.Fittings.Fitting` |  |
-| Builders work openings | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Architecture.BuildersWork.Opening` |  |  | `BH.oM.Architecture.BuildersWork.Opening` |  |
+| Builders Work Openings | `Autodesk.Revit.DB.FamilyInstance` | `BH.oM.Architecture.BuildersWork.Opening` |  |  | `BH.oM.Architecture.BuildersWork.Opening` |  |
+| Mullions | `Autodesk.Revit.DB.Mullion` |  |  |  |  | `BH.oM.Facade.Elements.FrameEdge` |
 
 In case of conversion to structural BHoM types, Revit element is first queried for its analytical model, and its physical representation is used only if the former does not exist.
 
