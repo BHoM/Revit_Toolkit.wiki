@@ -106,7 +106,9 @@ In a special case where Revit requires an unbound curve (e.g. in case of floor o
 It is worth noting that pushing BHoM geometries directly to Revit is not allowed - they always need to be wrapped into some type of object (if are meant to be pushed as primitives, `ModelInstance` or `DraftingInstance` is recommended. Similarly, on pull, each geometrical Revit element will be wrapped into a non-primitive BHoM type.
 
 ### Conversion of Parameters and Identity Information
-Revit parameters can be pulled from and pushed to Revit together with an element. That is possible thanks to the fragment-based scheme explained in [Handling of Parameters](Handling-of-Parameters) section. Besides that, the information about identity of Revit elements correspondent to the BHoM objects is stored in `RevitIdentifiers` fragment as explained in [BHoM vs Revit identity](BHoM-vs-Revit-identity).
+Revit element parameters can be pulled from and pushed to Revit together with an element. That is possible thanks to the fragment-based scheme explained in [Handling of Parameters](Handling-of-Parameters) section. Besides that, the information about identity of Revit elements correspondent to the BHoM objects is stored in `RevitIdentifiers` fragment as explained in [BHoM vs Revit identity](BHoM-vs-Revit-identity).
+
+On top of the above, it is possible to create an entirely new parameter definition in Revit: either a project parameter or shared one. This is done by pushing the `BH.oM.Adapters.Revit.Parameters.ParameterDefinition` object.
 
 ### Material Take-offs
 It is possible to pull a material take-off of any Revit element on `Pull`. It can be achieved by using [`RevitPullConfig` with `PullMaterialTakeOff` property set to `true`](https://github.com/BHoM/Revit_Toolkit/wiki/Pull-from-Revit-basics#action-config). Once that is done, `RevitMaterialTakeOff` fragment will be added to each pulled BHoM object, which can then be converted into an `ExplicitBulk` using `MaterialTakeoff` query.
