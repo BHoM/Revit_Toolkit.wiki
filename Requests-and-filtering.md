@@ -47,6 +47,7 @@ Last group of Requests are the special ones that do not fall into neither of the
 | Request | Description |
 |----------------|--------------|
 | `EnergyAnalysisModelRequest` | Filters all elements that are contained in Revit's energy analysis model. |
+| `FilterEverything` | Filters all elements in the model. This means a lot of data - please use carefully! |
 | `LogicalOrRequest` | Logical structure that allows joining multiple requests using [OR statement](https://en.wikipedia.org/wiki/OR_gate). |
 | `LogicalAndRequest` | Logical structure that allows joining multiple requests using [AND statement](https://en.wikipedia.org/wiki/AND_gate). |
 | `LogicalNotRequest` | Logical structure that inverts the query specified by the input request, i.e. any object that fits this request will be excluded from a pull. |
