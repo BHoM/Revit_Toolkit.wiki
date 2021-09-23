@@ -50,7 +50,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.Geometry.SettingOut.Grid` | Grids | `Autodesk.Revit.DB.Grid` |
 | `BH.oM.Geometry.SettingOut.Level` | Levels | `Autodesk.Revit.DB.Level` |
 | `BH.oM.Physical.Elements.Wall` | Walls | `Autodesk.Revit.DB.Wall` |
-| `BH.oM.Physical.Elements.Floor` | Floors | `Autodesk.Revit.DB.Floor` |
+| `BH.oM.Physical.Elements.Floor` | Floors / Structural Foundations | `Autodesk.Revit.DB.Floor` |
 | `BH.oM.Physical.Elements.Roof` | Roofs | `Autodesk.Revit.DB.RoofBase` |
 | `BH.oM.Physical.Elements.Column` | Structural Columns | `Autodesk.Revit.DB.FamilyInstance` |
 | `BH.oM.Physical.Elements.Beam` | Structural Framing| `Autodesk.Revit.DB.FamilyInstance` |
