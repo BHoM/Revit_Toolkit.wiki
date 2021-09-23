@@ -28,7 +28,7 @@ First category that could be distinguished, are Requests that force parsing all 
 | `FilterByWorkset` | Filters all elements in a given Revit workset. |
 
 ### Filtering Revit elements of given feature
-Another specific group of Requests are the ones parsing only elements that have a given feature, e.g. are families or model elements. Names of such requests start with a prefix _Filter[CategoryName]_.
+Another specific group of Requests are the ones parsing only elements that have a given feature, e.g. are families or model elements. Names of such requests start with a prefix _Filter[FeatureName]_.
 | Request | Description |
 |----------------|--------------|
 | `FilterActiveView` | Filters the active view in Revit. |
