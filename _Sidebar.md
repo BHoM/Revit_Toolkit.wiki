@@ -28,7 +28,7 @@
 [**Pull in Dynamo**](Pull-in-Dynamo)  
 [**Pull in Excel**](Pull-in-Excel)  
 [**Examples**](Pull-examples)  
-[**Explicit family vs BHoM type mapping**](Explicit-mapping-Revit-families-to-BHoM-types-on-Pull)  
+[**Explicit family vs type mapping**](Explicit-mapping-Revit-families-to-BHoM-types-on-Pull)  
 [**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
