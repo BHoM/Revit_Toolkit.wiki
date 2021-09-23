@@ -64,6 +64,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.MEP.System.CableTray` | Cable Trays | `Autodesk.Revit.DB.Electrical.CableTray` |
 | `BH.oM.Adapters.Revit.Elements.Family` | - | `Autodesk.Revit.DB.Family` |
 | `BH.oM.Adapters.Revit.Elements.InstanceProperties` | - | `Autodesk.Revit.DB.ElementType` |
+| `BH.oM.Adapters.Revit.Parameters.ParameterDefinition` | - | `Autodesk.Revit.DB.ParameterElement` |
 
 Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available in [examples](Push-examples#pushing-elements).
 
