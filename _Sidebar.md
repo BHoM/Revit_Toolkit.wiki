@@ -28,7 +28,7 @@
 [**Pull in Dynamo**](Pull-in-Dynamo)  
 [**Pull in Excel**](Pull-in-Excel)  
 [**Examples**](Pull-examples)  
-[**Mapping Revit element types to BHoM types**](Explicit-mapping-Revit-element-types-to-BHoM-types)  
+[**Explicit type mapping on Pull**](Explicit-mapping-Revit-element-types-to-BHoM-types)  
 [**Details**](Pull-from-Revit-details)  
 
 - _Push_:    
