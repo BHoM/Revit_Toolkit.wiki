@@ -5,7 +5,7 @@ Exchange of information between Revit and BHoM often requires linking the object
 
 ### RevitIdentifiers
 As mentioned in the previous section, the information about identity of a Revit element correspondent to a BHoM object is stored in `RevitIdentifiers` fragment of the latter. That fragment contains a few important pieces of information:
-- `UniqueId` - UniqueId of the Revit element correspondent to the BHoM object
+- `PersistentId` - global, software-agnostic identifier used by BHoM, in Revit correspondent to element's UniqueId
 - `ElementId` - ElementId of the Revit element correspondent to the BHoM object
 - `CategoryName` - Category of the Revit element correspondent to the BHoM object
 - `FamilyName` - Family of the Revit element correspondent to the BHoM object
