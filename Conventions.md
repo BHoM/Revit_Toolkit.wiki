@@ -1,5 +1,5 @@
 ### Unit conventions
-Revit_Toolkit follows the [BHoM unit conventions](https://github.com/BHoM/documentation/wiki/BHoM-Units-conventions). All Revit units are being converted to BHoM SI units with `BH.Revit.Engine.Core.Convert.FromSI` and `BH.Revit.Engine.Core.Convert.ToSI` methods. Please note that in order to account for [the breaking changes in unit handling in Revit API](https://www.revitapidocs.com/2021.1/news?section=toc18), it is recommended to use the following to work with Revit units in BHoM:
+Revit_Toolkit follows the [BHoM unit conventions](https://github.com/BHoM/documentation/wiki/BHoM-Units-conventions). All Revit units are being converted to BHoM SI units with `BH.Revit.Engine.Core.Convert.FromSI` and `BH.Revit.Engine.Core.Convert.ToSI` methods. Please note that in order to account for [the breaking changes in unit handling in Revit API](https://www.revitapidocs.com/2021.1/news?section=toc18), it is recommended to use the following to work with Revit units in BHoM to avoid applying preprocessor directives:
 
 | Action | Revit 2020 and below | Revit 2021 and above |
 |----------------|----------------|----------------|
