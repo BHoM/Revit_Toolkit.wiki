@@ -34,7 +34,7 @@
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
 [**Push modes**](Push-modes)  
-[**Updating Revit types](Updating-Revit-types)  
+[**Updating Revit types**](Updating-Revit-types)  
 [**FamilyLibrary**](FamilyLibrary)  
 [**Push in Grasshopper**](Push-in-Grasshopper)  
 [**Push in Dynamo**](Push-in-Dynamo)  
