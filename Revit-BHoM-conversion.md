@@ -66,7 +66,7 @@ Conversion from BHoM to Revit is rather simple: the BHoM object is coming throug
 | `BH.oM.Adapters.Revit.Elements.Family` | - | `Autodesk.Revit.DB.Family` |
 | `BH.oM.Adapters.Revit.Elements.InstanceProperties` | - | `Autodesk.Revit.DB.ElementType` |
 
-Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with BHoM property. Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available in [examples](Push-examples#pushing-elements).
+Conversion of BHoM object properties such as `Construction` or `FramingProperties` to Revit is currently not supported - Revit element type is applied based on name matching with defining property of a BHoM object (e.g. `Construction` of a wall or `Property` of a beam). Therefore, to create a Revit element of given family type, one needs to set BHoM object's property name to same value. Example of Push using this approach is available in [examples](Push-examples#pushing-elements).
 
 A limited ability to create Revit types is provided by `BH.oM.Adapters.Revit.ClonedType` object - pushing it creates a clone of an existing Revit element type with a new name, which then can be updated freely.
 
