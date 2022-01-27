@@ -33,7 +33,7 @@
 
 - _Push_:    
 [**Basics**](Push-to-Revit-basics)  
-[**Push types**](Push-types)  
+[**Push modes**](Push-modes)  
 [**FamilyLibrary**](FamilyLibrary)  
 [**Push in Grasshopper**](Push-in-Grasshopper)  
 [**Push in Dynamo**](Push-in-Dynamo)  
