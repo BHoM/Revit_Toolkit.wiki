@@ -5,4 +5,4 @@ In many scenarios, one may want to update the type of a Revit element previously
 
 Each of the above should yield same result, leading to updating the element type in Revit.
 
-[![Update type in Grasshopper](![img](https://user-images.githubusercontent.com/26874773/151376779-962c30ed-ea22-47c2-bb22-d615d74deeb5.png))](![img](https://user-images.githubusercontent.com/26874773/151376779-962c30ed-ea22-47c2-bb22-d615d74deeb5.png))
+[![Update type in Grasshopper](https://user-images.githubusercontent.com/26874773/151376779-962c30ed-ea22-47c2-bb22-d615d74deeb5.png)](https://user-images.githubusercontent.com/26874773/151376779-962c30ed-ea22-47c2-bb22-d615d74deeb5.png)
