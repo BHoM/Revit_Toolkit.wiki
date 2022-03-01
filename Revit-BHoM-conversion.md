@@ -42,6 +42,12 @@ If a Revit element is requested to be pulled and there is no explicit convert me
 
 [![Revit to BHoM conversion](https://user-images.githubusercontent.com/26874773/78885047-326ff780-7a5c-11ea-97a1-dcbfa70fcfa0.png)](https://user-images.githubusercontent.com/26874773/78885047-326ff780-7a5c-11ea-97a1-dcbfa70fcfa0.png)
 
+Every time a Revit element is converted, its element type is converted along it. The information about the latter can be stored in 2 ways:
+- in defining BHoM property, e.g. `Construction` of `Wall` - the characteristics of the element type as well as its parameters are converted and attached to this property (`Wall.Construction` contains the information about the Revit wall type and its parameters)
+- in `RevitTypeFragment` attached to the BHoM object representing the element (in case the BHoM object does not have a defining property that could correspond to the Revit element type, e.g. `Architecture.Room`) - only parameters of the element type are converted and stored in the fragment to allow querying and updating them
+
+To find out where is the Revit element type information stored inside a particular BHoM object, it is recommended to call `GetRevitElementType`.
+
 ### Conversion to Revit
 Conversion from BHoM to Revit is rather simple: the BHoM object is coming through `BH.Revit.Engine.Core.Convert.IToRevit`, which points it to the appropriate `ToRevit` method that creates an element in the active Revit document. Table below contains a list of BHoM types that can be converted, together with their relevant Revit types. As a general rule, analytical objects (of types that belong to namespaces `BH.oM.Structure` or `BH.oM.Environment`) are not allowed to be pushed to Revit - their physical equivalents (objects of types from `BH.oM.Physical` namespace) should be used instead. So far, the only exception from that rule is `BH.oM.Environment.Elements.Space`.
 
