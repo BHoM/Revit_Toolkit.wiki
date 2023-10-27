@@ -1,7 +1,7 @@
 [**Home**](https://github.com/BHoM/Revit_Toolkit/wiki)
 
 - _Overview_:    
-[**What is Revit_Toolkit for?**](What-is-Revit_Toolkit-for%3F)  
+[**What is Revit_Toolkit for?**](What-is-Revit_Toolkit-for)  
 [**Code structure**](Code-structure)  
 [**Building from source and debugging**](https://github.com/BHoM/Revit_Toolkit#build-revit_toolkit-from-source)  
 [**License**](https://github.com/BHoM/Revit_Toolkit#license)   
