@@ -1,7 +1,6 @@
-**Welcome to Revit_Toolkit Wiki!**
+This wiki is now deprecated in favour of the BHoM Documentation. 
 
-Here you will find information on what Revit_Toolkit can do for you as well as how to make that (and even more) happen. 
+Please head to the following link:
 
-Have a look at the topics listed on the side bar to navigate the Wiki. ➡️ 
+https://bhom.xyz/documentation/Guides-and-Tutorials/Visual-Programming-with-BHoM/Revit%20Toolkit/
 
-Feel free to explore and raise an [issue](https://github.com/BHoM/Revit_Toolkit/issues) if you need or do not like something. Enjoy!
